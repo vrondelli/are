@@ -1,0 +1,375 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "b50089291dc073af4bdce03fdcf52506e87023be3659fb2cb2ab2e3e1186acd1",
+    "manifest_id": "dsh-web-host-owned-owner-text406-runtime-2026-10-15",
+    "material_digest": "9dd834e19c08a734b743ce31ba6800eda500e49331ff07ba6656a16014907b2e"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-test-effects409-runtime-2026-10-15",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 16887,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/dsh-graph-epoch.test.mjs",
+        "relative_path": "test/dsh-graph-epoch.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/dsh-graph-epoch.test.mjs",
+        "sha256": "16700b1ccd7c45bd9b7e834971e8d27af428da5cdff78ad5025de5b9b4eea976"
+      },
+      "after": {
+        "byte_count": 17005,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/dsh-graph-epoch.test.mjs",
+        "relative_path": "test/dsh-graph-epoch.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/dsh-graph-epoch.test.mjs",
+        "sha256": "d8d40b0d099c8e960d088df71756d1a943f7c5c3b7be09785f77c36797b610e1"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 25837,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/dsh-graph-manifest.test.mjs",
+        "relative_path": "test/dsh-graph-manifest.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/dsh-graph-manifest.test.mjs",
+        "sha256": "2167f86d89f1151fe2bf8216968b3b597a418fa7b66adf7a9eccd2fd12008aa0"
+      },
+      "after": {
+        "byte_count": 27237,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/dsh-graph-manifest.test.mjs",
+        "relative_path": "test/dsh-graph-manifest.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/dsh-graph-manifest.test.mjs",
+        "sha256": "a4c6141b063df127e2396f7683e3685a50957bd329b6d9aaae7e07680e473d33"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 8666,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/private-dsh-session-patch.test.mjs",
+        "relative_path": "test/private-dsh-session-patch.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/private-dsh-session-patch.test.mjs",
+        "sha256": "d25ffd5d0cfa9dbfe562c87b5117aea40e57700a45502afd530232b9c2b14f06"
+      },
+      "after": {
+        "byte_count": 8812,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/private-dsh-session-patch.test.mjs",
+        "relative_path": "test/private-dsh-session-patch.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/private-dsh-session-patch.test.mjs",
+        "sha256": "cdf5b3f6cf32864a737b77d84aafe7f878872d443afa164bfb2288f162f2d647"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 8149,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-effective-graph-observer.test.mjs",
+        "relative_path": "test/web-effective-graph-observer.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-effective-graph-observer.test.mjs",
+        "sha256": "0926c7544e96271c79af5e31f1fd819910abf288f444a1580003472bc2ba2d83"
+      },
+      "after": {
+        "byte_count": 8189,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-effective-graph-observer.test.mjs",
+        "relative_path": "test/web-effective-graph-observer.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-effective-graph-observer.test.mjs",
+        "sha256": "9d779e263b48e1e52cf726c303e905701716091567ee6195fbca90b3cc96a599"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 19796,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-history-projection.test.mjs",
+        "relative_path": "test/web-history-projection.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-history-projection.test.mjs",
+        "sha256": "cb21f5e5e60e152971681c3751ba63f85437087c2cb5a36f619eb9b3241a9c84"
+      },
+      "after": {
+        "byte_count": 19914,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-history-projection.test.mjs",
+        "relative_path": "test/web-history-projection.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-history-projection.test.mjs",
+        "sha256": "4375e26d4e4b510cf2f08c35f4632d4ebe18df6821121aabb396d8ceb533953e"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 10931,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-cancel.test.mjs",
+        "relative_path": "test/web-host-owned-cancel.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-cancel.test.mjs",
+        "sha256": "71bcd1bc5e5b8348c1f8914da6597bf5e0bcdd6a82213e927cefea30bb773eb7"
+      },
+      "after": {
+        "byte_count": 10993,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-cancel.test.mjs",
+        "relative_path": "test/web-host-owned-cancel.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-cancel.test.mjs",
+        "sha256": "ab71e5cb0826e9e67677cc914dac39b3003405858e2312f4147f48bed7c900be"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 9183,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-clean-handover.test.mjs",
+        "relative_path": "test/web-host-owned-clean-handover.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-clean-handover.test.mjs",
+        "sha256": "1c14dad362418ac3419af585727600c23c4b438d5a976a8c1fef74d891079dbe"
+      },
+      "after": {
+        "byte_count": 9245,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-clean-handover.test.mjs",
+        "relative_path": "test/web-host-owned-clean-handover.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-clean-handover.test.mjs",
+        "sha256": "46ad5c7ff529ad09118161fa4d22b7c7de6e9a7f6fc8bb760e17c59d949566ba"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 65479,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-native-turn.test.mjs",
+        "relative_path": "test/web-host-owned-native-turn.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-native-turn.test.mjs",
+        "sha256": "76e37978fc49e0c51e8cdda704e7d2302abfdf64999bef623e3c7d8a2363eeb4"
+      },
+      "after": {
+        "byte_count": 65541,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-native-turn.test.mjs",
+        "relative_path": "test/web-host-owned-native-turn.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-native-turn.test.mjs",
+        "sha256": "cad518fdd139746ffeaafbe5deae112127d5d3557127049147279b8b9daed2aa"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 10548,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-preparation-race.test.mjs",
+        "relative_path": "test/web-host-owned-preparation-race.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-preparation-race.test.mjs",
+        "sha256": "581e64517207bbb9909e08d1cdbdd851f2fb4643dad06c9d4087a32fcb0f6c6d"
+      },
+      "after": {
+        "byte_count": 10610,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-preparation-race.test.mjs",
+        "relative_path": "test/web-host-owned-preparation-race.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-preparation-race.test.mjs",
+        "sha256": "ab80fa2fa2f4cf59294a667a76bd62bcb80288c13b7a46283c75b48db5afd88d"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 13179,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-queue-remove.test.mjs",
+        "relative_path": "test/web-host-owned-queue-remove.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-queue-remove.test.mjs",
+        "sha256": "e01428de7616a1a41042c9042bd8974988922ba8bcde0f8cb6646a57d3cdec24"
+      },
+      "after": {
+        "byte_count": 13241,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-queue-remove.test.mjs",
+        "relative_path": "test/web-host-owned-queue-remove.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-queue-remove.test.mjs",
+        "sha256": "0597f1710303d9aefe75268793fc77894390db687b01cb59bbe4f0c66088082b"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 43958,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-queue-steer.test.mjs",
+        "relative_path": "test/web-host-owned-queue-steer.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-queue-steer.test.mjs",
+        "sha256": "4dfe9a98d50eec2342c5a36395f6ec67e3f2e1ddf98fd48a0517628ffe835740"
+      },
+      "after": {
+        "byte_count": 44020,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-queue-steer.test.mjs",
+        "relative_path": "test/web-host-owned-queue-steer.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-queue-steer.test.mjs",
+        "sha256": "37c91f6bacbbd5c0a9fe5c2b08490eb02e1a34bc460d2c5e348194e7eb8d7971"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 6485,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-settings-race.test.mjs",
+        "relative_path": "test/web-host-owned-settings-race.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-settings-race.test.mjs",
+        "sha256": "9c90b3302f68517b2cd066d7bd869be1ec2fcead4813f9f13a3f9e95c123b235"
+      },
+      "after": {
+        "byte_count": 6547,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owned-settings-race.test.mjs",
+        "relative_path": "test/web-host-owned-settings-race.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owned-settings-race.test.mjs",
+        "sha256": "a0f6ed977d2dacce61bb907e0c67c0c9d0e662b1cbef1d6a881eec214f00c532"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 116214,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owner.test.mjs",
+        "relative_path": "test/web-host-owner.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owner.test.mjs",
+        "sha256": "eb18253802cbddd6c9e60b6d62ce1ddc4bfa3150fcc70a69671daabfaa58fab3"
+      },
+      "after": {
+        "byte_count": 116388,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owner.test.mjs",
+        "relative_path": "test/web-host-owner.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owner.test.mjs",
+        "sha256": "5680f1e82b9ada6df4b36ae107aeaaa5b6a0bd60ad46f238bb828f516ca3f451"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 133229,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-owned-preparation.test.mjs",
+        "relative_path": "test/web-owned-preparation.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-owned-preparation.test.mjs",
+        "sha256": "750c0beca21eab1124c3c51a01ced7faaac608c6bfd5ff12ab43c4aba94321c6"
+      },
+      "after": {
+        "byte_count": 133347,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-owned-preparation.test.mjs",
+        "relative_path": "test/web-owned-preparation.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-owned-preparation.test.mjs",
+        "sha256": "4fa338601b01bf3388d285dca7ed151f6eed5edc042991e2a4ba568c7c810b85"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    },
+    {
+      "before": {
+        "byte_count": 30711,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-prompt-permit.test.mjs",
+        "relative_path": "test/web-prompt-permit.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-prompt-permit.test.mjs",
+        "sha256": "55062d8d5db530d3e9805f3f3fb1890dfd8086c427adf65f77f7b0c4044c05f2"
+      },
+      "after": {
+        "byte_count": 30829,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-prompt-permit.test.mjs",
+        "relative_path": "test/web-prompt-permit.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-prompt-permit.test.mjs",
+        "sha256": "615bb7254d651e1494936d077600ae2ecb7a0ada3937fc7b5d6c8c19e50a1e24"
+      },
+      "reason": "408 exact native test registration/import/entry guards;409 current-source positive and retained historical refusal. No production/default/native effect."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "selector": "adapter:test/fixtures/native-test-policy.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/fixtures/native-test-policy.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/fixtures/native-test-policy.mjs",
+        "byte_count": 1562,
+        "sha256": "3c3af68c7cba943b19ee5584a36d0f769befd9d13e9348f8c11289ed4ea6255e"
+      },
+      "reason": "Required literal dependency for reviewed test gates; not operational authority."
+    }
+  ],
+  "review_ref": "repo:development/agent-reasoning-engine/planning/ARE-DSH-TEST-SOURCE-SUCCESSORS-409-2026-10-15.md",
+  "open_questions_ref": "repo:development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

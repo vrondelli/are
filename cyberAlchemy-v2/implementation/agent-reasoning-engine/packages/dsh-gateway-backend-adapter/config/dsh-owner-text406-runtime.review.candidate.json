@@ -1,0 +1,355 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "2d40039ee5266d61729cf38f9589fb553708a72cdc87a2851a05ebc7f3b2a5ff",
+    "manifest_id": "dsh-web-host-owned-ordinary-context394-runtime-2026-10-15",
+    "material_digest": "d32a3c912b1fbc07c1ce72efa2e3902e1067678f250ef795a202ae2318bf888a"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-owner-text406-runtime-2026-10-15",
+  "replacements": [
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "bin/are-codex-gateway.mjs",
+        "byte_count": 38862,
+        "sha256": "47017f2b0691cb43177ec3dd2e611ef8e8260edfb65c10441bb6e05f77045e3c"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "bin/are-codex-gateway.mjs",
+        "byte_count": 39890,
+        "sha256": "b03cfb2ea0b0044d443ec8014f854254d764ade374fa61528a8f08b95c5fbd9a"
+      },
+      "reason": "403 explicit owner-text flag requires fixed successor, signed prepared/ACK admission and compact delivery; old default flags preserved."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "bin/are-managed-session.mjs",
+        "byte_count": 71108,
+        "sha256": "d5a4fc16f4ca496bd31fcc2a9cec9454279ea7e0d71b599f13f6a2c1aa3e69f6"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "bin/are-managed-session.mjs",
+        "byte_count": 72573,
+        "sha256": "6fff61cdace04fbd4fccb45ef657316963eed8adfb3e834bb7d1f23377b88810"
+      },
+      "reason": "403 strict explicit managed selection and exact gateway readiness/version; no active default change."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway-wrapper-factory.mjs",
+        "byte_count": 9476,
+        "sha256": "29d501940512ce6cf98745c8cac27488962956ffd2cb577bd0671ac54a9c5417"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway-wrapper-factory.mjs",
+        "byte_count": 9975,
+        "sha256": "8039d9430d31930f8a89e9dd7d0ddb8be2e42f35007ef1cb9a7f97ca96e445ec"
+      },
+      "reason": "403 owner-text opt-in only for the signed human Codex prepared/ACK lane; DSH and mixed ordinary selection refuse."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/host-method-policy.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/host-method-policy.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/host-method-policy.mjs",
+        "byte_count": 29058,
+        "sha256": "3444278226c9204d188fa8bcad3eac2e2fb8d679457335383f8c4999403f3664"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/host-method-policy.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/host-method-policy.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/host-method-policy.mjs",
+        "byte_count": 29778,
+        "sha256": "3962122e2ed61c2365d0b7cb22412291a9c6c52ff690f14fd26cb2a5cafc421d"
+      },
+      "reason": "403 trusted compact frames require current receipt and fixed catalog; raw client context stays untrusted."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-hook-selection.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/managed-hook-selection.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/managed-hook-selection.mjs",
+        "byte_count": 3729,
+        "sha256": "8e15d381f01c5956a98cad28def82b5e531ae7f3d7bea7b4de81a747b21ed67e"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-hook-selection.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/managed-hook-selection.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/managed-hook-selection.mjs",
+        "byte_count": 3922,
+        "sha256": "05c98a7872d42ab2b1c2ca453e06bf6daa3b691951b14a07526e8dd238f54e0d"
+      },
+      "reason": "403 default-off owner-text flag projected into gateway args only with existing ACK/compact dependencies."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/model-entry-receipt.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/model-entry-receipt.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/model-entry-receipt.mjs",
+        "byte_count": 7826,
+        "sha256": "488f1ec88fc51389a63c046f044c6e40389a5ba6d15b11d13ee54a97e3d7e94a"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/model-entry-receipt.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/model-entry-receipt.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/model-entry-receipt.mjs",
+        "byte_count": 8209,
+        "sha256": "13a88e2ff32bc596f9720edf59de59c7e7fa9c1439c49a6eca8e585db3144aba"
+      },
+      "reason": "403 receipt binds explicit v4 delivery, owner-text representation and v3 framing; incompatible or stale joins refuse."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/packed-context-message.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/packed-context-message.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/packed-context-message.mjs",
+        "byte_count": 19964,
+        "sha256": "c3f22bf8420a227d2efc9097286c6cd1e7f96141fd4af64f2d0925f38af373fa"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/packed-context-message.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/packed-context-message.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/packed-context-message.mjs",
+        "byte_count": 20651,
+        "sha256": "601f4bd6d9fa2f50c0a008dac2a0fcd41041cd90359eddc5e32d39e67090b0ad"
+      },
+      "reason": "403 explicit v7 header/v4 owner reader joins independently retained complete owner; legacy readers retain formats."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/plan-requirement-projection.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/plan-requirement-projection.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/plan-requirement-projection.mjs",
+        "byte_count": 15495,
+        "sha256": "436128448d2024d32792fb629668a1d4541c7c9602ab2be193e7a42e3a8fb105"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/plan-requirement-projection.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/plan-requirement-projection.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/plan-requirement-projection.mjs",
+        "byte_count": 16383,
+        "sha256": "8071e67ba139406f2ed4d8b2e1d0ce7ec8adb55fa036612610d8b909b3cbaa3a"
+      },
+      "reason": "403 explicit compact framing-v3 producer/inverse; legacy framing refuses mixed short frames."
+    },
+    {
+      "before": {
+        "byte_count": 11744,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/semantic-completion.mjs",
+        "relative_path": "src/semantic-completion.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/semantic-completion.mjs",
+        "sha256": "aed5c8abf4f051aa3287e53a2a5dea0d6374aa18fd1554d87f0535e3da06ee20"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/semantic-completion.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/semantic-completion.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/semantic-completion.mjs",
+        "byte_count": 13992,
+        "sha256": "82188c434b3cb316cf2ed19cba5061c1f826f7d0b206b173233923ca7e14509e"
+      },
+      "reason": "403 active semantic domain derives only from verified continuation scope; raw reply and absent field posture retained."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/wrapper.mjs",
+        "byte_count": 196642,
+        "sha256": "f8af600c9a319477994e1ed4ca1c9c1c935d699059e692a22f1ffd2cd3e73b93"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/wrapper.mjs",
+        "byte_count": 199295,
+        "sha256": "355fa7a63bd4e8c5244329ef8daed823bee297fcbf12a7a7708569f9d796a0c9"
+      },
+      "reason": "396/403 durable non-dispatch refusal plus explicit default-off owner-text state/receipt/recovery and complete physical wire cap; full plan retained."
+    },
+    {
+      "before": {
+        "selector": "are:packages/context-basis-runtime/index.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/context-basis-runtime/index.mjs",
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "index.mjs",
+        "byte_count": 1528,
+        "sha256": "fa56cb7a75b945881c26e5240458583ea69a640b6f23254138cf7c63bf4dcbe2"
+      },
+      "after": {
+        "selector": "are:packages/context-basis-runtime/index.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/context-basis-runtime/index.mjs",
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "index.mjs",
+        "byte_count": 1817,
+        "sha256": "e7194d25fae7c78a252be0d92a7335578e7c2f4bcc0dc60247a659c813435cd4"
+      },
+      "reason": "402 separately named owner-text APIs exported; old v1-v3 readers/defaults unchanged."
+    },
+    {
+      "before": {
+        "selector": "are:src/hook-event-session.mjs",
+        "resolution": "are-relative",
+        "reference": "src/hook-event-session.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/hook-event-session.mjs",
+        "byte_count": 13297,
+        "sha256": "fbd30d595176a90b5ad6a4bb9117c8600fb7bec86e7f7248116203322821d098"
+      },
+      "after": {
+        "selector": "are:src/hook-event-session.mjs",
+        "resolution": "are-relative",
+        "reference": "src/hook-event-session.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/hook-event-session.mjs",
+        "byte_count": 13695,
+        "sha256": "94e60996d80e2c50770fcdd53e9631730364bdf1bb0190fc76c86f08b3f0f8f6"
+      },
+      "reason": "403 one trusted canonical workspace root bound at construction, not inferred from incoming hook events."
+    },
+    {
+      "before": {
+        "selector": "are:src/hosted-hook-control.mjs",
+        "resolution": "are-relative",
+        "reference": "src/hosted-hook-control.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/hosted-hook-control.mjs",
+        "byte_count": 12004,
+        "sha256": "104f77d774da4ea195b6af13907efcbbb69b535247244eb2fae81421486589aa"
+      },
+      "after": {
+        "selector": "are:src/hosted-hook-control.mjs",
+        "resolution": "are-relative",
+        "reference": "src/hosted-hook-control.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/hosted-hook-control.mjs",
+        "byte_count": 12094,
+        "sha256": "aba6bc7699e13dc2aface2e1fd87f4f16e12be8f516cc2736c8cbe177e4ed00d"
+      },
+      "reason": "403 forwards the trusted Host-selected root into existing hook owner without weakening descendant checks."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/context-basis-runtime/src/short-text-symbols.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/context-basis-runtime/src/short-text-symbols.mjs",
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/short-text-symbols.mjs",
+        "byte_count": 10259,
+        "sha256": "c3000c6ac3120aba6379bdab0ff5f8aec8c1388258f3062023ceb10ac3b6d072"
+      },
+      "reason": "402 bounded canonical short-text symbol codec, exact digest and JSON/control preservation, separate schema."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/context-basis-runtime/src/owner-bound-context-delivery.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/context-basis-runtime/src/owner-bound-context-delivery.mjs",
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/owner-bound-context-delivery.mjs",
+        "byte_count": 8979,
+        "sha256": "f404e600012737c56214db89a79929d7d79c1191158d54bda354c840f5e8c635"
+      },
+      "reason": "402 separate v4 producer/reader binds full independent envelope; content/controls/full plan inline, strict cap and legacy refusal."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/compact-native-context-framing.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/compact-native-context-framing.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/compact-native-context-framing.mjs",
+        "byte_count": 7309,
+        "sha256": "004de9ea7e95edddd5b0baa3d4f350ce4c8304104aaeb38ca8d977f37918d9aa"
+      },
+      "reason": "403 explicit bounded v3 manifest/chunks with exact source digests; malformed, mixed, duplicate or missing frames refuse."
+    }
+  ],
+  "review_ref": "development/agent-reasoning-engine/planning/ARE-DSH-OWNER-TEXT-SUCCESSORS-406-2026-10-15.md",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-REVIEWED-DAG-2026-10-11.md",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

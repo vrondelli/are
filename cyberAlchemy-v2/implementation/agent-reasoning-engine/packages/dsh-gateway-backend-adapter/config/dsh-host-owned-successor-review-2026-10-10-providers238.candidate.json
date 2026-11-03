@@ -1,0 +1,145 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "fe53f7994d453419efcd0bad134837f4b175961ff11628df6afabf39bcde4c0a",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-observer236",
+    "material_digest": "2258697b18d0ff75eb0ae76222fbb632dd6bd093cfbd65b12ea48c361c66003c"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-providers238",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 6868,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-are-gateway-process.mjs",
+        "relative_path": "src/web-are-gateway-process.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-are-gateway-process.mjs",
+        "sha256": "7caa35202a986e68356e765ac5abd89e2489854d05a03ad796434cd3eedd46c1"
+      },
+      "after": {
+        "byte_count": 7463,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-are-gateway-process.mjs",
+        "relative_path": "src/web-are-gateway-process.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-are-gateway-process.mjs",
+        "sha256": "bb59b16f99a12a22527b97abee65119a84454c3929f2549d601dbf4fa93bba8a"
+      },
+      "reason": "Actual zero-argument read-only DSH sidecar provider summary: no selected named remote IPC client; absent Codex factory binding/config inspection stays unknown. Shared closed observer contract, no callback, model, session, journal-write or authority effect."
+    },
+    {
+      "before": {
+        "byte_count": 15098,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-gateway-journal-worker.mjs",
+        "relative_path": "src/web-gateway-journal-worker.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-gateway-journal-worker.mjs",
+        "sha256": "2549b19149c15dec1a716ceff27c9481257e249fee2efe81c7e6d9d08e716b52"
+      },
+      "after": {
+        "byte_count": 15190,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-gateway-journal-worker.mjs",
+        "relative_path": "src/web-gateway-journal-worker.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-gateway-journal-worker.mjs",
+        "sha256": "6171f7c5c5ac99a90d1423ef92e16394f510f96522bfa0904b03d4ccde9a1b59"
+      },
+      "reason": "Actual zero-argument read-only DSH sidecar provider summary: no selected named remote IPC client; absent Codex factory binding/config inspection stays unknown. Shared closed observer contract, no callback, model, session, journal-write or authority effect."
+    },
+    {
+      "before": {
+        "byte_count": 17409,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-adapter-observation.mjs",
+        "relative_path": "src/web-adapter-observation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-adapter-observation.mjs",
+        "sha256": "530694fbc62132d235ee424e667b41e6708b8c295c25659dbc4aeaf693960458"
+      },
+      "after": {
+        "byte_count": 17782,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-adapter-observation.mjs",
+        "relative_path": "src/web-adapter-observation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-adapter-observation.mjs",
+        "sha256": "24bd2cfa769ffb2fbeb39920e60bf944174c92316e8888d4e024230086abc9df"
+      },
+      "reason": "Actual zero-argument read-only DSH sidecar provider summary: no selected named remote IPC client; absent Codex factory binding/config inspection stays unknown. Shared closed observer contract, no callback, model, session, journal-write or authority effect."
+    },
+    {
+      "before": {
+        "byte_count": 26071,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "1fc00dfd4be46c1a8f5d0435bf570354d502ea1cd529ada7559ef6d0d045e337"
+      },
+      "after": {
+        "byte_count": 26133,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "906a97e4ee7ed1bfb54452dd57fbf76d3fcdcaf5a4b783ca4b2655d6a4ede072"
+      },
+      "reason": "Actual DSH Host observer reads the owned gateway sidecar provider summary, passes the closed projection into the existing private observation transport, and fails closed on read failure. No provider selection, native activation or readiness promotion."
+    },
+    {
+      "before": {
+        "byte_count": 21571,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-preparation.mjs",
+        "relative_path": "src/web-owned-preparation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-preparation.mjs",
+        "sha256": "5190bc8c8eed6bd46b7e1abd54eefe8decd047bb21443124ba23ada459f38bdb"
+      },
+      "after": {
+        "byte_count": 22293,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-preparation.mjs",
+        "relative_path": "src/web-owned-preparation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-preparation.mjs",
+        "sha256": "65ecf307cb7f797e3ed46500ef75d7622d0994f8fc38370fc2d7e7a1b8508648"
+      },
+      "reason": "Actual DSH owned objective lifecycle consumes explicitly captured trusted per-owner callbacks, checks journal identity before source loading or writes, forwards owner deadline and signal, preserves replay and default deterministic cues. Other provider kinds refused at construction; no CLI IPC provider provisioning or activation."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 2314,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-provider-bindings.mjs",
+        "relative_path": "src/web-owned-provider-bindings.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-provider-bindings.mjs",
+        "sha256": "57ed0c82d7b5cb7555e1fe14bff8aa7116b26fb05dfc5f5796b2a085b0816d9f"
+      },
+      "reason": "Closed bounded trusted per-owner callback capture, no getters invoked, mutation-isolated Map snapshot, objective-only actual consumer ABI. No browser authority, provider loading, endpoint selection or native launch."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/DSH-OWNED-PROVIDER-SEAMS-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/DSH-OWNED-PROVIDER-SEAMS-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "8be94d600ebbd5593842a35e0164d62f73aa19dfbabf523e8c7e51b2d0c61c10",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-outcome-witness260",
+    "material_digest": "e65d959cf5a90a9d5e0b2887e1998b85727f9aa49b721e81625cf2549fede68b"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-outcome-reconciliation261",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 21752,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "d90ae1a89bb60f42a29535c25c2cf37427524abaebc1a1ac21ca62d00b9c6a46"
+      },
+      "after": {
+        "byte_count": 21759,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "d56e93817565f2536c6cecf02c62a0961afd350f51b6ca01e64a5cd2d0cdc224"
+      },
+      "reason": "Explicit owner-verified reconciliation of exact retained local callback outputs with preserved originals, append-only same-inode journal prefixes, Linux kernel exclusion and explicit resumption; no redispatch, automatic repair, external-effect or native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 9210,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-outcome-witness.mjs",
+        "relative_path": "src/provider-outcome-witness.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-outcome-witness.mjs",
+        "sha256": "764c5869a122792d8c28d81a92ecec29a492e87735f22803f882194285b62eb7"
+      },
+      "after": {
+        "byte_count": 9305,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-outcome-witness.mjs",
+        "relative_path": "src/provider-outcome-witness.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-outcome-witness.mjs",
+        "sha256": "1c096175226ef1cda0bb8676a441913bd5c4b9618470b89ac074aa8864118cae"
+      },
+      "reason": "Explicit owner-verified reconciliation of exact retained local callback outputs with preserved originals, append-only same-inode journal prefixes, Linux kernel exclusion and explicit resumption; no redispatch, automatic repair, external-effect or native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 22003,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-recovery-transaction.mjs",
+        "relative_path": "src/provider-recovery-transaction.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-recovery-transaction.mjs",
+        "sha256": "25e093a84da9a00aa5a7d0d736dad2ae763723d420f7bdc7cda1a4df8a15e891"
+      },
+      "after": {
+        "byte_count": 22042,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-recovery-transaction.mjs",
+        "relative_path": "src/provider-recovery-transaction.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-recovery-transaction.mjs",
+        "sha256": "dfb0e894da7c6f860111eb75440ec275d81fcf2225b1bdbe45ce9f10c1b409f4"
+      },
+      "reason": "Explicit owner-verified reconciliation of exact retained local callback outputs with preserved originals, append-only same-inode journal prefixes, Linux kernel exclusion and explicit resumption; no redispatch, automatic repair, external-effect or native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 36912,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "da8870ba186089f18f9aa5374558689e84d3b33de8858dfcc6c99b01d26a1855"
+      },
+      "after": {
+        "byte_count": 37845,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "d32587e2915063dd52aae93838f0122b7063b393baca425043699ca8d4de7035"
+      },
+      "reason": "Explicit owner-verified reconciliation of exact retained local callback outputs with preserved originals, append-only same-inode journal prefixes, Linux kernel exclusion and explicit resumption; no redispatch, automatic repair, external-effect or native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 9128,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "54af3c3df6e2a860840a975c950e2fb823f13b7bc3f3c1316aab734d2007ed38"
+      },
+      "after": {
+        "byte_count": 9279,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "1e9da906604dd38ffb7a6b9599113ab2ac76f90d8b021abd843765e672e6da6c"
+      },
+      "reason": "Explicit owner-verified reconciliation of exact retained local callback outputs with preserved originals, append-only same-inode journal prefixes, Linux kernel exclusion and explicit resumption; no redispatch, automatic repair, external-effect or native qualification."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 18262,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-outcome-reconciliation.mjs",
+        "relative_path": "src/provider-outcome-reconciliation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-outcome-reconciliation.mjs",
+        "sha256": "21e5108def81ff40b3657af77d48af002b17377040fa5bbfb8253a5cfb49cadb"
+      },
+      "reason": "Explicit owner-verified reconciliation of exact retained local callback outputs with preserved originals, append-only same-inode journal prefixes, Linux kernel exclusion and explicit resumption; no redispatch, automatic repair, external-effect or native qualification."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/PROVIDER-OUTCOME-RECONCILIATION-2026-10-11.md",
+  "open_questions_ref": "../../../development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

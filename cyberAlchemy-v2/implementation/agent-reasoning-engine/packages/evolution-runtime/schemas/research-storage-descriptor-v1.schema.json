@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "are.research-storage-descriptor/v1",
+  "title": "Managed research storage descriptor",
+  "description": "Agent supplied metadata only. Host resolvers own consumer and necessity verification. Open questions: ../plans/research-storage-lifecycle-v1/PLAN.md#open-questions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "producer_ref", "consumer_ref", "requirement_ref", "category", "expected_sha256", "expected_bytes", "durable_required"],
+  "properties": {
+    "schema_version": {"const": "are.research-storage-descriptor/v1"},
+    "producer_ref": {"$ref": "#/$defs/identifier"},
+    "consumer_ref": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/identifier"}]},
+    "requirement_ref": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/identifier"}]},
+    "category": {"enum": ["source", "evidence", "receipt", "cache", "scratch"]},
+    "expected_sha256": {"anyOf": [{"type": "null"}, {"type": "string", "pattern": "^[a-f0-9]{64}$"}]},
+    "expected_bytes": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+    "durable_required": {"type": "boolean"}
+  },
+  "$defs": {"identifier": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/-]{0,255}$"}}
+}

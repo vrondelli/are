@@ -1,0 +1,51 @@
+{
+  "schema_version": "are.codex-app-server-protocol-observation/v2",
+  "observation_id": "ARE-CODEX-APP-SERVER-PROTOCOL-OBS-005-CANDIDATE",
+  "predecessor_ref": "codex-app-server-protocol-observation.v4.json",
+  "predecessor_sha256": "ccb635941c2a60715d17428b4d01109064504073d115cc8bb8517320f148f410",
+  "observed_at": "2026-10-08",
+  "observed_codex_version": "codex-cli 0.162.0-alpha.2",
+  "observed_binary_sha256": "3b1015a94344ae22f8556b22ab86f22a2d66a436a36f493a1583088e0831efe1",
+  "generator_command": "codex app-server generate-json-schema --experimental --out <temporary-directory>",
+  "generated_file_count": 447,
+  "generated_bundle_sha256": "0513955b32fe5ffef7033015910b4497a447c2b9d83e4c7c5de6339233adee70",
+  "generated_bundle_digest_method": "SHA-256 of the compact JSON array of {path, sha256} entries sorted by path using code-point order.",
+  "protocol_schema_ref": "codex_app_server_protocol.v2.schemas.json",
+  "protocol_schema_sha256": "9be20dabc0516c68cbe7ad4480affd2953c43ad0e7770a3949663967c00f5ca5",
+  "selected_projection_ref": "codex-app-server-selected-projection.v5.candidate.json",
+  "selected_projection_sha256": "ec7b4f9458ad20a007aa376998b8ab7fa27130c914178ed7d3aef668a6a0e964",
+  "compatible_interface_ref": "../interfaces/codex-app-server-wrapper.contract.json",
+  "compatible_interface_sha256": "a38b798f2abc3e3165a7f5473a9d9b769ec0a7588b4cd81e98c2dafd17d1749e",
+  "observed_surfaces": {
+    "client_requests": [
+      "turn/start",
+      "turn/steer",
+      "turn/interrupt"
+    ],
+    "server_requests": [
+      "item/commandExecution/requestApproval",
+      "item/fileChange/requestApproval",
+      "item/permissions/requestApproval",
+      "item/tool/requestUserInput"
+    ],
+    "server_notifications": [
+      "turn/started",
+      "item/started",
+      "item/completed",
+      "hook/started",
+      "hook/completed",
+      "turn/completed"
+    ]
+  },
+  "inference": "Every selected wrapper interface method remains present in the installed exact-version schemas. A separately selected policy catalogs six additional client requests without admitting them.",
+  "limitations": [
+    "The protocol remains experimental; evidence is bound to this exact generated schema set.",
+    "Generated schemas do not prove behavioral compatibility, exclusive writer ownership, recovery, tools, or release readiness.",
+    "The aggregate generated schema and full bundle are identified by digest only, not copied into repository authority.",
+    "This candidate does not replace the historical default, modify live profiles, qualify stock Desktop, or grant deployment or effect authority."
+  ],
+  "authority_effect": "none",
+  "open_questions": [
+    "Native turn/restart/steer behavior and broader finishing obligations are tracked in ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md."
+  ]
+}

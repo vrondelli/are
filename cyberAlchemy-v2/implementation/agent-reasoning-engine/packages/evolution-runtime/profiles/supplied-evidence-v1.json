@@ -1,0 +1,25 @@
+{
+  "schema_version": "are.evolution-execution-profile/v1",
+  "profile_id": "are.evolution.supplied-evidence-v1",
+  "status": "candidate",
+  "mode": "validate-supplied-evidence",
+  "domain": "interaction-learning",
+  "phase": "interaction-evidence",
+  "stages": ["assess", "package", "retain"],
+  "operations": ["inspect", "admit-phase", "lease-work", "execute-interaction-work", "settle-work", "recover"],
+  "evidence_ingress": "registered-bound-artifacts",
+  "successful_settlement": "source-derived-only",
+  "retention": "candidate-only",
+  "research": {"enabled": false},
+  "upgrade": {"enabled": false},
+  "learning": {"mode": "observe", "apply": false},
+  "resources": {
+    "maximum_tokens": 0,
+    "maximum_cost": 0,
+    "maximum_attempts": 1,
+    "maximum_concurrency": 1,
+    "elapsed_budget": "explicit-envelope"
+  },
+  "open_questions_ref": "../evidence/SUPPLIED-EVIDENCE-PROFILE-2026-10-08.md#open-questions",
+  "authority_effect": "none"
+}

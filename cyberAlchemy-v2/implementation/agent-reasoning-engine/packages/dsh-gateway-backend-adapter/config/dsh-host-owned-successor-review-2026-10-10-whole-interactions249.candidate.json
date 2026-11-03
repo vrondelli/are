@@ -1,0 +1,108 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "69cd345b5137a3ccfd469cde214898689f37bbb4646d582f6f560d9a6059d0e0",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-context-delivery248",
+    "material_digest": "3f681efcb84cb6d6dc56103daad51127ab4f429b7799d3bec3d15879c6df4869"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-whole-interactions249",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 13713,
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/context-basis-runtime/src/lossless-context-packing.mjs",
+        "relative_path": "src/lossless-context-packing.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/context-basis-runtime/src/lossless-context-packing.mjs",
+        "sha256": "3a5110efbdb73523fb15b39c654b3feb1bd39c8f2107462fc7664a667d2d32e2"
+      },
+      "after": {
+        "byte_count": 14526,
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/context-basis-runtime/src/lossless-context-packing.mjs",
+        "relative_path": "src/lossless-context-packing.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/context-basis-runtime/src/lossless-context-packing.mjs",
+        "sha256": "a72d61502397d9917b3cb8de31e80702f31c4bc3860088d30d5efbb0ce850827"
+      },
+      "reason": "Whole-feature interactions249: bounded lossless identity packing, exact mixed requirements and trusted Host feedback retirement; independent receipts and unchanged defaults."
+    },
+    {
+      "before": {
+        "byte_count": 148029,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "relative_path": "src/wrapper.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "sha256": "de088fad47cd4e270cc16d54d20986ddf21617f6dcd71f5dcff900e0908c87c2"
+      },
+      "after": {
+        "byte_count": 148326,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "relative_path": "src/wrapper.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "sha256": "aabece425563c7e00846ac8db8f727ed90131d69f5dc26be5843ba98c86892ad"
+      },
+      "reason": "Whole-feature interactions249: bounded lossless identity packing, exact mixed requirements and trusted Host feedback retirement; independent receipts and unchanged defaults."
+    },
+    {
+      "before": {
+        "byte_count": 6765,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/model-entry-receipt.mjs",
+        "relative_path": "src/model-entry-receipt.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/model-entry-receipt.mjs",
+        "sha256": "d943ceee95c1c314da88e5473d96375a84158ae5fd69b5684461f3d75ab1d523"
+      },
+      "after": {
+        "byte_count": 6808,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/model-entry-receipt.mjs",
+        "relative_path": "src/model-entry-receipt.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/model-entry-receipt.mjs",
+        "sha256": "9f34648e3a930014c8fbc59dd94ec28bf08532cf7e13649a69bb3dcb4faf844e"
+      },
+      "reason": "Whole-feature interactions249: bounded lossless identity packing, exact mixed requirements and trusted Host feedback retirement; independent receipts and unchanged defaults."
+    },
+    {
+      "before": {
+        "byte_count": 8704,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/plan-requirement-projection.mjs",
+        "relative_path": "src/plan-requirement-projection.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/plan-requirement-projection.mjs",
+        "sha256": "5635baf640f67c357bcce35b3208ac9de88efc75c771d07bd1b72b4f230f12ca"
+      },
+      "after": {
+        "byte_count": 9223,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/plan-requirement-projection.mjs",
+        "relative_path": "src/plan-requirement-projection.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/plan-requirement-projection.mjs",
+        "sha256": "9eb12a27e14f7e0902a697413907d101a5906123c1e0af5a4bd9f78b9b730b7a"
+      },
+      "reason": "Whole-feature interactions249: bounded lossless identity packing, exact mixed requirements and trusted Host feedback retirement; independent receipts and unchanged defaults."
+    }
+  ],
+  "additions": [],
+  "review_ref": "../codex-app-server-wrapper/docs/FULL-FEATURE-INTERACTIONS-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/FULL-FEATURE-INTERACTIONS-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

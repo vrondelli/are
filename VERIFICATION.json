@@ -1,0 +1,58 @@
+{
+  "schema_version": "are.private-source-verification/v1",
+  "date": "2026-11-03",
+  "status": "passed-selected-checks",
+  "node": {
+    "expected": "26.8.1",
+    "observed": "26.8.1"
+  },
+  "source_files_verified": 2153,
+  "doctor": "PASS",
+  "test_batches": {
+    "core": {
+      "tests": 159,
+      "pass": 159,
+      "fail": 0,
+      "skipped": 0
+    },
+    "standalone": {
+      "tests": 2,
+      "pass": 2,
+      "fail": 0,
+      "skipped": 0
+    },
+    "initial_extensions": {
+      "tests": 38,
+      "pass": 34,
+      "fail": 4,
+      "skipped": 0
+    },
+    "operational_selection_rerun": {
+      "tests": 8,
+      "pass": 8,
+      "fail": 0,
+      "skipped": 0
+    }
+  },
+  "resolved_initial_failures": {
+    "count": 4,
+    "cause": "Source packager excluded the six JSON fixture inputs read by operational-selection-v1.test.mjs.",
+    "repair": "Retained exactly those six inputs; all eight tests in the affected file then passed. No runtime or test code was changed."
+  },
+  "distinct_selected_tests_passing_in_final_state": 199,
+  "scope": "Core router/consequence, context/packing, reasoning state, journal, conversation; standalone Core and DSH source packaging; MCP, Evolution protocol/coordination and operational selection fixtures.",
+  "unrun": [
+    "full development test matrix",
+    "DSH dependency installation and installed adapter qualification",
+    "native Companion build and installer qualification",
+    "live provider/model evaluation",
+    "historical campaign reconstruction"
+  ],
+  "log_sha256": {
+    "core": "0175a474229b42dc76d4fcacdb5ea157781dd4fa21e6f5f5b009d8ff4361eee7",
+    "standalone": "11fb05fd4aa415ed0d708684db706b1dcce9493637bf5c14694114287776e81a",
+    "initial_extensions": "0ff3aee43582010ab224be5ecf255621573fe6d99d8e55b0192df79148ae4dc5",
+    "operational_selection_rerun": "8b9a9d12d8389938e088ced7b9893d34e85dba66e725825d0d75bf6cdfc3b2d8"
+  },
+  "open_questions_ref": "README.md#open-questions"
+}

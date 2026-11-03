@@ -1,0 +1,21 @@
+{
+  "schema_version": "minted-build-receipt/v1",
+  "authority": "generated-verification-evidence",
+  "status": "pass",
+  "project_id": "agent-reasoning-engine",
+  "language": {
+    "profile_id": "agent-reasoning-engine-development",
+    "profile_version": "0.1",
+    "profile_digest": "db6dc85ecf7b3a203d4e5cf7c4e546a644b97fe4666e4e91617c0b080ce97f5b",
+    "kinds_digest": "bc800afdca36fa701a13ec611e7ee0ef928a4c8d259d48dfac2880a3cc8cbbc4",
+    "relationships_digest": "19790f73c6d1a401a37a1eeb90f1477fd53d388d2116102c414d9172893cb81f"
+  },
+  "source_set_digest": "5ef0abc61aed5581f14ff6b3f0e8968697d02a5ffe7693c0328fc9bab1434a37",
+  "artifacts": {
+    "graph_digest": "e64cf03b3fe8ab41b3967dd788ced4a0728d50244179fbc28556c8edfb2cb98d",
+    "source_manifest_digest": "679dd8d8b87440d1bc27b2547c123236845811eb54f0c2378315dc2b67b74b2e",
+    "markdown_view_digest": "6f01fe87a15771da3a2b9db32b00143542e657f77e2397a7589475c689a05e08",
+    "markdown_content_digest": "311824ba5141b287df1a52cd15d3fc599b66ecb215a50afb79c9e689b683d7e5"
+  },
+  "generator_version": "minted-project-tools/v1"
+}

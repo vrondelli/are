@@ -1,0 +1,54 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "987057b1cc3af9ef2c4a5dce1c97c3680b4a627efb52c5d6700baa54bdb810f4",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-outcome-observability262",
+    "material_digest": "746d3f521a9c7541c45371fd1f34f01bbf182da774c67302ddd21dd477da34df"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-provider-history264",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 9279,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "1e9da906604dd38ffb7a6b9599113ab2ac76f90d8b021abd843765e672e6da6c"
+      },
+      "after": {
+        "byte_count": 9399,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "d84c0a1e6b4152f3c9c36ddcb6474f425bf2e424afb5431d4317d1d2ab3b1886"
+      },
+      "reason": "Explicit owner-verified bounded historical journal/witness projection for a fresh process; content-free counts/source digest/time, no live/death/external-effect/recovery permission, polling or service startup. Source-only/offline qualification."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 4333,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-history-observation.mjs",
+        "relative_path": "src/provider-history-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-history-observation.mjs",
+        "sha256": "18e3cc5f6552d0c4a4a7234bd7819752eb24336bc354e430dfa6ac6791d319f6"
+      },
+      "reason": "Explicit owner-verified bounded historical journal/witness projection for a fresh process; content-free counts/source digest/time, no live/death/external-effect/recovery permission, polling or service startup. Source-only/offline qualification."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/PROVIDER-HISTORY-RUNTIME-2026-10-11.md",
+  "open_questions_ref": "../../../development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}
+

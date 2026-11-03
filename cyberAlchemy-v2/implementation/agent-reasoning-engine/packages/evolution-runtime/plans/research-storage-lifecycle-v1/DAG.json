@@ -1,0 +1,32 @@
+{
+  "schema_version": "are.candidate-construction-dag/v1",
+  "objective": "Prevent unnecessary durable research data before persistence",
+  "status": "candidate-local-prototype",
+  "authority_effect": "none",
+  "execution_effect": "none",
+  "admitted_execution_state": false,
+  "user_request": "plan in a dag,review the plan and implement",
+  "scope": "P1-P4 opt-in small-artifact construction and offline verification, not live benchmark migration or existing archive cleanup",
+  "current_product_frontier": "P1-P4 locally implemented and storage-tested; real producer integration remains the next bounded construction target",
+  "implementation_evidence_ref": "../../evidence/RESEARCH-STORAGE-PROTOTYPE.v1.json",
+  "tasks": [
+    {"task_id": "R0", "title": "Review necessity boundaries and integration", "depends_on": [], "lane": "product-construction", "evidence_refs": ["REVIEW.md"]},
+    {"task_id": "P1", "title": "Pure closed descriptor and necessity policy", "depends_on": ["R0"], "lane": "product-construction", "evidence_refs": ["../../src/research-storage-policy-v1.mjs", "../../test/research-storage-policy-v1.test.mjs"]},
+    {"task_id": "P2", "title": "Artifact owner facade with shared content and consumer references", "depends_on": ["P1"], "lane": "product-construction", "evidence_refs": ["../../src/research-storage-lifecycle-v1.mjs", "../../test/research-storage-lifecycle-v1.test.mjs"]},
+    {"task_id": "P3", "title": "Bounded leased scratch and interruption safe settlement", "depends_on": ["P2"], "lane": "product-construction", "evidence_refs": ["../../src/research-storage-lifecycle-v1.mjs", "../../test/research-storage-lifecycle-v1.test.mjs"]},
+    {"task_id": "P4", "title": "Offline rehearsal producer canary", "depends_on": ["P3"], "lane": "product-construction", "evidence_refs": ["../../src/research-storage-canary-v1.mjs", "../../test/research-storage-canary-v1.test.mjs"]},
+    {"task_id": "V1", "title": "Local prototype regression and result review", "depends_on": ["P4"], "lane": "product-construction", "evidence_refs": ["REVIEW.md"]},
+    {"task_id": "P5", "title": "Later reference safe durable collection", "depends_on": ["P2", "P3"], "lane": "product-construction", "disposition": "deferred"},
+    {"task_id": "P6", "title": "Conditional streaming bulk source adapter", "depends_on": ["P4"], "lane": "product-construction", "disposition": "deferred"},
+    {"task_id": "P7", "title": "Full product verification after required extensions", "depends_on": ["V1", "P5", "P6"], "lane": "product-construction", "disposition": "deferred-conditional-bulk-scope"}
+  ],
+  "dependency_layers": [["R0"], ["P1"], ["P2"], ["P3"], ["P4", "P5"], ["V1", "P6"], ["P7"]],
+  "topological_order": ["R0", "P1", "P2", "P3", "P4", "P5", "V1", "P6", "P7"],
+  "operational_residue": [
+    {"task": "Historical archive classification and approved cleanup reconciliation", "owner": "archive operator", "blocks_current_prototype": false},
+    {"task": "WSL VHD compaction or relocation", "owner": "host operator", "blocks_current_prototype": false},
+    {"task": "Real benchmark producer migration with concrete evidence requirements and backing storage budgets", "owner": "runtime owner", "blocks_current_prototype": false},
+    {"task": "Policy activation for an exact managed root and producer scope", "owner": "runtime owner", "blocks_current_prototype": false}
+  ],
+  "open_questions_ref": "PLAN.md#open-questions"
+}

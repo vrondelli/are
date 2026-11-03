@@ -1,0 +1,18 @@
+{
+  "schema_version": "cav2-agent-reasoning-engine-system-ontology-projection/v1",
+  "status": "candidate",
+  "deterministic_runs": 2,
+  "equal_graph_bytes": true,
+  "equal_system_ontology_bytes": true,
+  "source_graph_digest": "e64cf03b3fe8ab41b3967dd788ced4a0728d50244179fbc28556c8edfb2cb98d",
+  "system_ontology_digest": "60c8b60d4de15ac98ab40d166dc33bf94095ab9bd8d42b8131d96f6d57a26e8f",
+  "profile_id": "agent-reasoning-engine-development",
+  "profile_version": "0.1",
+  "profile_digest": "db6dc85ecf7b3a203d4e5cf7c4e546a644b97fe4666e4e91617c0b080ce97f5b",
+  "profile_release_admission": "not-granted",
+  "implementation_binding_status": "not_evaluable",
+  "static_conformance_status": "not_evaluable",
+  "runtime_evidence_status": "not_evaluable",
+  "authority_effect": "none",
+  "claim_limit": "Two-run deterministic candidate projection only; no profile or system-ontology admission, implementation acceptance, conformance, publication, release, deployment, or external effect."
+}

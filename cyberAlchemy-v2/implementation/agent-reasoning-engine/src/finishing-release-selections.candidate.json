@@ -1,0 +1,56 @@
+{
+  "schema_version": "are.finishing-release-selections/v2",
+  "client": {
+    "schema_version": "are.finishing-client-selection/v1",
+    "decision_id": "stock-codex",
+    "selection_scope": "first-local-release-client-target",
+    "selected_client": "are-owned-controlled-client",
+    "user_answer": "ARE-owned controlled client first; stock Desktop remains a separately qualified integration",
+    "decision_record_ref": "repo:development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#codex-release-target-decision-2026-10-08",
+    "candidate_profile": {
+      "source_ref": "are:packages/codex-app-server-wrapper/profiles/repository-codex-0162-alpha17.candidate.json",
+      "sha256": "6484e502714ed1eaec7da10b9404b2e1f7124381b47884c737436381a11a3896",
+      "profile_id": "are-owned-codex-0162-alpha17-candidate",
+      "observed_codex_version": "codex-cli 0.162.0-alpha.17.2"
+    },
+    "profile_posture": "construction-candidate-only",
+    "stock_desktop": "separately-qualified-integration",
+    "qualification": "unqualified",
+    "current_chat_control": false,
+    "authority_effect": "none",
+    "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions"
+  },
+  "learning": {
+    "schema_version": "are.finishing-learning-selection/v1",
+    "decision_id": "finishing-learning",
+    "selection_scope": "first-local-release-default-learning-mode",
+    "selected_default_mode": "observe",
+    "user_answer": "Observe (recommended)",
+    "decision_record_ref": "repo:development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#learning-startup-decision-2026-10-08",
+    "lesson_application": "disabled-in-observe",
+    "semantic_interpreter": null,
+    "qualification": "unqualified",
+    "live_activation_authorized": false,
+    "authority_effect": "none",
+    "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions"
+  },
+  "evolution": {
+    "schema_version": "are.finishing-evolution-selection/v1",
+    "decision_id": "finishing-evolution",
+    "selection_scope": "first-local-release-evolution-mode",
+    "selected_mode": "validate-supplied-evidence",
+    "user_answer": "Validate supplied evidence first (recommended)",
+    "decision_record_ref": "repo:development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#evolution-startup-decision-2026-10-08",
+    "research": "disabled",
+    "upgrade": "disabled",
+    "lesson_application": "disabled-in-observe",
+    "operational_profile_ref": "are:packages/evolution-runtime/profiles/supplied-evidence-v1.json",
+    "profile_posture": "candidate-reference-not-currentness-proof",
+    "qualification": "unqualified",
+    "live_activation_authorized": false,
+    "authority_effect": "none",
+    "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions"
+  },
+  "authority_effect": "none",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions"
+}

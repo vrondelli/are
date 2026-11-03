@@ -1,0 +1,122 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "a4d1055eae108804ca2496663371696f87c6e9945dd41c5c45ef9629fe91c406",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-semantic-observation244",
+    "material_digest": "701f4fda46da950ea3de01d2021a57c5bd50bb79e8c7df157f2cf8631357c9ca"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-codex-semantic245",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 9835,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/thread-observation-client.mjs",
+        "relative_path": "src/thread-observation-client.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/thread-observation-client.mjs",
+        "sha256": "1829e37635adcfa1c24d2f7b9c710dff63d0cd973d8f0ce793bef463c26142cc"
+      },
+      "after": {
+        "byte_count": 10001,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/thread-observation-client.mjs",
+        "relative_path": "src/thread-observation-client.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/thread-observation-client.mjs",
+        "sha256": "85009f220a833a7e0c9a1841328623073d5cc8f936cd4b7505c76afe73fe29d0"
+      },
+      "reason": "Closed checkpoint-derived controlled-Codex semantic observation and completion durability preserve exact owner evidence; source-only offline review."
+    },
+    {
+      "before": {
+        "byte_count": 32423,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/thread-observation.mjs",
+        "relative_path": "src/thread-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/thread-observation.mjs",
+        "sha256": "7a7690890c9a2bdfb0298665e3c094b2fe930299ed2f9d6a8e59da709da06e83"
+      },
+      "after": {
+        "byte_count": 33020,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/thread-observation.mjs",
+        "relative_path": "src/thread-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/thread-observation.mjs",
+        "sha256": "6c906f8e91a3fe09a63e0e8d420d94488d980dbc90635db6da61f30f6e2caa68"
+      },
+      "reason": "Closed checkpoint-derived controlled-Codex semantic observation and completion durability preserve exact owner evidence; source-only offline review."
+    },
+    {
+      "before": {
+        "byte_count": 145458,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "relative_path": "src/wrapper.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "sha256": "1c6ca9931d41b9d6911f2d246228b48439a6a27cf004458946ef2d933a22680b"
+      },
+      "after": {
+        "byte_count": 146009,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "relative_path": "src/wrapper.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "sha256": "dcb9d6ba64bb3c6cd7f3b7f65972dd9735afbfad32b416b006faa69fe7ed2a31"
+      },
+      "reason": "Closed checkpoint-derived controlled-Codex semantic observation and completion durability preserve exact owner evidence; source-only offline review."
+    },
+    {
+      "before": {
+        "byte_count": 133055,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-owned-preparation.test.mjs",
+        "relative_path": "test/web-owned-preparation.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-owned-preparation.test.mjs",
+        "sha256": "6a502d53ba21131a4a857b015919842392554f101a27ddf51dcc5f87e785b296"
+      },
+      "after": {
+        "byte_count": 133229,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-owned-preparation.test.mjs",
+        "relative_path": "test/web-owned-preparation.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-owned-preparation.test.mjs",
+        "sha256": "750c0beca21eab1124c3c51a01ced7faaac608c6bfd5ff12ab43c4aba94321c6"
+      },
+      "reason": "Repair mode-preflight-only fixture to provide the required read-only getSession interface while throwing if any source read occurs; retain unchanged durable policy checks. Runtime admission is not weakened."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 5372,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/codex-semantic-observation.mjs",
+        "relative_path": "src/codex-semantic-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/codex-semantic-observation.mjs",
+        "sha256": "05cbf3a4f21a8467d247e6e0050533b8d11b29d14064834d7403a0f2c94cc4fe"
+      },
+      "reason": "Closed content-free read projection from existing verified Codex preparation checkpoints and completion frontiers; no activity inference or provider calls."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/CODEX-SEMANTIC-OBSERVATION-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/CODEX-SEMANTIC-OBSERVATION-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

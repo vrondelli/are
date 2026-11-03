@@ -1,0 +1,224 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "6865713de6e107a6c6e1ba8586ebebba30d85aba39ffa60298795ca1ca604385",
+    "manifest_id": "dsh-web-host-owned-finishing379-04-2026-10-14",
+    "material_digest": "2ced17ca6d3424f3d724ccab9683894250a5a6d7497bbec889c6c94946fa6e80"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-finishing379-05-2026-10-14",
+  "replacements": [],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/native-acknowledgement-contract.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/native-acknowledgement-contract.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/native-acknowledgement-contract.mjs",
+        "byte_count": 4173,
+        "sha256": "c7a95b14b626a02563c1c84a90ee3ac79dab376d7d98de1949bc36a89177abb4"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/native-admission-diagnostic.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/native-admission-diagnostic.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/native-admission-diagnostic.mjs",
+        "byte_count": 3845,
+        "sha256": "17643ab08f02e446ec6dabb55b93899a12b4451d8fdcf24466806a2017007dc0"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/native-dispatch-provenance.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/native-dispatch-provenance.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/native-dispatch-provenance.mjs",
+        "byte_count": 3320,
+        "sha256": "463e87fd4843c874fc2082091a2b87ee5a368583468bcacbde7fcf135a7911cb"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/native-history-reader.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/native-history-reader.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/native-history-reader.mjs",
+        "byte_count": 4597,
+        "sha256": "d7da0b7a2eb4ae716c516bbc31b6a0fe866d2268cb71283379bfb80847f25fcb"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/native-response-envelope.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/native-response-envelope.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/native-response-envelope.mjs",
+        "byte_count": 973,
+        "sha256": "20acc831d46fb44ca852f6ed74a0a471d814206fc08db35545ec48a9ed314598"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/native-turn-history.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/native-turn-history.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/native-turn-history.mjs",
+        "byte_count": 6583,
+        "sha256": "5678f9942952cbfa13616f44d4c79907cb7ab73628e4285a7b13e04cc80ae80a"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/no-dispatch-retirement.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/no-dispatch-retirement.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/no-dispatch-retirement.mjs",
+        "byte_count": 4056,
+        "sha256": "fccfb105e864e554bf49f3066cb6b20379cd46e83fc75cc4c2065cbae0709059"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/owned-native-refusal-codes.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/owned-native-refusal-codes.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/owned-native-refusal-codes.mjs",
+        "byte_count": 19055,
+        "sha256": "6bfe51ff9505907a55d40bf1108917b404133d223b5abe1bab67d75789bca576"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/owned-recovered-gateway-client.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/owned-recovered-gateway-client.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/owned-recovered-gateway-client.mjs",
+        "byte_count": 9328,
+        "sha256": "da117076528b07c6fd7fd1a1cf34baee15f27911b1218be03e1a3d5a676c263b"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/prepared-continuation-contract.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/prepared-continuation-contract.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/prepared-continuation-contract.mjs",
+        "byte_count": 5328,
+        "sha256": "f77e47c4bfd863582a1e7ca9e27321c920f27d4419862d2ecd89f2f0d143822c"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/prepared-prompt-evidence.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/prepared-prompt-evidence.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/prepared-prompt-evidence.mjs",
+        "byte_count": 7694,
+        "sha256": "517133d6d95037917fc0075e4d431f3b45fa6a31811e29634dd038173aab9363"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/private-history-commit-observer.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/private-history-commit-observer.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/private-history-commit-observer.mjs",
+        "byte_count": 16032,
+        "sha256": "da765bde9e86ead32569ff2a471f00f36d4cdb1c41d44a421d2abc68dc94fbcb"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/private-history-coverage.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/private-history-coverage.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/private-history-coverage.mjs",
+        "byte_count": 11333,
+        "sha256": "ccefae750e76e8d7a8227c200809e6d6d9d6bc84b374bb0cbcdd2b12b1516e4d"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/private-history-qualification.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/private-history-qualification.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/private-history-qualification.mjs",
+        "byte_count": 5879,
+        "sha256": "203bc018ab78bb698d7e792f0a741efd460d3442941e2ab88922de97bf1b19c9"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/private-history-writer-success.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/private-history-writer-success.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/private-history-writer-success.mjs",
+        "byte_count": 2640,
+        "sha256": "e3207c1d038bc8466dc294ddf8b0625b9e8c742569bfde64aa87c860f9c7aa31"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/private-origin-association.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/private-origin-association.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/private-origin-association.mjs",
+        "byte_count": 13556,
+        "sha256": "f2784b536fa39916ae4442dcd0cda137c6590b10be651933a1ddf7ae2f90d7cd"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    }
+  ],
+  "review_ref": "implementation/agent-reasoning-engine/packages/codex-app-server-wrapper/evidence/hooks-cli-dsh-source-successor-379.report.md",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-REVIEWED-DAG-2026-10-11.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

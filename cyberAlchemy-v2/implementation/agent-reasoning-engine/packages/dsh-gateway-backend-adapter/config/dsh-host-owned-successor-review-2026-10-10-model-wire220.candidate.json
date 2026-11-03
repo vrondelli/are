@@ -1,0 +1,99 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "fe837f9273371127978ed87cb187fc3b6de28e10097b7e4dfb69a7000a13476f",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-codex-alpha17-217",
+    "material_digest": "b4b323cb01933f417d8ae1c6be8449ea898537082deca55169d6320bc321851d"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-model-wire220",
+  "replacements": [
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/installed-successor-executable.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/installed-successor-executable.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/installed-successor-executable.mjs",
+        "byte_count": 3125,
+        "sha256": "9c92299e8f328de4ef8e45939a0b42f4765f0b44133906ca307cab5940e800bc"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/installed-successor-executable.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/installed-successor-executable.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/installed-successor-executable.mjs",
+        "byte_count": 3758,
+        "sha256": "834c4efcedf07538053bc23b4dcfb1a7d9d6d5a2933b77ad1a9eea0ed0daf9b2"
+      },
+      "reason": "Admit only exact structured managed loopback provider/header overrides; still hash fixed executable and refuse wrapper, remote mode and extra app-server arguments."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/restricted-host-profile.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/restricted-host-profile.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/restricted-host-profile.mjs",
+        "byte_count": 14880,
+        "sha256": "9db31995de35862d9e3ab81cd9ca3bb489de156eace905f67d1c19d89447e26a"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/restricted-host-profile.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/restricted-host-profile.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/restricted-host-profile.mjs",
+        "byte_count": 16090,
+        "sha256": "b51b8e3d82e96b7c5da73b6dc5866ef8ad13d9c365913f9f826ede852678a157"
+      },
+      "reason": "Verify fixed successor executable before diagnostic native spawn; match structured binding with effective provider expectation; retain legacy transport."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway.mjs",
+        "byte_count": 213369,
+        "sha256": "4744e188fbec0f4000f933a062a60204387b181ea8caefa99108f69e0195a2ae"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway.mjs",
+        "byte_count": 213640,
+        "sha256": "1bd3e9ba32433ee0517b2e282698bd93585c26c0e8c820acad08fa1ef4f620b6"
+      },
+      "reason": "Require model-wire guard expectation and restricted home for binding-bearing backend; retain per-session fixed executable/bound argv verification."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-model-wire-binding.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/managed-model-wire-binding.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/managed-model-wire-binding.mjs",
+        "byte_count": 2080,
+        "sha256": "f06dcc18682357e6311453ca82057ee1ff679bdf18087b8f5d88268d9801b47b"
+      },
+      "reason": "Pure closed structured launch binding, exact literal dependency; integrity only, not native qualification or activation."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/MANAGED-MODEL-WIRE-SUCCESSOR-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/MANAGED-MODEL-WIRE-SUCCESSOR-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

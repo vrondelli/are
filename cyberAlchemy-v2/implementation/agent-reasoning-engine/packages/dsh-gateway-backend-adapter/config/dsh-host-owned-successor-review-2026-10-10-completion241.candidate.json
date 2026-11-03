@@ -1,0 +1,299 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "fe53f7994d453419efcd0bad134837f4b175961ff11628df6afabf39bcde4c0a",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-observer236",
+    "material_digest": "2258697b18d0ff75eb0ae76222fbb632dd6bd093cfbd65b12ea48c361c66003c"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-completion241",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 6868,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-are-gateway-process.mjs",
+        "relative_path": "src/web-are-gateway-process.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-are-gateway-process.mjs",
+        "sha256": "7caa35202a986e68356e765ac5abd89e2489854d05a03ad796434cd3eedd46c1"
+      },
+      "after": {
+        "byte_count": 8919,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-are-gateway-process.mjs",
+        "relative_path": "src/web-are-gateway-process.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-are-gateway-process.mjs",
+        "sha256": "ac1aaaed076b58dd36e43c270bb16276a43b436a8edbb0328c0c6369653b7ecc"
+      },
+      "reason": "Dedicated ARE process independently verifies opt-in objective endpoint and credentials before journals, constructs actual DSH owned callback, exposes content-free captured bindings/transport state, locally cancels before orderly close. No native/model launch or readiness promotion."
+    },
+    {
+      "before": {
+        "byte_count": 15098,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-gateway-journal-worker.mjs",
+        "relative_path": "src/web-gateway-journal-worker.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-gateway-journal-worker.mjs",
+        "sha256": "2549b19149c15dec1a716ceff27c9481257e249fee2efe81c7e6d9d08e716b52"
+      },
+      "after": {
+        "byte_count": 16024,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-gateway-journal-worker.mjs",
+        "relative_path": "src/web-gateway-journal-worker.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-gateway-journal-worker.mjs",
+        "sha256": "80cdd1849918baa08ffa1c6133be6b9f9241773d57fb22316a8863e5926830f3"
+      },
+      "reason": "Verified descriptor crosses private WorkerData; gateway-only token supplied only to isolated sidecar env, never argv/readiness/native harness. Same real preparation path and read-only observer; opt-in and independent child verification."
+    },
+    {
+      "before": {
+        "byte_count": 17409,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-adapter-observation.mjs",
+        "relative_path": "src/web-adapter-observation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-adapter-observation.mjs",
+        "sha256": "530694fbc62132d235ee424e667b41e6708b8c295c25659dbc4aeaf693960458"
+      },
+      "after": {
+        "byte_count": 17782,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-adapter-observation.mjs",
+        "relative_path": "src/web-adapter-observation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-adapter-observation.mjs",
+        "sha256": "24bd2cfa769ffb2fbeb39920e60bf944174c92316e8888d4e024230086abc9df"
+      },
+      "reason": "Actual zero-argument read-only DSH sidecar provider summary: no selected named remote IPC client; absent Codex factory binding/config inspection stays unknown. Shared closed observer contract, no callback, model, session, journal-write or authority effect."
+    },
+    {
+      "before": {
+        "byte_count": 26071,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "1fc00dfd4be46c1a8f5d0435bf570354d502ea1cd529ada7559ef6d0d045e337"
+      },
+      "after": {
+        "byte_count": 28079,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "e40530d8976fedd1559638b1c3ae93aefbfbe3ee10bdc811a7e0f391743d9a9f"
+      },
+      "reason": "Paired private selection path/SHA CLI preflight derives actual local Host owner; consumes private token before native imports and rejects layered-env restoration before runProfile. Existing native verified environment preserved, defaults unchanged; native behavior not tested here."
+    },
+    {
+      "before": {
+        "byte_count": 21571,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-preparation.mjs",
+        "relative_path": "src/web-owned-preparation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-preparation.mjs",
+        "sha256": "5190bc8c8eed6bd46b7e1abd54eefe8decd047bb21443124ba23ada459f38bdb"
+      },
+      "after": {
+        "byte_count": 23818,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-preparation.mjs",
+        "relative_path": "src/web-owned-preparation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-preparation.mjs",
+        "sha256": "371f0f9f86d8985fe10327303134049e6c6bb1d280a7cc49e8a50cffe1a9fcd2"
+      },
+      "reason": "Actual owned DSH preparation compiles explicitly selected intent/correction through durable scoped predecessor, binds record/event/context/checkpoint, rechecks writer and sources after callbacks and blocks partial-write faults before successors. Defaults and whole plan/cap preserved."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-handoff-observation.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/provider-handoff-observation.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/provider-handoff-observation.mjs",
+        "byte_count": 8392,
+        "sha256": "06370f2f59dac81d25069cd4116b2662162324215c14f5b65c4a46c4f44ccd3d"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-handoff-observation.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/provider-handoff-observation.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/provider-handoff-observation.mjs",
+        "byte_count": 8817,
+        "sha256": "2cdee32caf85707bb24b960c2ef9210c676ffe9c699c54de721113d127daddb8"
+      },
+      "reason": "Shared content-free read-only projection accepts actual DSH owned-preparation captured inspection without constructing a disconnected Codex factory. Backend/source/digest validation and closed public shape retained; qualification remains unqualified."
+    },
+    {
+      "before": {
+        "byte_count": 132593,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-owned-preparation.test.mjs",
+        "relative_path": "test/web-owned-preparation.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-owned-preparation.test.mjs",
+        "sha256": "380c32f91051722e468101b6e53fdfac3d7738d9a7d42fd8069c5bc176edc5dc"
+      },
+      "after": {
+        "byte_count": 133055,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-owned-preparation.test.mjs",
+        "relative_path": "test/web-owned-preparation.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-owned-preparation.test.mjs",
+        "sha256": "6a502d53ba21131a4a857b015919842392554f101a27ddf51dcc5f87e785b296"
+      },
+      "reason": "Explicitly retain the previously recorded238 offline-only fixture lease correction: three long positive round-trip instances request600000ms and assert current binding before restart; helper default60000ms, production expiry/cap and expired-owner negatives unchanged. No additional test source edit in239; earlier immutable review predates this recorded correction."
+    },
+    {
+      "before": {
+        "byte_count": 50402,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-prompt-permit.mjs",
+        "relative_path": "src/web-prompt-permit.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-prompt-permit.mjs",
+        "sha256": "ce3d750c05f6d8fbcf71c680b6285b5d26f57547ec75bb004896c05c4d07d11b"
+      },
+      "after": {
+        "byte_count": 50965,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-prompt-permit.mjs",
+        "relative_path": "src/web-prompt-permit.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-prompt-permit.mjs",
+        "sha256": "9fb90961b9151200ea1dfc3134feeb4b8a5356ae7569897ff25d51213d7b0c85"
+      },
+      "reason": "Closed admission verifies actual intent record schema/digests and joins exact request, conversation scope, thread, objective state/resolution and context envelope; rejects stripping/forging/mismatched projection, default shapes unchanged."
+    },
+    {
+      "before": {
+        "byte_count": 30060,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-learning.mjs",
+        "relative_path": "src/web-owned-learning.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-learning.mjs",
+        "sha256": "add5ca54540b18371e5aaf50ccf4c2e734f08d7b882a64a13bcb27da12b373a9"
+      },
+      "after": {
+        "byte_count": 28910,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-learning.mjs",
+        "relative_path": "src/web-owned-learning.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-learning.mjs",
+        "sha256": "dee5346dfd40b6e94122b76bbfb979925f3d83437751870b6af3e16134f22aef"
+      },
+      "reason": "Use extracted native completion evidence join; original source/admission/edit selection and learning mode remain owned. Exact terminal turn/status/range/answer/model-entry checks before learning; no semantic callback or live qualification."
+    },
+    {
+      "before": {
+        "byte_count": 8659,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/semantic-completion.mjs",
+        "relative_path": "src/semantic-completion.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/semantic-completion.mjs",
+        "sha256": "6fbea40777dc3822912b0cd229fadb1ef40bb4dd512f34e82ddc6e247e52ff05"
+      },
+      "after": {
+        "byte_count": 11744,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/semantic-completion.mjs",
+        "relative_path": "src/semantic-completion.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/semantic-completion.mjs",
+        "sha256": "aed5c8abf4f051aa3287e53a2a5dea0d6374aa18fd1554d87f0535e3da06ee20"
+      },
+      "reason": "Strengthen actual shared evaluator joins: frozen envelope epoch/request, exact unique journal binding and observed completion, inner identity and exact runtime-cut receipt. Fail before callbacks; portable offline regression, no activation."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 3781,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-provider-bindings.mjs",
+        "relative_path": "src/web-owned-provider-bindings.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-provider-bindings.mjs",
+        "sha256": "ed508e9e0abf8d1b9a08ba45b8a451964b853480fa52997dede3eb69e409afca"
+      },
+      "reason": "Closed captured objective-only or exact objective+intent+correction callback bundle, immutable owner-specific methods and actual feature inspection. Semantic/remote seed unsupported, no getter invocation or browser authority."
+    },
+    {
+      "pin": {
+        "byte_count": 3745,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-provider-selection.mjs",
+        "relative_path": "src/web-provider-selection.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-provider-selection.mjs",
+        "sha256": "4a2202cc01484fa967f496ce55c7401533483cd6510731456a023f53ed376b78"
+      },
+      "reason": "Real Host-derived opt-in verified endpoint supports the actual objective-only or objective+intent+correction ABI. Private credentials/environment guards retained; no activation or interpreter qualification."
+    },
+    {
+      "pin": {
+        "byte_count": 12136,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-intent.mjs",
+        "relative_path": "src/web-owned-intent.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-intent.mjs",
+        "sha256": "fbfcf07587d10680b2734d8988a5d6617934bbdb8ad7a4b7d7a5881fa18c0608"
+      },
+      "reason": "Actual shared intent lifecycle consumer owned by DSH fsync ledger; closed scoped predecessor/record/recovery, one bounded abort deadline, post-callback owner recheck, independent checkpoint and strict context projection. No fake factory/second writer/model call/default enablement/semantic completion shortcut."
+    },
+    {
+      "pin": {
+        "byte_count": 4680,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-completion-evidence.mjs",
+        "relative_path": "src/web-completion-evidence.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-completion-evidence.mjs",
+        "sha256": "fa25418054a9c78e21305dc9d1d200d23bf6720a2549549012943838bf9d454b"
+      },
+      "reason": "Extract pure DSH completion evidence decoder used by private learning owner, no fabricated Codex completion or semantic enablement. Caller retains current binding/checkpointed source selection; decoder reusable independently of policy."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/SEMANTIC-COMPLETION-BINDING-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/SEMANTIC-COMPLETION-BINDING-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

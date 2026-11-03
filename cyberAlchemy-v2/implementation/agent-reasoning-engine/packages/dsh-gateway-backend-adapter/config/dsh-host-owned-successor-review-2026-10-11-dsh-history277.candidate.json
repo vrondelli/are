@@ -1,0 +1,53 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "7e99f5b25afe842f0558e59b7593f77934ac23924729c6e109f7469b0f415bae",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-packaged-history276",
+    "material_digest": "a6e70baf644ba6a2f4b1da72aed2d9b68fb9afd8447c2a26a63ed0410921bd4e"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-dsh-history277",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 30846,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "086ad37c878060283013d791929fd5d7f925498b247c612f4c7fa55b20658b5c"
+      },
+      "after": {
+        "byte_count": 32425,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "ae93227f28685aa58b3f5bb8af161f986530a45830f6721afb508be3b68fb05b"
+      },
+      "reason": "Existing Host explicitly selects paired pinned bootstrap/history profiles, reuses actual Host-local owner before native construction, rechecks selected data immediately before existing ready handoff and never spawns another Companion or publishes credentials to native environment."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 5587,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/managed-host-profile.mjs",
+        "relative_path": "src/managed-host-profile.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/managed-host-profile.mjs",
+        "sha256": "27e4ddaa36d6679bb6b12c8b5b5cf242ea2366eb7d6566e8715fa76b1ef91647"
+      },
+      "reason": "DSH-owned profile/options boundary reuses shipped Core reader/selection and actual captured owner; independently pinned opt-in only, closed six-value data handoff, clean retained restart and late drift/unknown ownership refusal with no discovery or default promotion."
+    }
+  ],
+  "review_ref": "../../apps/desktop-companion/docs/DSH-MANAGED-HISTORY-PROFILE-2026-10-11.md",
+  "open_questions_ref": "repo:development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "are.dsh-finishing-source-recipe/v1",
+  "ancestor": {
+    "parent_ref": "config/dsh-host-owned-companion-observation279.parent.candidate.json",
+    "review_ref": "config/dsh-host-owned-successor-review-2026-10-11-child-cleanup281.candidate.json",
+    "parent_file_sha256": "c6911aae3b10ee1596a664afbf9e146ca358e839ed053ebdb2896e3f2871f554",
+    "review_file_sha256": "23c2988eeb13fd77db7ee35a8a4ba39db5bf3f7e6a5767e87ef2dc79dce155eb",
+    "manifest_id": "dsh-web-host-owned-child-cleanup281-2026-10-11",
+    "material_digest": "33feb6c4066908d9ad42d86d05bcaa6a82dd073bd0360fc77ed4b407388ab279"
+  },
+  "steps": [
+    {
+      "parent_ref": "config/dsh-host-owned-finishing379-01.parent.candidate.json",
+      "review_ref": "config/dsh-host-owned-successor-review-2026-10-14-finishing379-01.candidate.json",
+      "replacements": 16,
+      "additions": 0
+    },
+    {
+      "parent_ref": "config/dsh-host-owned-finishing379-02.parent.candidate.json",
+      "review_ref": "config/dsh-host-owned-successor-review-2026-10-14-finishing379-02.candidate.json",
+      "replacements": 16,
+      "additions": 0
+    },
+    {
+      "parent_ref": "config/dsh-host-owned-finishing379-03.parent.candidate.json",
+      "review_ref": "config/dsh-host-owned-successor-review-2026-10-14-finishing379-03.candidate.json",
+      "replacements": 15,
+      "additions": 1
+    },
+    {
+      "parent_ref": "config/dsh-host-owned-finishing379-04.parent.candidate.json",
+      "review_ref": "config/dsh-host-owned-successor-review-2026-10-14-finishing379-04.candidate.json",
+      "replacements": 0,
+      "additions": 16
+    },
+    {
+      "parent_ref": "config/dsh-host-owned-finishing379-05.parent.candidate.json",
+      "review_ref": "config/dsh-host-owned-successor-review-2026-10-14-finishing379-05.candidate.json",
+      "replacements": 0,
+      "additions": 16
+    },
+    {
+      "parent_ref": "config/dsh-host-owned-finishing379-06.parent.candidate.json",
+      "review_ref": "config/dsh-host-owned-successor-review-2026-10-14-finishing379-06.candidate.json",
+      "replacements": 0,
+      "additions": 16
+    },
+    {
+      "parent_ref": "config/dsh-host-owned-finishing379-07.parent.candidate.json",
+      "review_ref": "config/dsh-host-owned-successor-review-2026-10-14-finishing379-07.candidate.json",
+      "replacements": 0,
+      "additions": 8
+    }
+  ],
+  "final_material_digest": "bda5cde1cd213f0289a75a9226dc0bf43a92dc33a3afb902aee7db7db4916685",
+  "final_source_pin_count": 507,
+  "runtime_manifest_ref": "config/dsh-web-host-owned-runtime-finishing379.candidate.json",
+  "source_roles_ref": "config/dsh-source-roles-finishing379.candidate.json",
+  "source_admission": "explicit-reviewed-deltas-only",
+  "qualification": "unqualified",
+  "authority_effect": "none",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-REVIEWED-DAG-2026-10-11.md#open-questions"
+}

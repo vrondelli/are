@@ -1,0 +1,23 @@
+{
+  "name": "@cyberalchemy/module-port",
+  "version": "0.1.0-candidate",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "description": "Candidate synchronous capability port for optional ARE modules; authority effect none.",
+  "exports": {
+    ".": "./index.mjs",
+    "./semantic-text": "./semantic-text.mjs",
+    "./alch-semantic-adapter": "./alch-semantic-adapter.mjs",
+    "./native-semantic-adapter": "./native-semantic-adapter.mjs",
+    "./context-sources": "./context-sources.mjs",
+    "./route-availability": "./route-availability.mjs",
+    "./static-composition": "./static-composition.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": "26.8.1"
+  }
+}

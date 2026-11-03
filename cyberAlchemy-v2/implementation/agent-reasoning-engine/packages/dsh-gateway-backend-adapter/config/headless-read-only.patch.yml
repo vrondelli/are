@@ -1,0 +1,5 @@
+# Headless-only extension of read-only.patch.yml. The pinned base enables
+# this worker, but its subagents service is deliberately disabled by ARE.
+# Disable the dependent worker too; do not re-enable delegation to make boot pass.
+- id: workflow-worker-thread
+  disabled: true

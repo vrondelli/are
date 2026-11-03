@@ -1,0 +1,108 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "43dd141cf475bc3271f9767e83ece152f64b6c3c8f4b9a25067daf660c1956ef",
+    "manifest_id": "dsh-web-host-owned-test-effects409-qualification-2026-10-15",
+    "material_digest": "325da8cc7202d649391d3bbd2a4a8dd8a48cd24bff94f657c362f195c32af114"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-test-effects409-qualification-consumers-2026-10-15",
+  "replacements": [
+    {
+      "before": {
+        "selector": "adapter:test/fixtures/packaged-web-host.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/fixtures/packaged-web-host.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/fixtures/packaged-web-host.mjs",
+        "byte_count": 5341,
+        "sha256": "e4dd0c7ddf9c56db42df356779057e6b7f0d35fb620cc605105d9f8240f51b7e"
+      },
+      "after": {
+        "selector": "adapter:test/fixtures/packaged-web-host.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/fixtures/packaged-web-host.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/fixtures/packaged-web-host.mjs",
+        "byte_count": 5434,
+        "sha256": "3ddd85d510350b747a617a9c64693108cf8adfa311f7962ae4a3e868ea6372ff"
+      },
+      "reason": "Explicit test-effects409 qualified consumer selection or408 native-only test gate; no runtime graph/default promotion or native effect."
+    },
+    {
+      "before": {
+        "selector": "adapter:test/fixtures/source-successor-selection.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/fixtures/source-successor-selection.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/fixtures/source-successor-selection.mjs",
+        "byte_count": 4254,
+        "sha256": "b56cbdb0bd986482b7dee38d1c74b62d2b23530c2b2eea5e2f79e3e3f979bbb1"
+      },
+      "after": {
+        "selector": "adapter:test/fixtures/source-successor-selection.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/fixtures/source-successor-selection.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/fixtures/source-successor-selection.mjs",
+        "byte_count": 4843,
+        "sha256": "15628c2fc059aba565e9821c1d067b3a933cd2060ea7690040eff5d7ccc67161"
+      },
+      "reason": "Explicit test-effects409 qualified consumer selection or408 native-only test gate; no runtime graph/default promotion or native effect."
+    },
+    {
+      "before": {
+        "byte_count": 5630,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-cli-gateway-loss.test.mjs",
+        "relative_path": "test/web-host-cli-gateway-loss.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-cli-gateway-loss.test.mjs",
+        "sha256": "2973e2d65827360bb699637ccf7a5104f607ee183ec5ced4f1b4562b16590572"
+      },
+      "after": {
+        "byte_count": 5692,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-cli-gateway-loss.test.mjs",
+        "relative_path": "test/web-host-cli-gateway-loss.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-cli-gateway-loss.test.mjs",
+        "sha256": "0f9853f5032f653ae33880cfe46941a435059c83173ff55dea9351848a240af2"
+      },
+      "reason": "Explicit test-effects409 qualified consumer selection or408 native-only test gate; no runtime graph/default promotion or native effect."
+    },
+    {
+      "before": {
+        "byte_count": 38480,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-cli.test.mjs",
+        "relative_path": "test/web-host-cli.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-cli.test.mjs",
+        "sha256": "70260957d4969bbbcabeec42dbd48ab187671bc6523de8269ae6301b0978c703"
+      },
+      "after": {
+        "byte_count": 38542,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-cli.test.mjs",
+        "relative_path": "test/web-host-cli.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-cli.test.mjs",
+        "sha256": "c49a7ea3e63d56e5bae132b09ea35668ccd0c337a614ae3a5c2f2f4d5973a886"
+      },
+      "reason": "Explicit test-effects409 qualified consumer selection or408 native-only test gate; no runtime graph/default promotion or native effect."
+    }
+  ],
+  "additions": [],
+  "review_ref": "repo:development/agent-reasoning-engine/planning/ARE-DSH-TEST-SOURCE-SUCCESSORS-409-2026-10-15.md",
+  "open_questions_ref": "repo:development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

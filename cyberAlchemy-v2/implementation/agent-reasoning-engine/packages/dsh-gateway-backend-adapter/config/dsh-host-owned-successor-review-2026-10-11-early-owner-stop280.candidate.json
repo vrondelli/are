@@ -1,0 +1,85 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "c6911aae3b10ee1596a664afbf9e146ca358e839ed053ebdb2896e3f2871f554",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-companion-observation279",
+    "material_digest": "f1a5458f858978517f8c69cafc27388e41b05596e501ed50c5d9e1dd655b0257"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-early-owner-stop280-2026-10-11",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 33823,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "d5488a87f17141dcf81fd036f6f7dec278564da7097ff5d557b002c9ffd617b8"
+      },
+      "after": {
+        "byte_count": 34600,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "2c00092f8d1521326aaf63e042ac3836280191e0e257f51710cf349038d736f6"
+      },
+      "reason": "Capture owner stop before startup and gate later resource admission; retain constructors and existing cleanup ownership."
+    },
+    {
+      "before": {
+        "byte_count": 57579,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "2d86016073f8ab768c567afd686823812ce8b391b9a7ddb584446913b940f767"
+      },
+      "after": {
+        "byte_count": 58243,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "fd77e9ca2ce65a6efd512a1cb4a71a964c19a115dc6f66a0b337a69e797b2021"
+      },
+      "reason": "Capture owner stop before startup and gate later resource admission; retain constructors and existing cleanup ownership."
+    },
+    {
+      "before": {
+        "byte_count": 6935,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "relative_path": "src/managed-companion-lifecycle.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "sha256": "4e2c26a0c8887c37b2ebd28e5708c148b0b4be849e40235d243be8e7e9696114"
+      },
+      "after": {
+        "byte_count": 7632,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "relative_path": "src/managed-companion-lifecycle.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "sha256": "0437900930d1d3072f191b91fe1461c5020cba1f9fbbd34d2e1c28a302553e4e"
+      },
+      "reason": "Capture owner stop before startup and gate later resource admission; retain constructors and existing cleanup ownership."
+    }
+  ],
+  "additions": [],
+  "review_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/MANAGED-HOST-EARLY-STOP-2026-10-11.md",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

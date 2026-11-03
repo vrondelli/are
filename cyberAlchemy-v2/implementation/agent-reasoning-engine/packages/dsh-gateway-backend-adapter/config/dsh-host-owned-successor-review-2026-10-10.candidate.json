@@ -1,0 +1,76 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "2c0062d7ae31a8e0bd94f8ea9dcff2050dc590ad5a5205ad102e705d3603c895",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-06-owned-recovery110",
+    "material_digest": "060fcc7757456656566a1b1622a2d51fac85d5297ca0e6f772f3748dafb7f14f"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-reviewed190",
+  "replacements": [
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/diagnostics.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/diagnostics.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/diagnostics.mjs",
+        "byte_count": 1254,
+        "sha256": "fd975bc2fec1914039f66f118d113282194dd1ffc0b62e8f506177db0a732af2"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/diagnostics.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/diagnostics.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/diagnostics.mjs",
+        "byte_count": 1358,
+        "sha256": "406f9105197714a91ffdcb7cba713f2d8195353cfff96400b1103ef64bdf523c"
+      },
+      "reason": "Shared content-free hosted read failure classification; imports the explicitly added pure read-diagnostic source. No model retry or host effect."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/windows-client-host.mjs",
+        "byte_count": 110891,
+        "sha256": "94910b0add79e09b4d4287bd368bc902020a232e298354659781047f988ce0e6"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/windows-client-host.mjs",
+        "byte_count": 113699,
+        "sha256": "ef5a51190238484ea4316e0ffc530c0c5a2b05e2956550b3010ae19dd23c9932"
+      },
+      "reason": "Exact current Host: correlated pending HTTP replies, verified feedback policy, read-only terminal recovery proof and typed read diagnostics; source consumers reviewed, no ID-only fallback or authentication claim."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/client/read-diagnostic.js",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/client/read-diagnostic.js",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "client/read-diagnostic.js",
+        "byte_count": 3827,
+        "sha256": "108062f10b121f9ac90bd3c0ada984cedf2cc0efa99283db840aaafcf1beaa68"
+      },
+      "reason": "Required static re-export target of diagnostics.mjs; pure closed allowlists and content-free failure labels, no further imports or effects."
+    }
+  ],
+  "review_ref": "evidence/REVIEWED-GRAPH-SUCCESSOR-2026-10-10.md",
+  "open_questions_ref": "evidence/REVIEWED-GRAPH-SUCCESSOR-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

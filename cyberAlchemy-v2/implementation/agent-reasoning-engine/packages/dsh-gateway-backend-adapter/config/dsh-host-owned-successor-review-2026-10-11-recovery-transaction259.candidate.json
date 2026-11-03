@@ -1,0 +1,168 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "8face778005444c7f33c3f6ee892e8dfc634c7fea43c0aa5836f28d853a58af8",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-provider-reclamation258",
+    "material_digest": "a96354ff1d115a771e71ba460caa24d60828e305006c4afb6926a3c6f2cf4568"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-recovery-transaction259",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 3234,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-recovery-fence.mjs",
+        "relative_path": "src/provider-recovery-fence.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-recovery-fence.mjs",
+        "sha256": "710053e455df9eac90a0d64ca61dd3514d45ccf896017b26c5db80fdee515583"
+      },
+      "after": {
+        "byte_count": 3747,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-recovery-fence.mjs",
+        "relative_path": "src/provider-recovery-fence.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-recovery-fence.mjs",
+        "sha256": "acb2e2f7373299211f43ba3d6e9da377f0d38487460cc17ef17d403a23dc4024"
+      },
+      "reason": "Explicit interrupted completed-only recovery with immutable transaction binding, locally verified recovery guards and same-network-namespace kernel claim; original journal/outcome ownership unchanged, no automatic action."
+    },
+    {
+      "before": {
+        "byte_count": 5626,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-socket-witness.mjs",
+        "relative_path": "src/provider-socket-witness.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-socket-witness.mjs",
+        "sha256": "115d6c1cd97c12c9dacf2c9601e5318ccfb918fefa4f41b4e2235150e122ab88"
+      },
+      "after": {
+        "byte_count": 5728,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-socket-witness.mjs",
+        "relative_path": "src/provider-socket-witness.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-socket-witness.mjs",
+        "sha256": "c253dfdf33bb2c0689ca8ec2a908f6fed4b46500f51c15174f465681c395eb19"
+      },
+      "reason": "Explicit interrupted completed-only recovery with immutable transaction binding, locally verified recovery guards and same-network-namespace kernel claim; original journal/outcome ownership unchanged, no automatic action."
+    },
+    {
+      "before": {
+        "byte_count": 17549,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "923b208158cb742cec589b56e93be895afe150608746e364ed448e2bf75c8182"
+      },
+      "after": {
+        "byte_count": 17556,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "5175dab21ecaaa329164f5a652eaa0b0b2ccdcd75abb0d0c319814c6cbb0ac39"
+      },
+      "reason": "Explicit interrupted completed-only recovery with immutable transaction binding, locally verified recovery guards and same-network-namespace kernel claim; original journal/outcome ownership unchanged, no automatic action."
+    },
+    {
+      "before": {
+        "byte_count": 9054,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-reclamation.mjs",
+        "relative_path": "src/gateway-provider-reclamation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-reclamation.mjs",
+        "sha256": "60993c2883fe0eca2f6da4907f6809da4127a663bbf04e4d827ab25f06cfd557"
+      },
+      "after": {
+        "byte_count": 9533,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-reclamation.mjs",
+        "relative_path": "src/gateway-provider-reclamation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-reclamation.mjs",
+        "sha256": "b79f11079ddb0c470cdc7356bed5b1698279b1d7b6fa75326737489cb6162d29"
+      },
+      "reason": "Explicit interrupted completed-only recovery with immutable transaction binding, locally verified recovery guards and same-network-namespace kernel claim; original journal/outcome ownership unchanged, no automatic action."
+    },
+    {
+      "before": {
+        "byte_count": 34770,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "7d8c6e3d0ded8a5e0477067ac3eb6557fe1ba45b178da1644cb90047829244d2"
+      },
+      "after": {
+        "byte_count": 36485,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "7fbefa3f6a0bd1e42c279315978965e8eacae66ac76bbd1bd48456eb34237409"
+      },
+      "reason": "Explicit interrupted completed-only recovery with immutable transaction binding, locally verified recovery guards and same-network-namespace kernel claim; original journal/outcome ownership unchanged, no automatic action."
+    },
+    {
+      "before": {
+        "byte_count": 8983,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "62da81f1f7edb170ed499161c814981a9b723ab5b1d59452e3fa3e110c209f6b"
+      },
+      "after": {
+        "byte_count": 9086,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "089fb5130c4074e32618232b3e8b9ef9a2790f92d20645f5c73c5de528fc3bdd"
+      },
+      "reason": "Explicit interrupted completed-only recovery with immutable transaction binding, locally verified recovery guards and same-network-namespace kernel claim; original journal/outcome ownership unchanged, no automatic action."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 22003,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-recovery-transaction.mjs",
+        "relative_path": "src/provider-recovery-transaction.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-recovery-transaction.mjs",
+        "sha256": "25e093a84da9a00aa5a7d0d736dad2ae763723d420f7bdc7cda1a4df8a15e891"
+      },
+      "reason": "Strict private original/current/archive/guard transaction capture, explicit crash-released exclusive resume and bounded retained-evidence continuation; partial/corrupt/unknown evidence refused, no provider or operational effects."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/PROVIDER-RECOVERY-TRANSACTION-2026-10-11.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/PROVIDER-RECOVERY-TRANSACTION-2026-10-11.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

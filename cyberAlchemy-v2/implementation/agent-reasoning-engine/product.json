@@ -1,0 +1,373 @@
+{
+  "schema_version": "are.product-profile/v2",
+  "product_id": "cyberalchemy-agent-reasoning-engine",
+  "version": "0.10.0-rc.1",
+  "status": "stability-candidate",
+  "node_runtime": "26.8.1",
+  "repository_profile": "packages/codex-app-server-wrapper/profiles/repository-v1.json",
+  "source_roots": [
+    "cyberAlchemy-v2/agent-routing/capabilities/are-cli",
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/bin",
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/fixtures",
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/scripts",
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/src",
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/schemas",
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/test",
+    "cyberAlchemy-v2/agent-reasoning-engine",
+    "cyberAlchemy-v2/ontology/product",
+    "cyberAlchemy-v2/capability"
+  ],
+  "source_files": [
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/package.json",
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/product.json",
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/runtime-authority.json",
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/README.md",
+    "cyberAlchemy-v2/implementation/agent-reasoning-engine/RELEASE.md"
+  ],
+  "closure_exclusions": [
+    "/evidence/",
+    "/receipts/",
+    "/planning/",
+    "/runs/",
+    "/.runtime/",
+    "/.tmp-",
+    "/node_modules/",
+    "/target/",
+    "/__pycache__/",
+    "/implementation/cyberalchemy-tui/",
+    "/agent-reasoning-engine/research/",
+    "/implementation/agent-reasoning-engine/benchmarks/contextbench-v1/",
+    "/implementation/agent-reasoning-engine/benchmarks/external-context-v1/",
+    "/implementation/agent-reasoning-engine/benchmarks/glm-episodes-v1/",
+    "/implementation/agent-reasoning-engine/benchmarks/glm-fitting-v1/",
+    "/implementation/agent-reasoning-engine/scripts/freeze-tested-product-candidate.mjs/",
+    "/implementation/agent-reasoning-engine/scripts/prepare-release-candidate.mjs/",
+    "/implementation/agent-reasoning-engine/packages/evolution-runtime/research/",
+    "/implementation/agent-reasoning-engine/packages/evolution-runtime/research-records/",
+    "/implementation/agent-reasoning-engine/packages/evolution-runtime/bin/review-cycle-exemplars.mjs/",
+    "/implementation/agent-reasoning-engine/packages/evolution-runtime/test/benchmark-research-v1.test.mjs/",
+    "/implementation/agent-reasoning-engine/packages/evolution-runtime/test/hen-candidate-view-v1.test.mjs/",
+    "/implementation/agent-reasoning-engine/packages/evolution-runtime/test/hen-hint-compression-v1.test.mjs/",
+    "/implementation/agent-reasoning-engine/packages/evolution-runtime/test/hen-tokenizer-qualification-v1.test.mjs/",
+    "/implementation/agent-reasoning-engine/packages/evolution-runtime/test/review-cycle-exemplars.test.mjs/",
+    "/implementation/agent-reasoning-engine/packages/evolution-runtime/test/research-dag.test.mjs/",
+    "/implementation/agent-reasoning-engine/packages/evolution-runtime/test/research-work.test.mjs/"
+  ],
+  "components": [
+    {
+      "component_id": "desktop-companion",
+      "path": "apps/desktop-companion",
+      "required": false,
+      "layer": "extension",
+      "maturity": "candidate",
+      "default_enabled": false,
+      "install_posture": "optional",
+      "source_manifest": {"kind": "tauri-json", "path": "src-tauri/tauri.conf.json"},
+      "source_dependencies": ["dsh-gateway-backend-adapter", "evolution-supplied-evidence-source", "are-mcp-server"],
+      "closure_exclusions": ["dist"]
+    },
+    {
+      "component_id": "module-port",
+      "path": "packages/module-port",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required",
+      "closure_exclusions": [
+        "test/alch-semantic-adapter.test.mjs"
+      ]
+    },
+    {
+      "component_id": "intent-route-resolver",
+      "path": "packages/intent-route-resolver",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    },
+    {
+      "component_id": "request-decision-router",
+      "path": "packages/request-decision-router",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    },
+    {
+      "component_id": "request-intent-runtime",
+      "path": "packages/request-intent-runtime",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required",
+      "closure_exclusions": [
+        "scripts/benchmark-requirement-latency.mjs"
+      ]
+    },
+    {
+      "component_id": "context-basis-runtime",
+      "path": "packages/context-basis-runtime",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    },
+    {
+      "component_id": "reasoning-state-runtime",
+      "path": "packages/reasoning-state-runtime",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    },
+    {
+      "component_id": "reasoning-policy-runtime",
+      "path": "packages/reasoning-policy-runtime",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    },
+    {
+      "component_id": "evolution-runtime",
+      "path": "packages/evolution-runtime",
+      "required": false,
+      "layer": "research",
+      "maturity": "experimental",
+      "default_enabled": false,
+      "install_posture": "development-only",
+      "required_source_files": ["bin/evolve.mjs", "bin/research-dag.mjs", "bin/research-work.mjs"]
+    },
+    {
+      "component_id": "evolution-supplied-evidence-source",
+      "path": "packages/evolution-runtime",
+      "required": false,
+      "layer": "extension",
+      "maturity": "candidate",
+      "default_enabled": false,
+      "install_posture": "optional",
+      "export_source_files": [
+        "research/g03-beam-r1/managed-event-runner-v1.mjs",
+        "research/g03-beam-r1/managed-event-reader-v1.mjs"
+      ],
+      "source_files": [
+        "package.json",
+        "research-storage.mjs",
+        "bin/coordinate.mjs",
+        "bin/kernel.mjs",
+        "bin/observe.mjs",
+        "bin/observe-gateway-signals.mjs",
+        "profiles/supplied-evidence-v1.json",
+        "registry/cycle-definitions.v1.json",
+        "schemas/cycle-policies-v1.schema.json",
+        "SOURCE-VIEWS.md"
+      ],
+      "test_source_files": [
+        "test/protocol-v1.test.mjs",
+        "test/durable-kernel-v1.test.mjs",
+        "test/coordination-v1.test.mjs",
+        "test/interaction-coordinator-binding-v1.test.mjs",
+        "test/operational-selection-v1.test.mjs",
+        "test/interaction-learning-cycle-v1.test.mjs",
+        "test/interaction-learning-cycle-boundaries.test.mjs",
+        "test/gateway-signal-record.test.mjs",
+        "test/gateway-signal-intake.test.mjs",
+        "test/gateway-signal-observer.test.mjs",
+        "test/sqlite-ledger-store-v1.test.mjs"
+      ]
+    },
+    {
+      "component_id": "runtime-journal",
+      "path": "packages/runtime-journal",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    },
+    {
+      "component_id": "semantic-input-runtime",
+      "path": "packages/semantic-input-runtime",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    },
+    {
+      "component_id": "semantic-judgment-evaluator",
+      "path": "packages/semantic-judgment-evaluator",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    },
+    {
+      "component_id": "module-port-distribution-envelope",
+      "path": "packages/module-port-distribution-envelope",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    },
+    {
+      "component_id": "aci-binding-contract",
+      "path": "packages/aci-binding-contract",
+      "required": false,
+      "layer": "extension",
+      "maturity": "candidate",
+      "default_enabled": false,
+      "install_posture": "optional"
+    },
+    {
+      "component_id": "codex-app-server-wrapper",
+      "path": "packages/codex-app-server-wrapper",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required",
+      "test_source_files": [
+        "test/managed-child-shutdown.test.mjs",
+        "test/provider-history-collector.test.mjs",
+        "test/full-feature-composition.test.mjs",
+        "test/full-feature-interactions.test.mjs",
+        "test/provider-lifetime-observation.test.mjs",
+        "test/gateway-provider-bootstrap.test.mjs",
+        "test/managed-host-startup-stop.test.mjs",
+        "test/gateway-wrapper-factory.test.mjs"
+      ],
+      "closure_exclusions": [
+        "test/interaction-learning.test.mjs",
+        "test/continuity-renderer.test.mjs"
+      ]
+    },
+    {
+      "component_id": "dsh-gateway-backend-adapter",
+      "path": "packages/dsh-gateway-backend-adapter",
+      "required": false,
+      "layer": "extension",
+      "maturity": "experimental",
+      "default_enabled": false,
+      "install_posture": "optional",
+      "test_source_files": [
+        "test/dsh-graph-successor.test.mjs",
+        "test/dsh-offline-successor-package.test.mjs",
+        "test/source-successor-selection.test.mjs",
+        "test/web-host-cli.test.mjs",
+        "test/web-host-cli-gateway-loss.test.mjs",
+        "test/fixtures/packaged-web-host.mjs",
+        "test/fixtures/source-successor-selection.mjs"
+      ],
+      "install": {
+        "method": "npm-ci",
+        "working_directory": "packages/dsh-gateway-backend-adapter",
+        "lockfile": "packages/dsh-gateway-backend-adapter/package-lock.json",
+        "command": "npm ci --ignore-scripts",
+        "network_policy": "operator-controlled-no-implicit-download"
+      }
+    },
+    {
+      "component_id": "are-mcp-server",
+      "path": "packages/are-mcp-server",
+      "required": false,
+      "layer": "extension",
+      "maturity": "candidate",
+      "default_enabled": false,
+      "install_posture": "optional"
+    },
+    {
+      "component_id": "coding-agent-runtime",
+      "path": "packages/coding-agent-runtime",
+      "required": false,
+      "layer": "extension",
+      "maturity": "experimental",
+      "default_enabled": false,
+      "install_posture": "optional"
+    },
+    {
+      "component_id": "conversation-runtime",
+      "path": "packages/conversation-runtime",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    },
+    {
+      "component_id": "real-reasoning-benchmark",
+      "path": "benchmarks/real-reasoning-v1",
+      "required": false,
+      "layer": "research",
+      "maturity": "experimental",
+      "default_enabled": false,
+      "install_posture": "development-only"
+    }
+  ],
+  "integrations": [
+    {
+      "integration_id": "codex-desktop-bridge",
+      "path": "../../development/agent-reasoning-engine/codex-integration",
+      "required": false,
+      "layer": "extension",
+      "maturity": "candidate",
+      "default_enabled": false,
+      "install_posture": "optional"
+    },
+    {
+      "integration_id": "are-product-package",
+      "path": "../../agent-reasoning-engine",
+      "required": true,
+      "layer": "core",
+      "maturity": "candidate",
+      "default_enabled": true,
+      "install_posture": "required"
+    }
+  ],
+  "entrypoints": {
+    "decide": "bin/are.mjs decide",
+    "codex_continuation": "bin/are.mjs codex-continuation",
+    "hook": "bin/are.mjs hook",
+    "test_native_prompt_hook": "bin/are.mjs hook native-test",
+    "test_native_hook_events": "bin/are.mjs hook native-events-test",
+    "doctor": "bin/are.mjs doctor --json",
+    "closure": "bin/are.mjs closure --json",
+    "candidate_freeze": "bin/are.mjs candidate freeze",
+    "candidate_inspect": "bin/are.mjs candidate inspect --json",
+    "gateway": "bin/are.mjs gateway",
+    "managed_session": "bin/are.mjs managed-session",
+    "gateway_backend_adapter_contract": "packages/codex-app-server-wrapper/src/backend-adapter.mjs",
+    "dsh_gateway_backend_adapter": "packages/dsh-gateway-backend-adapter/index.mjs",
+    "mcp": "packages/are-mcp-server/bin/are-mcp-server.mjs",
+    "benchmark": "bin/are.mjs benchmark",
+    "benchmark_scorecard": "../../agent-reasoning-engine/benchmark-scorecard.json",
+    "improve": "bin/are.mjs improve",
+    "coding_agent_demo": "bin/are.mjs coding-agent demo --approve",
+    "coding_agent_live_demo": "bin/are.mjs coding-agent live-demo --approve",
+    "test_all": "bin/are.mjs test",
+    "test_native_gateway_hooks": "bin/are.mjs hook native-gateway-test",
+    "distribution_materialize": "scripts/materialize-distribution.mjs <empty-output-directory>"
+  },
+  "stability_contract": {
+    "default_semantic_evaluation": "disabled",
+    "default_effect_authority": "none",
+    "unknown_or_stale_bindings": "fail-closed",
+    "reasoning_state": "append-only-checkpointed",
+    "session_resumption": "authenticated-acknowledged",
+    "cache_telemetry": "exact-bound-or-unobserved",
+    "external_retrieval": "exact-corpus-bound",
+    "engine_evolution": "measured-recommend-only-by-default",
+    "desktop_mcp": "local-stdio-nonauthorizing-with-write-approval",
+    "publication": "separate"
+  },
+  "authority_effect": "none"
+}

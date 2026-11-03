@@ -1,0 +1,120 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "7747d5955b189272ff4e9a4aeeff7c2b37733ab1407622fa91493c5eb69c6c24",
+    "manifest_id": "dsh-web-host-owned-finishing379-06-2026-10-14",
+    "material_digest": "004595a6c9f70b63560ffa0ba442c1ea69228345b677bb3a2456a0447ee2a0bb"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-finishing379-07-2026-10-14",
+  "replacements": [],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/intent-route-resolver/src/native-sha256.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/intent-route-resolver/src/native-sha256.mjs",
+        "package_name": "@cyberalchemy/intent-route-resolver",
+        "package_version": "0.1.0",
+        "relative_path": "src/native-sha256.mjs",
+        "byte_count": 699,
+        "sha256": "06c3b60fe9310cde5a59fa7aeaffa4a67d4a25199b770e4784291f6cbcf73a28"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/reasoning-state-runtime/native-sha256.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/reasoning-state-runtime/native-sha256.mjs",
+        "package_name": "@cyberalchemy/reasoning-state-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "native-sha256.mjs",
+        "byte_count": 312,
+        "sha256": "8d9951d3de1475c1c506f287a21bf7d31f297fda4eb8a52995592320a5118803"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:src/hook-projection.mjs",
+        "resolution": "are-relative",
+        "reference": "src/hook-projection.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/hook-projection.mjs",
+        "byte_count": 7101,
+        "sha256": "39d42485737e4cd63cce9cc1b51d46dbe574117f0c8e84f534d5fed109eeadae"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:src/prompt-continuation-binding.mjs",
+        "resolution": "are-relative",
+        "reference": "src/prompt-continuation-binding.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/prompt-continuation-binding.mjs",
+        "byte_count": 4753,
+        "sha256": "822bdea26c30862c0597f8a8880302685966368e698334793b57d0d169366267"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:apps/desktop-companion/scripts/package-codex-runtime.mjs",
+        "resolution": "are-relative",
+        "reference": "apps/desktop-companion/scripts/package-codex-runtime.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "apps/desktop-companion/scripts/package-codex-runtime.mjs",
+        "byte_count": 14503,
+        "sha256": "1ab9ddfe3dd5ff548f47ed029e1558b8248e08889b75ed9c5ab9dae9b19ae623"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/source-owner-workspace.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/source-owner-workspace.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/source-owner-workspace.mjs",
+        "byte_count": 1370,
+        "sha256": "888b5752bce137958448079e8cc01ba27f40d300905abb55bf07111dd826789c"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "adapter:src/native-owned-lifecycle.mjs",
+        "resolution": "adapter-relative",
+        "reference": "src/native-owned-lifecycle.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "src/native-owned-lifecycle.mjs",
+        "byte_count": 6627,
+        "sha256": "e5a3536c4be26d2f1290f5263d45b3ae08467a6efb6c4ec58c8dd23bd1180281"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    },
+    {
+      "pin": {
+        "selector": "are:src/hosted-history-batch-owner.mjs",
+        "resolution": "are-relative",
+        "reference": "src/hosted-history-batch-owner.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/hosted-history-batch-owner.mjs",
+        "byte_count": 896,
+        "sha256": "66c76c839d478d18ab8c057fd53522623ce555c9f14d535d7903c229caf86685"
+      },
+      "reason": "Required literal transitive import of the fixed finishing source closure; no dynamic import, runtime activation or package/version change."
+    }
+  ],
+  "review_ref": "implementation/agent-reasoning-engine/packages/codex-app-server-wrapper/evidence/hooks-cli-dsh-source-successor-379.report.md",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-REVIEWED-DAG-2026-10-11.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

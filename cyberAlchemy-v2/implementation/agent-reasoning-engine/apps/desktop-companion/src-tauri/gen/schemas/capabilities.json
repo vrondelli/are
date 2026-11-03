@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"ARE Companion local diagnostic window access","local":true,"windows":["orb","dashboard"],"permissions":["core:default"]}}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "c6911aae3b10ee1596a664afbf9e146ca358e839ed053ebdb2896e3f2871f554",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-companion-observation279",
+    "material_digest": "f1a5458f858978517f8c69cafc27388e41b05596e501ed50c5d9e1dd655b0257"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-child-cleanup281-2026-10-11",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 33823,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "d5488a87f17141dcf81fd036f6f7dec278564da7097ff5d557b002c9ffd617b8"
+      },
+      "after": {
+        "byte_count": 35061,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "8046b8246d28c7dbd16c985b1b467719a24cc1978f1553681bcc476f4c9e2536"
+      },
+      "reason": "Retain reviewed early-stop280 changes; bound captured-child cleanup and report interrupted startup without new authority or default promotion."
+    },
+    {
+      "before": {
+        "byte_count": 57579,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "2d86016073f8ab768c567afd686823812ce8b391b9a7ddb584446913b940f767"
+      },
+      "after": {
+        "byte_count": 58845,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "3ae353a5a6c9614ffe785ce70b06c719e26848b5ec7ff99e15372c916f61ac6d"
+      },
+      "reason": "Retain reviewed early-stop280 changes; bound captured-child cleanup and report interrupted startup without new authority or default promotion."
+    },
+    {
+      "before": {
+        "byte_count": 6935,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "relative_path": "src/managed-companion-lifecycle.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "sha256": "4e2c26a0c8887c37b2ebd28e5708c148b0b4be849e40235d243be8e7e9696114"
+      },
+      "after": {
+        "byte_count": 10754,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "relative_path": "src/managed-companion-lifecycle.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "sha256": "a7b4f487eb5e77b292c17282f666f5c8b74c359099cef41075fc39f72f704398"
+      },
+      "reason": "Retain reviewed early-stop280 changes; bound captured-child cleanup and report interrupted startup without new authority or default promotion."
+    }
+  ],
+  "additions": [],
+  "review_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/MANAGED-CHILD-CLEANUP-2026-10-11.md",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

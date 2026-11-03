@@ -1,0 +1,525 @@
+{
+  "schema_version": "are.finishing-baseline/v1",
+  "baseline_id": "are-first-local-finish",
+  "status": "candidate",
+  "authority_effect": "none",
+  "product_qualified": false,
+  "plan_selection_digest": "1992cf05805d22ac893efe5a81ae0cc0237fa8a717c253ef48b2044cea73c96a",
+  "composition": [
+    {
+      "component_id": "Core",
+      "artifact": null,
+      "qualification": "unqualified"
+    },
+    {
+      "component_id": "Companion",
+      "artifact": null,
+      "qualification": "unqualified"
+    },
+    {
+      "component_id": "DSH",
+      "artifact": null,
+      "qualification": "unqualified"
+    },
+    {
+      "component_id": "Codex",
+      "artifact": null,
+      "qualification": "unqualified"
+    },
+    {
+      "component_id": "Evolution",
+      "artifact": null,
+      "qualification": "unqualified"
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "Linux",
+      "os_version": null,
+      "qualified": false
+    },
+    {
+      "platform": "Windows",
+      "os_version": null,
+      "qualified": false
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "B",
+      "depends_on": [],
+      "dependency_scope": "joined",
+      "owner_role": "product/runtime",
+      "assigned_owner": null,
+      "acceptance": "Exact joined components, parent selection and finite acceptance coverage; unresolved choices and missing artifacts remain explicit.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "D",
+      "depends_on": [
+        "B"
+      ],
+      "dependency_scope": "joined",
+      "owner_role": "DSH/runtime",
+      "assigned_owner": null,
+      "acceptance": "Every advertised Web/controller/Agent/plugin/queue input has checked ownership, a matching visible answer, and bypass/second-writer refusal.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "C",
+      "depends_on": [
+        "B"
+      ],
+      "dependency_scope": "joined",
+      "owner_role": "Codex/product",
+      "assigned_owner": null,
+      "acceptance": "Selected exact client/version has real launch, native thread identity, exclusive writer, mediated message and rendered answer; no stock/owned substitution.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "P",
+      "depends_on": [
+        "D",
+        "C"
+      ],
+      "dependency_scope": "per-profile; UI foundations from B; matching real-data acceptance waits for owners",
+      "owner_role": "reasoning-state",
+      "assigned_owner": null,
+      "acceptance": "Per supported harness, retain all35 obligations and manual requirements across side questions, accepted/rejected/unresolved changes, edits and restart.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "F",
+      "depends_on": [
+        "P"
+      ],
+      "dependency_scope": "per-profile; UI foundations from B; matching real-data acceptance waits for owners",
+      "owner_role": "learning",
+      "assigned_owner": null,
+      "acceptance": "Actual answered-episode attribution, reviewed reuse/revision/retraction, ambiguity and uncertain-tail refusal; qualify any advertised semantic interpreter.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "E",
+      "depends_on": [
+        "F"
+      ],
+      "dependency_scope": "joined",
+      "owner_role": "Evolution",
+      "assigned_owner": null,
+      "acceptance": "Selected operational cycle has real domain validators, trigger/episode provenance, budgets, stopping, durable phases and validated settlement.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "U",
+      "depends_on": [
+        "B",
+        "P",
+        "F",
+        "E"
+      ],
+      "dependency_scope": "per-profile; UI foundations from B; matching real-data acceptance waits for owners",
+      "owner_role": "Companion/read-model",
+      "assigned_owner": null,
+      "acceptance": "All seven actual runtime journeys, degraded states, keyboard/native accessibility, orb/skins/off-screen recovery and blank-window regression pass.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "R",
+      "depends_on": [
+        "P",
+        "F",
+        "E"
+      ],
+      "dependency_scope": "per-profile; UI foundations from B; matching real-data acceptance waits for owners",
+      "owner_role": "runtime/operations",
+      "assigned_owner": null,
+      "acceptance": "Selected recovery matrix and numeric whole-product CPU/memory/startup/freshness/storage/polling budgets pass without blind replay.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "O",
+      "depends_on": [
+        "D",
+        "C",
+        "U",
+        "R"
+      ],
+      "dependency_scope": "joined",
+      "owner_role": "packaging/operations",
+      "assigned_owner": null,
+      "acceptance": "Current exact Linux/Windows artifacts pass disposable install/start/reconnect/restart/backup/restore/rollback/uninstall with no orphans.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "S",
+      "depends_on": [
+        "O"
+      ],
+      "dependency_scope": "joined",
+      "owner_role": "security/runtime",
+      "assigned_owner": null,
+      "acceptance": "Review final topology, access/ACLs, renderer isolation, bounded reads, secrets/retention, package integrity and applicable licensing/signing.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "Q",
+      "depends_on": [
+        "S"
+      ],
+      "dependency_scope": "joined",
+      "owner_role": "product/release",
+      "assigned_owner": null,
+      "acceptance": "Stable joined required suites, current support docs and review bind one immutable successor; Candidate020 is unchanged.",
+      "status": "unqualified"
+    },
+    {
+      "task_id": "A",
+      "depends_on": [
+        "Q"
+      ],
+      "dependency_scope": "joined",
+      "owner_role": "release/operations",
+      "assigned_owner": null,
+      "acceptance": "Separately authorized delivery/opt-in activation and rollback receipt; construction is not rollout approval.",
+      "status": "separately-authorized"
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "P0",
+      "task_id": "B",
+      "acceptance": "Exact source/client/profile identities and current evidence are bound; source presence is not installed qualification."
+    },
+    {
+      "obligation_id": "P1",
+      "task_id": "D",
+      "acceptance": "Authenticated native conversation and one exclusive writer survive creation, rejection, expiry, release and supported recovery."
+    },
+    {
+      "obligation_id": "P1e",
+      "task_id": "C",
+      "acceptance": "Prove selected supported Codex assertion/writer boundary or explicitly exclude unsupported stock client."
+    },
+    {
+      "obligation_id": "P1g",
+      "task_id": "D",
+      "acceptance": "Bind single local DSH Host, graph, workspace, creation and native writer before dispatch."
+    },
+    {
+      "obligation_id": "P2",
+      "task_id": "B",
+      "acceptance": "Each harness declares and qualifies methods/events/approval/cancel/queue/streaming/terminal/recovery or refuses unsupported paths."
+    },
+    {
+      "obligation_id": "C0",
+      "task_id": "C",
+      "acceptance": "Real selected stock desktop New Chat launch and ARE response; direct shim or task-API invocation is not this proof."
+    },
+    {
+      "obligation_id": "C0a",
+      "task_id": "C",
+      "acceptance": "Report task-API ingress separately without claiming desktop New Chat or ARE mediation."
+    },
+    {
+      "obligation_id": "D0a",
+      "task_id": "D",
+      "acceptance": "Inspect pinned controller and all alternate Agent ingress; no undeclared reachable bypass."
+    },
+    {
+      "obligation_id": "D0b",
+      "task_id": "D",
+      "acceptance": "Pinned pre-inbox patch, closed plugin profile and actual native writer-lock proof pass together."
+    },
+    {
+      "obligation_id": "P3",
+      "task_id": "P",
+      "acceptance": "Full selected parent, objective, requirements and writer checkpoint precede dispatch; advancement/restart preserve exact predecessor."
+    },
+    {
+      "obligation_id": "C1",
+      "task_id": "C",
+      "acceptance": "Selected Codex client renders its ARE-mediated first answer with actual ownership and no alternate writer."
+    },
+    {
+      "obligation_id": "D1",
+      "task_id": "D",
+      "acceptance": "Actual DSH admit/model-entry/answer/terminal agree; all reachable bypasses mediated or disabled."
+    },
+    {
+      "obligation_id": "A1",
+      "task_id": "D",
+      "acceptance": "Later separately named ACP alternative qualifies version/license and does not claim Web control."
+    },
+    {
+      "obligation_id": "C2",
+      "task_id": "C",
+      "acceptance": "Selected Codex delivery/input/approval/interrupt/restart safely reconcile uncertain outcomes."
+    },
+    {
+      "obligation_id": "D2",
+      "task_id": "D",
+      "acceptance": "Same native journal/cursor/generation/request identity through queue/edit/steer/cancel/crash and writer handover."
+    },
+    {
+      "obligation_id": "A2",
+      "task_id": "D",
+      "acceptance": "Later ACP alternative qualifies load/resume/close/event/permission recovery with one writer."
+    },
+    {
+      "obligation_id": "F1",
+      "task_id": "F",
+      "acceptance": "Trusted native correction joins actual completed answered episode, reviewed learning and candidate Evolution projection."
+    },
+    {
+      "obligation_id": "R1",
+      "task_id": "R",
+      "acceptance": "Each named client/backend/OS qualifies empty/active/interrupted/restart/unavailable states independently."
+    },
+    {
+      "obligation_id": "E0",
+      "task_id": "S",
+      "acceptance": "Later tool/effect mediation and rollback independently qualified; excluded from first read-only finish."
+    },
+    {
+      "obligation_id": "E1",
+      "task_id": "Q",
+      "acceptance": "Later effect-enabled profile requires complete tool/sandbox/release proofs; excluded from first finish."
+    },
+    {
+      "obligation_id": "O1",
+      "task_id": "O",
+      "acceptance": "Installed packaging/configuration, numeric limits and rollback qualified; startup is explicit opt-in."
+    },
+    {
+      "obligation_id": "H1",
+      "task_id": "A",
+      "acceptance": "Later exact existing-chat handover uses watermark, exclusive writer and safe reverse transfer; not current-chat takeover."
+    },
+    {
+      "obligation_id": "W1",
+      "task_id": "A",
+      "acceptance": "Later separately scoped authenticated website integration; not first local release."
+    },
+    {
+      "obligation_id": "UI-Overview",
+      "task_id": "U",
+      "acceptance": "Actual independent sources show now/stale/unavailable with one useful investigation link and no invented overall health."
+    },
+    {
+      "obligation_id": "UI-Adapters",
+      "task_id": "U",
+      "acceptance": "Configured/connected/running/controlled are distinct; show exact client/path/capabilities/ownership/failure."
+    },
+    {
+      "obligation_id": "UI-Threads",
+      "task_id": "U",
+      "acceptance": "Show actual active/suspended/recovery-paused work, explicit Reasoning State/full plan and episode feedback; never hidden chain-of-thought."
+    },
+    {
+      "obligation_id": "UI-Decisions",
+      "task_id": "U",
+      "acceptance": "Thread-scoped recommendation, permission and observed action remain distinct with actual source/evidence."
+    },
+    {
+      "obligation_id": "UI-Evolution",
+      "task_id": "U",
+      "acceptance": "Show disabled definitions, actual worker/cycle phases/outcomes and episode signals; historical settlement is not current liveness."
+    },
+    {
+      "obligation_id": "UI-Evidence",
+      "task_id": "U",
+      "acceptance": "Actual missing/stale/incompatible/unavailable diagnostics offer actionable bounded content-free evidence links."
+    },
+    {
+      "obligation_id": "UI-Appearance",
+      "task_id": "U",
+      "acceptance": "Actual floating orb moves/reskins/persists/recovers off-screen; keyboard/reduced-motion/contrast pass; only local preferences change."
+    },
+    {
+      "obligation_id": "FINISH-M1",
+      "task_id": "D",
+      "acceptance": "Joined B/D/C composition and every advertised client/input/answer/writer meet milestone1 acceptance."
+    },
+    {
+      "obligation_id": "FINISH-M2",
+      "task_id": "E",
+      "acceptance": "P/F/E continuity, reviewed/retractable learning and selected operational Evolution meet milestone2 acceptance."
+    },
+    {
+      "obligation_id": "FINISH-M3",
+      "task_id": "U",
+      "acceptance": "All seven real-data/native/accessibility/orb/skin journeys meet milestone3 acceptance."
+    },
+    {
+      "obligation_id": "FINISH-M4",
+      "task_id": "O",
+      "acceptance": "Current installed Linux/Windows recovery/lifecycle/resource/retention composition meets milestone4 acceptance."
+    },
+    {
+      "obligation_id": "FINISH-M5",
+      "task_id": "Q",
+      "acceptance": "Final security, documentation, joined tests and immutable successor meet milestone5; rollout remains separate."
+    }
+  ],
+  "decisions": [
+    {
+      "decision_id": "plan-advancement",
+      "owner_role": "reasoning-state",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "B",
+        "P"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "decision_id": "stock-codex",
+      "owner_role": "Codex/product",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "C",
+        "O"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "decision_id": "semantic-provider",
+      "owner_role": "learning/product",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "F",
+        "O"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "decision_id": "rejected-interpretation",
+      "owner_role": "Companion/read-model",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "P",
+        "U"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "decision_id": "feedback-trust",
+      "owner_role": "learning/runtime",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "F",
+        "E"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "decision_id": "ui-product-acceptance",
+      "owner_role": "Companion/operations",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "U",
+        "R",
+        "O"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "decision_id": "deferred-operations",
+      "owner_role": "release/product",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "A"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "decision_id": "finishing-composition",
+      "owner_role": "product/runtime",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "B",
+        "O"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "decision_id": "finishing-learning",
+      "owner_role": "learning/product",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "F",
+        "O"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "decision_id": "finishing-evolution",
+      "owner_role": "Evolution/product",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "E",
+        "U",
+        "R"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "decision_id": "finishing-release",
+      "owner_role": "runtime/security/release",
+      "assigned_owner": null,
+      "affected_tasks": [
+        "R",
+        "O",
+        "S",
+        "Q",
+        "A"
+      ],
+      "status": "unresolved"
+    }
+  ],
+  "milestones": [
+    {
+      "milestone_id": "FINISH-M1",
+      "task_ids": [
+        "B",
+        "D",
+        "C"
+      ],
+      "status": "open"
+    },
+    {
+      "milestone_id": "FINISH-M2",
+      "task_ids": [
+        "P",
+        "F",
+        "E"
+      ],
+      "status": "open"
+    },
+    {
+      "milestone_id": "FINISH-M3",
+      "task_ids": [
+        "U"
+      ],
+      "status": "open"
+    },
+    {
+      "milestone_id": "FINISH-M4",
+      "task_ids": [
+        "R",
+        "O"
+      ],
+      "status": "open"
+    },
+    {
+      "milestone_id": "FINISH-M5",
+      "task_ids": [
+        "S",
+        "Q"
+      ],
+      "status": "open"
+    }
+  ],
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions"
+}

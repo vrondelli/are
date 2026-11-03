@@ -1,0 +1,168 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "a4a1ca879027bffc3b26c1e057dd1244b0a93387f9ec798855f74651a6e3ed3e",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-provider-history264",
+    "material_digest": "b4717f1919cbef48de37e66feeb2d8d1b62e11c183d467cb8ecb1fa1c4e3738d"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-cli-context271",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 9599,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/preflight.mjs",
+        "relative_path": "src/preflight.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/preflight.mjs",
+        "sha256": "f4ad5b96bb3773762ebb23d7bf71333193d720104a7fd18c6162534c94366ed9"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/preflight.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/preflight.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/preflight.mjs",
+        "byte_count": 10691,
+        "sha256": "8b3357afbfdda65b3355d52f53fb1ccb5d83f48c78eaba677942ed2e7a75ae35"
+      },
+      "reason": "Source270 adds explicit CLI-only non-forwarding packed preparation; ordinary Codex/DSH forwarding requires its existing reader and refuses v2. No profile/default promotion."
+    },
+    {
+      "before": {
+        "byte_count": 1383,
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/context-basis-runtime/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/context-basis-runtime/index.mjs",
+        "sha256": "ec77d3e708dff35aba023677c4c2e9ca3a0371b9a9c3d5cbdb3bb5f33da42de2"
+      },
+      "after": {
+        "selector": "are:packages/context-basis-runtime/index.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/context-basis-runtime/index.mjs",
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "index.mjs",
+        "byte_count": 1528,
+        "sha256": "fa56cb7a75b945881c26e5240458583ea69a640b6f23254138cf7c63bf4dcbe2"
+      },
+      "reason": "Source270 exports the explicit v2 owner reader and representation constants; v1 lossless codec is unchanged and independently retained."
+    },
+    {
+      "before": {
+        "byte_count": 20904,
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/context-basis-runtime/src/context-envelope.mjs",
+        "relative_path": "src/context-envelope.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/context-basis-runtime/src/context-envelope.mjs",
+        "sha256": "0c50bd3441d18e147b3c10bbc7a0440e4aeb456c32a8da113a41737d2be6dff7"
+      },
+      "after": {
+        "selector": "are:packages/context-basis-runtime/src/context-envelope.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/context-basis-runtime/src/context-envelope.mjs",
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/context-envelope.mjs",
+        "byte_count": 21678,
+        "sha256": "74219c71eb92f2e10ded4f815f08604faa0a4687789f37ad9a76a71a7824729c"
+      },
+      "reason": "Source270 assembles all original mandatory items then seals an explicitly selected physical v2 packet before literal overflow; literal defaults and 32768-byte cap unchanged."
+    },
+    {
+      "before": {
+        "byte_count": 4553,
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/context-basis-runtime/src/lifecycle.mjs",
+        "relative_path": "src/lifecycle.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/context-basis-runtime/src/lifecycle.mjs",
+        "sha256": "424645af5f8276fbde5730dff51d6c3dd1fa7db162da27f14f8667f4715e9613"
+      },
+      "after": {
+        "selector": "are:packages/context-basis-runtime/src/lifecycle.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/context-basis-runtime/src/lifecycle.mjs",
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/lifecycle.mjs",
+        "byte_count": 5366,
+        "sha256": "de4565bce18e0ed740e1310e818c88d04b9f24e116b18b8b4f8621df4a383bb0"
+      },
+      "reason": "Source270 verifies separately retained predecessor physical digest for packed refresh, refuses naked logical records, and prevents v1 projection reuse in packed mode."
+    },
+    {
+      "before": {
+        "byte_count": 12697,
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "reference": "schemas/cli-request.schema.json",
+        "relative_path": "schemas/cli-request.schema.json",
+        "resolution": "are-relative",
+        "selector": "are:schemas/cli-request.schema.json",
+        "sha256": "cd9a88ab4b451a57a2d5ca02bcd8ab22afa289f09927a523b9775cfd8bb504a4"
+      },
+      "after": {
+        "selector": "are:schemas/cli-request.schema.json",
+        "resolution": "are-relative",
+        "reference": "schemas/cli-request.schema.json",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "schemas/cli-request.schema.json",
+        "byte_count": 13225,
+        "sha256": "2c56d31d5e9efc518ea2874049c4995f0189abdb5554df184641b3142fe4280a"
+      },
+      "reason": "Source270 adds the closed context-only CLI delivery request; unknown readers/extra budget fields and non-context use refuse."
+    },
+    {
+      "before": {
+        "byte_count": 12363,
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "reference": "src/decision-cli.mjs",
+        "relative_path": "src/decision-cli.mjs",
+        "resolution": "are-relative",
+        "selector": "are:src/decision-cli.mjs",
+        "sha256": "2cb42b02282fb0561697a64c63fabb867df6b607ebd3e06b4fee7f9c1675735b"
+      },
+      "after": {
+        "selector": "are:src/decision-cli.mjs",
+        "resolution": "are-relative",
+        "reference": "src/decision-cli.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/decision-cli.mjs",
+        "byte_count": 18072,
+        "sha256": "293b43f4aea9907c5d89dcda9039a242b3319e4a07288ab4a2d96967fac56d66"
+      },
+      "reason": "Source270 connects the explicit CLI reader and bounded independently pinned restoration of all items/full audit/exact raw request; route/approval/continuation contracts and operational defaults unchanged."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/context-basis-runtime/src/packed-context-envelope.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/context-basis-runtime/src/packed-context-envelope.mjs",
+        "package_name": "@cyberalchemy/context-basis-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/packed-context-envelope.mjs",
+        "byte_count": 7941,
+        "sha256": "3ae6eeb1c213381921e6530cfdf506f0d79afb35354155cac57e7904dfa72350"
+      },
+      "reason": "Source270 required packed-envelope owner module: independently retained physical digest plus full item/audit/epoch/budget integrity; bounded restoration with no repository reads, no authentication or new forwarding admission."
+    }
+  ],
+  "review_ref": "evidence/CLI-CONTEXT-GRAPH-SUCCESSOR-2026-10-11.md",
+  "open_questions_ref": "../../../development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

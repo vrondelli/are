@@ -1,0 +1,260 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "91cceebaeff15090d90e86469911caf134686a36203d3b46c6912a4e0915ad59",
+    "manifest_id": "dsh-web-host-owned-runtime-finishing379-2026-10-14",
+    "material_digest": "92e2ebb99237841cb4f28dbeb9eedc4a29c8beaa84eeefb31b52de48a5764584"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-ordinary-context394-runtime-2026-10-15",
+  "replacements": [
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "bin/are-codex-gateway.mjs",
+        "byte_count": 38361,
+        "sha256": "1038e7b45713e2baea65f568e6ffc72ff7bda9c62006d15d3056f3e164e68cfd"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "bin/are-codex-gateway.mjs",
+        "byte_count": 38862,
+        "sha256": "47017f2b0691cb43177ec3dd2e611ef8e8260edfb65c10441bb6e05f77045e3c"
+      },
+      "reason": "392: explicit ordinary flag requires direct-stdio model-entry receipt; DSH/mixed/duplicate selection refuses; factory receives exact opt-in. Source CLI admission negatives passed."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "bin/are-managed-session.mjs",
+        "byte_count": 69253,
+        "sha256": "a1259fcd978f6943c0c196f017f0e2205fdbfcaafdd0030a1c5bc72017cc6ec2"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "bin/are-managed-session.mjs",
+        "byte_count": 71108,
+        "sha256": "d5a4fc16f4ca496bd31fcc2a9cec9454279ea7e0d71b599f13f6a2c1aa3e69f6"
+      },
+      "reason": "392: default-off ordinary flag requires guarded restricted dedicated owner, fixed alpha17 protocol, and exact gateway readiness; duplicate/mixed flags refuse. No activation/default promotion."
+    },
+    {
+      "before": {
+        "byte_count": 3827,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/client/read-diagnostic.js",
+        "relative_path": "client/read-diagnostic.js",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/client/read-diagnostic.js",
+        "sha256": "108062f10b121f9ac90bd3c0ada984cedf2cc0efa99283db840aaafcf1beaa68"
+      },
+      "after": {
+        "byte_count": 5097,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/client/read-diagnostic.js",
+        "relative_path": "client/read-diagnostic.js",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/client/read-diagnostic.js",
+        "sha256": "298232b1abf8a383b4154d0a90dcf260e411ee4cb2c098d94cb7631828627258"
+      },
+      "reason": "393: shared closed diagnostic v2 adds fixed stage and bounded integer native code, retains exact v1 reader, withholds malformed/private fields and grants no recovery/control authority. Source v1/v2 negatives passed."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway-wrapper-factory.mjs",
+        "byte_count": 8953,
+        "sha256": "cca7604493109e8bccf6d58613cbbe7e54303762e40d28aa46f436f65e436250"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway-wrapper-factory.mjs",
+        "byte_count": 9476,
+        "sha256": "29d501940512ce6cf98745c8cac27488962956ffd2cb577bd0671ac54a9c5417"
+      },
+      "reason": "392: exact ordinary opt-in scoped to Codex human interaction lane; DSH and mixed prepared modes refuse, old default construction unchanged. Source factory tests passed."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-hook-selection.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/managed-hook-selection.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/managed-hook-selection.mjs",
+        "byte_count": 3097,
+        "sha256": "12be1d61fdd1789afe75c66d10438f150fd553707b0fa963b23cd17cc45131d1"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-hook-selection.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/managed-hook-selection.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/managed-hook-selection.mjs",
+        "byte_count": 3729,
+        "sha256": "8e15d381f01c5956a98cad28def82b5e531ae7f3d7bea7b4de81a747b21ed67e"
+      },
+      "reason": "392: explicit hookless ordinary selection emits bounded real gateway argv; no MCP/prepared capability and no changes to old selections. Source argv tests passed."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/windows-client-host.mjs",
+        "byte_count": 133153,
+        "sha256": "8581d1b86009501c83155c7a4fa1c42eaa957a9556a74a7ea237bf8119e2aa45"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/windows-client-host.mjs",
+        "byte_count": 134160,
+        "sha256": "75acd2241f4552623016e4e2a95908dc93d4d4565657a2a8f1ab7001800c2d6b"
+      },
+      "reason": "393: bounded request-local failure attribution preserves native error identity/status, audit serialization, typed retries and frontier/control proofs; no resend or state mutation. Source host/RPC suite182 passed."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/wrapper.mjs",
+        "byte_count": 195065,
+        "sha256": "c3b349bd15d73b622ab68b1f20759dadd920a92843e02d6a08cb207dc37331ea"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/wrapper.mjs",
+        "byte_count": 196642,
+        "sha256": "f8af600c9a319477994e1ed4ca1c9c1c935d699059e692a22f1ffd2cd3e73b93"
+      },
+      "reason": "392: default-off explicit signed alpha17 owned-human compact mode reuses existing lossless owners and holds physical overflow before dispatch; prepared/ACK guards remain. Actual full35 source receipt and negative tests passed."
+    },
+    {
+      "before": {
+        "byte_count": 53018,
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/evolution-runtime/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/evolution-runtime/index.mjs",
+        "sha256": "6b39364eb03a33568a59277ce9556414f43fc7b595a335ae577f36bafd677745"
+      },
+      "after": {
+        "selector": "are:packages/evolution-runtime/index.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/evolution-runtime/index.mjs",
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "index.mjs",
+        "byte_count": 53204,
+        "sha256": "1ad4bb71149932ca6651b06afbc75a7cff0efd98ce64aee1170f030c8bf376c5"
+      },
+      "reason": "Approved Evolution source-only selection383: preserve immutable definitions/protocol; explicit owner/root/cycle selection reaches the existing evidence/kernel owners. Exact manually selected source delta, not automatic pin refresh."
+    },
+    {
+      "before": {
+        "byte_count": 65806,
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/evolution-runtime/src/durable-kernel-v1.mjs",
+        "relative_path": "src/durable-kernel-v1.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/evolution-runtime/src/durable-kernel-v1.mjs",
+        "sha256": "9b58dbf6d1825ce986144889562280add871a0957fcd9ac271f4b38523804112"
+      },
+      "after": {
+        "selector": "are:packages/evolution-runtime/src/durable-kernel-v1.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/evolution-runtime/src/durable-kernel-v1.mjs",
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/durable-kernel-v1.mjs",
+        "byte_count": 67615,
+        "sha256": "1d84c3b9a044e16f7ffd15e91c49b3fbc8c48ba677f94dca354dc61b4c60bdd7"
+      },
+      "reason": "Approved Evolution source-only selection383: preserve immutable definitions/protocol; explicit owner/root/cycle selection reaches the existing evidence/kernel owners. Exact manually selected source delta, not automatic pin refresh."
+    },
+    {
+      "before": {
+        "byte_count": 37822,
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/evolution-runtime/src/interaction-coordinator-binding-v1.mjs",
+        "relative_path": "src/interaction-coordinator-binding-v1.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/evolution-runtime/src/interaction-coordinator-binding-v1.mjs",
+        "sha256": "866065bcb152517ca81b8c91182e85a414cd25e8807b69ab0b816dc75c55f8d0"
+      },
+      "after": {
+        "selector": "are:packages/evolution-runtime/src/interaction-coordinator-binding-v1.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/evolution-runtime/src/interaction-coordinator-binding-v1.mjs",
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/interaction-coordinator-binding-v1.mjs",
+        "byte_count": 40126,
+        "sha256": "4fdfb6261bc5f680ddfd98c6570635c9c51fe2224adf6e8645b6124b4aff3622"
+      },
+      "reason": "Approved Evolution source-only selection383: preserve immutable definitions/protocol; explicit owner/root/cycle selection reaches the existing evidence/kernel owners. Exact manually selected source delta, not automatic pin refresh."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/evolution-runtime/src/operational-selection-v1.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/evolution-runtime/src/operational-selection-v1.mjs",
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/operational-selection-v1.mjs",
+        "byte_count": 6653,
+        "sha256": "33044add1943a4f3a7027dd3e2a0a3ef243f54ee2f04426554cc272b0dcf4a26"
+      },
+      "reason": "Literal dependency of the approved explicit operational-selection owner; include its exact source/profile bytes, without enabling the profile or candidates."
+    }
+  ],
+  "review_ref": "development/agent-reasoning-engine/planning/ARE-DSH-REVIEWED-SUCCESSOR-394-2026-10-15.md#source-review",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-REVIEWED-DAG-2026-10-11.md",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

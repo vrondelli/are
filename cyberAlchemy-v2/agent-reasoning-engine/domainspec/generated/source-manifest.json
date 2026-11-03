@@ -1,0 +1,1736 @@
+{
+  "schema_version": "minted-source-manifest/v1",
+  "authority": "generated-provenance-read-model",
+  "project_id": "agent-reasoning-engine",
+  "source_set_digest": "5ef0abc61aed5581f14ff6b3f0e8968697d02a5ffe7693c0328fc9bab1434a37",
+  "inputs": [
+    {
+      "path": "feature.json",
+      "digest": "63373b2e55116cdec7a58c60dc016fed417f9b4bd7e72082152b9a92b5a2c693"
+    },
+    {
+      "path": "nodes/apply-upgrade-decision.json",
+      "digest": "b568e1f34d9af2586e0ff25b48f661e5b80016c24a61fe08d21648929de7ea41"
+    },
+    {
+      "path": "nodes/authority-separation.json",
+      "digest": "d7a5e53583fe1b36ca29bb540941502452df65ff0c6f03e991da4803ed0e1a76"
+    },
+    {
+      "path": "nodes/cache-affinity-projection.json",
+      "digest": "dc911ab59fd344f46b2ba99f824d6928c2c27feaeb89da57a46aa4b11f05acf2"
+    },
+    {
+      "path": "nodes/capability-selection.json",
+      "digest": "f6423ddfbeed614617eefa4ee224bed1c22859f64c453751bc752665375fb8e3"
+    },
+    {
+      "path": "nodes/checkpoint-reasoning-state.json",
+      "digest": "6181fc74a5c8635f23e3c54a1732fa0c74d5f96bb435eebc9e9b0e95a37a5fda"
+    },
+    {
+      "path": "nodes/commit-evolution-command.json",
+      "digest": "d29dec8f81919b76bdfbfed663a8f6b8898e718edf160e2507442982d36ebd72"
+    },
+    {
+      "path": "nodes/completion-frontier-boundary.json",
+      "digest": "e011862bf7b5b9f4b54a728daa1eeebd56b367154fe12f696b514edb390aa0a6"
+    },
+    {
+      "path": "nodes/consequence-assessment.json",
+      "digest": "377ef07ee5227ae39315ad3021ea8285d86854dd118b1b63bc2d4588240bd6ec"
+    },
+    {
+      "path": "nodes/context-assembly.json",
+      "digest": "c679f2fb7cb7a6d871988e091a17a251d55ae2236beef1fb61b9ceb0051fc622"
+    },
+    {
+      "path": "nodes/context-basis-construction.json",
+      "digest": "52c7990379ce2eecd0d15488c3186d5619276fa9ad5913eda7bdde8930d8b6be"
+    },
+    {
+      "path": "nodes/context-bound-semantic-integrity.json",
+      "digest": "acc4e6e47c08211fa275b493522da0c3c5f975623e132db82b93416e2868de1c"
+    },
+    {
+      "path": "nodes/context-envelope.json",
+      "digest": "bef833b79e1f57a9064f25578c87239ece5372422bf1a59b4848fde135c1f256"
+    },
+    {
+      "path": "nodes/context-integrity.json",
+      "digest": "a7058c6817721e882a398816235157a658ba23e945d702c2403eb06e57822136"
+    },
+    {
+      "path": "nodes/context-item.json",
+      "digest": "9d8a678eb4f66b4a32ec1c7863646ddadf9bf464bc42e69d0cec25a65adb862a"
+    },
+    {
+      "path": "nodes/context-refresh.json",
+      "digest": "4d8414bd5a4714fdc3ae53028df929e83108a7ded9519df7771939b1923ff723"
+    },
+    {
+      "path": "nodes/context-revision.json",
+      "digest": "3467ed76d6b295daa8ec0f7561bdc2770ee39637c3eed85f9868d205d9cca182"
+    },
+    {
+      "path": "nodes/context-view-binding.json",
+      "digest": "fe335250d6a1fe790dc10bbc46d8e2fe3de19db1fa2c3550eb36f795d232717c"
+    },
+    {
+      "path": "nodes/context-window-view.json",
+      "digest": "933d5ab3b56ca874fe5fa48f729ac9165bdd7b3401760a65db04f57ea81c7d60"
+    },
+    {
+      "path": "nodes/continuation-decision.json",
+      "digest": "5f09463debd3e957fdc7634c5c17f08aa409bd31869b95a461a045db5575df62"
+    },
+    {
+      "path": "nodes/coordinate-reasoning-state-transition.json",
+      "digest": "be5ceb73fdecb7bb4c2102e5e9514547475494f43e017a8d5a2e80c9683db618"
+    },
+    {
+      "path": "nodes/cycle-definition-admission-boundary.json",
+      "digest": "6c516a2a08a4e78199d55c0366892bc8e42ff36ca6ccfc1edd2ba0a8dac06366"
+    },
+    {
+      "path": "nodes/decision-gate-profile.json",
+      "digest": "05049849bd2d5744875826359f0d7257ce073073c590e172ac5173ee023d0c57"
+    },
+    {
+      "path": "nodes/definition-closure-resolution.json",
+      "digest": "20405539c34e211a63bd116a9842b326afcb4c7e19233c92e1227fe3495fbc0e"
+    },
+    {
+      "path": "nodes/definition-closure.json",
+      "digest": "423192314f80ae1ce4bfa1dbd964b6311fb533b1b539439b6155174dbdeb1bab"
+    },
+    {
+      "path": "nodes/diagnose-evolution-kernel.json",
+      "digest": "202274844bca4499206d3bd58890264fba438f4d7b886071e222f9b72b236cf3"
+    },
+    {
+      "path": "nodes/durable-evolution-kernel.json",
+      "digest": "a53f3ae1d187bfd57927861bdd9210e948214642240a3c8f1aa90f83a5050451"
+    },
+    {
+      "path": "nodes/engine-variant.json",
+      "digest": "00c11afee434798490453620163149d11e94f71e9eed83f92168b1227be0deb3"
+    },
+    {
+      "path": "nodes/evaluate-engine-variant.json",
+      "digest": "1e10992235bd6ffa8f43ad9d0aa7e0b897c7c20cef61496a2b91869ecbb9799b"
+    },
+    {
+      "path": "nodes/evolution-artifact-identity.json",
+      "digest": "adbd7b4c01f7569188c55e06fbe3630802288e4c0535ce394d410698c0ac4115"
+    },
+    {
+      "path": "nodes/evolution-command-receipt.json",
+      "digest": "caee450a6df7bf05e86f069d5d34e9e7061319b87801bc2253baf2b966d3e0b4"
+    },
+    {
+      "path": "nodes/evolution-command.json",
+      "digest": "47adfb65a5cfc7216ed292c4aa3080b4f4db12c01cc2741a9d3640825d6a3e55"
+    },
+    {
+      "path": "nodes/evolution-cycle-definition.json",
+      "digest": "857a6c3d1afbd0bd42f48225618d952c120bdbb436906463cf3a5fe7b50e2109"
+    },
+    {
+      "path": "nodes/evolution-cycle.json",
+      "digest": "8a772f66338dce8621cf94805ce78903013da04d9d5c34ca6271df63cbe6b94d"
+    },
+    {
+      "path": "nodes/evolution-effect-envelope.json",
+      "digest": "a7d4fea0e018680070bf999ce75785699ec94250c36575b62f06b7bf20c57556"
+    },
+    {
+      "path": "nodes/evolution-event.json",
+      "digest": "0f369d5f84a8411329a5054dc770dd9276b724a2a3970011a2120509a2d5b27a"
+    },
+    {
+      "path": "nodes/evolution-handoff.json",
+      "digest": "2bc704d2fd143d24611befbf794d2879639627542c226d44b8e694d95c960659"
+    },
+    {
+      "path": "nodes/evolution-kernel-commit.json",
+      "digest": "7221c3248acf13e7cfcae083248b810d11554256be27ed27c87348117aa53517"
+    },
+    {
+      "path": "nodes/evolution-kernel-projection.json",
+      "digest": "b06ebd9da922932fb3068b83bdb68b25c2b46c48babbd3c9475a21cbc4c18dbf"
+    },
+    {
+      "path": "nodes/evolution-object-store.json",
+      "digest": "8a40ae8db1ec4a282bbc488aaf1e9e0e4b8897ed96942a8abbefc49e5ece03dd"
+    },
+    {
+      "path": "nodes/evolution-phase-admission.json",
+      "digest": "2915b739af10f4f546fbc0a99dd6dd0d4d09d348ee8eb933431abd446411e696"
+    },
+    {
+      "path": "nodes/evolution-state-derived-boundary.json",
+      "digest": "27911619b3a5051f166161a32e1ea2f7c4ac7a14f6ca7b68a3d153a3a88e280d"
+    },
+    {
+      "path": "nodes/exact-dispatch-preparation.json",
+      "digest": "b3e08686d01fd3183176c106e905b8dab990606d6ce1646db7a88c6147be065d"
+    },
+    {
+      "path": "nodes/gateway-connection.json",
+      "digest": "9beb554368c60e2f8a62ba8966db188a1d31cd79590f6974a7e8aa354fd12d15"
+    },
+    {
+      "path": "nodes/gateway-consumer-session.json",
+      "digest": "9cef3cea10b717b1d25e244705ad87b74ec6c573fec3b606a577196edb727f5d"
+    },
+    {
+      "path": "nodes/improvement-signal.json",
+      "digest": "b28f1db3d7d86f338a6cdd409b003ea1f51a237806485ce7b81748b6274425f4"
+    },
+    {
+      "path": "nodes/improvement-target.json",
+      "digest": "b97db2a4b30b91d1c8266da07bd3c5d573a85b7a2e686a455032dcfb5d084d34"
+    },
+    {
+      "path": "nodes/integrated-product-surface.json",
+      "digest": "a4aef0d32e0b24373353d36214e782edc7755eecbb88b17f456f94aca26cc173"
+    },
+    {
+      "path": "nodes/intent-route-resolution.json",
+      "digest": "7d9fc490d93bbb14898fe66aac88d1f7169f1bb194af945638b85d9ca6ae443b"
+    },
+    {
+      "path": "nodes/journal-replay.json",
+      "digest": "1b838eb45dc0fe8dad3957b0f39c471ce7999a76c013083dfa1724fd11c201e1"
+    },
+    {
+      "path": "nodes/manage-advanced-reasoning-state.json",
+      "digest": "edcea27bd994971271d99bb20e344e2a72642801254aaee53db8a79c57e7028d"
+    },
+    {
+      "path": "nodes/materialize-cache-affinity.json",
+      "digest": "1b1643dfa395c4697c5e85a5aab4f75fb712695a039fbfacd005470fbd1bb3a5"
+    },
+    {
+      "path": "nodes/multi-cycle-evolution-protocol.json",
+      "digest": "2e8e231fc987d927ed8f1948690ac505f0cbf4fd631126e364b062c239dda4c2"
+    },
+    {
+      "path": "nodes/necessary-context-basis.json",
+      "digest": "3df292b12c5de58da91514c7f18a8286b41f04f85cc71c3d28fe55d7906445fc"
+    },
+    {
+      "path": "nodes/ontology-selector-binding.json",
+      "digest": "8d3c9e8fe1d6feb7d627167e22187c4ef28740c3ca38549745f9aa6ea991d71c"
+    },
+    {
+      "path": "nodes/ontology-selector-lock.json",
+      "digest": "0dfc16938816b4d8e50a91c3845cbe9c899f624ac05d68e4c1b8da551d0b3741"
+    },
+    {
+      "path": "nodes/persistent-app-server-gateway.json",
+      "digest": "f92c5f3a3b88ee31110d4758d4550bf74f5eb97b65235b83f7fe60554229c854"
+    },
+    {
+      "path": "nodes/portable-reasoning-epoch.json",
+      "digest": "9144b4643dc99b13c02515a891adec24ef26661c1a8c5276be1de6e4801df90c"
+    },
+    {
+      "path": "nodes/reasoning-and-context-management.json",
+      "digest": "8ab3c21d69241dc8541f9f4c4e900dfc131efbe6dcdcc0717bcca2f003cfd236"
+    },
+    {
+      "path": "nodes/reasoning-context-lifecycle.json",
+      "digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "path": "nodes/reasoning-counterevidence.json",
+      "digest": "096720a65475f7a9f2ff0db5985c1b1dae6228126bd0f7b8abec6b9fc9b46850"
+    },
+    {
+      "path": "nodes/reasoning-dispatch.json",
+      "digest": "713170427052a3218bb9939967809573442330edc75db9041d82c58d1e0fbb50"
+    },
+    {
+      "path": "nodes/reasoning-improvement-iteration.json",
+      "digest": "09752897dca82be9b65ff6160d620eb0cbcc4dc8458323d4ef9cef76e6c366f0"
+    },
+    {
+      "path": "nodes/reasoning-provenance-comparison.json",
+      "digest": "14c9eec1d159524f765e22d52bd4f901339a396bedb22e3ee786c1ad4a019c4e"
+    },
+    {
+      "path": "nodes/reasoning-receipt-constraint.json",
+      "digest": "a4a4b45c84b7d97d74319b76616ec32c2122ff6a97e170cbf5ec465dc517628b"
+    },
+    {
+      "path": "nodes/reasoning-receipt.json",
+      "digest": "566c6e80a9e178e58fafc89538367c9bff37f3d1fb6a1a86f0bdf370f4015545"
+    },
+    {
+      "path": "nodes/reasoning-replay-fixture.json",
+      "digest": "f54cd214bdd879db5a537530fc52a585816c4d9349607acdfe1717463b78e8dd"
+    },
+    {
+      "path": "nodes/reasoning-request.json",
+      "digest": "6da5c9c0c7cf329a62f2cdc3cf7d186eff53dc5af954bc5dabe79129b8509d55"
+    },
+    {
+      "path": "nodes/reasoning-state-boundary.json",
+      "digest": "b75936740ba915d2c5637cfbb658dcbdee978142e633cc6ee5bc547d9887edd7"
+    },
+    {
+      "path": "nodes/reasoning-state-branch.json",
+      "digest": "db6b4b932b3841cc3629283eaad41627279722d43cab22373091d24de1f83499"
+    },
+    {
+      "path": "nodes/reasoning-state-checkpoint.json",
+      "digest": "ccbe28cdbcae1026f61149711f651f45a4645c39b86f8bc1a58334bb3e33de5c"
+    },
+    {
+      "path": "nodes/reasoning-state-derived-index.json",
+      "digest": "40f076ef47f21c099951163cedb70314aeb7b2c9264e4423952cd4fbda7c0f2d"
+    },
+    {
+      "path": "nodes/reasoning-state-epoch.json",
+      "digest": "0d307321f07a572fe859cc5256c70a64492dc8f7b99fe9b88ae9f1d33c818d7c"
+    },
+    {
+      "path": "nodes/reasoning-state-formation.json",
+      "digest": "0880ac28f117994723794c6ea477e7328cdf81adbc5484c4890453adff443457"
+    },
+    {
+      "path": "nodes/reasoning-state-frontier.json",
+      "digest": "4e3765f590661d85ea1bf0885df67b17c632a212d99af6f878e85695c196b8a4"
+    },
+    {
+      "path": "nodes/reasoning-state-ledger.json",
+      "digest": "75e21eca12b10f2472c0ad3a54560cc37195b3267420d69dac03a62cd0129506"
+    },
+    {
+      "path": "nodes/reasoning-state-recovery-assessment.json",
+      "digest": "1fd3dacad26c5b225e311d1767e5699785340cad4265b42efea8a21dbd614caf"
+    },
+    {
+      "path": "nodes/reasoning-state-recovery-boundary.json",
+      "digest": "bd544420e3820cdc015b333305f154b41c6a5f47281219ff3fcc0d5a5ca50223"
+    },
+    {
+      "path": "nodes/reasoning-state-reduction.json",
+      "digest": "81cbfbd1d3332147209dbe5beb7136c36a0aed96ccb1593b6ff39c447d4f7511"
+    },
+    {
+      "path": "nodes/reasoning-state-transition-plan.json",
+      "digest": "1c3f5705c5119a43be0c8128110c6cc500f6cd9cde07330e44280eb82e38e5c1"
+    },
+    {
+      "path": "nodes/reasoning-state-transition-receipt.json",
+      "digest": "69c70f8d4d9c64a21f37c9c44e2f48d0a775c7f64d0d1102010fcc9d341f1151"
+    },
+    {
+      "path": "nodes/reasoning-state-writer-lock.json",
+      "digest": "650cc57647ed5fad129657868e78a227a01b69c4f73a5d73aef3306f787caadb"
+    },
+    {
+      "path": "nodes/rebuild-reasoning-state-index.json",
+      "digest": "8dddc10a638d81eafa81c1919d4ee6e161086c8be27c97bcd95fb64a3febc2ef"
+    },
+    {
+      "path": "nodes/record-evolution-event.json",
+      "digest": "ec80c6e879601045d701b8a87befaa09835bb82208ff5913fd4d67da9f053dfb"
+    },
+    {
+      "path": "nodes/recover-evolution-kernel.json",
+      "digest": "26813e6e2519ade0faa71b797e755dddf7c54b74495f7c64467c3385c6c7f33d"
+    },
+    {
+      "path": "nodes/recover-gateway-reasoning-state.json",
+      "digest": "c2ab0eaa7d504ceb321b25a182388e3c08d47f52959d23a4125f80cc37601448"
+    },
+    {
+      "path": "nodes/recover-reasoning-state.json",
+      "digest": "3f766589be4673e18661b8489d56cd98e1ed2cc002fdcb79c51203d673b6aa7c"
+    },
+    {
+      "path": "nodes/request-context.json",
+      "digest": "0a3267d1b5279fc8a59575dd3495676a2ec59c750546595aaa5be16f94d900de"
+    },
+    {
+      "path": "nodes/runtime-journal.json",
+      "digest": "9b91f6c7008b6003c3100c2768f59aca4df8e5f25ffb559dac96b6f6d9c6a3e3"
+    },
+    {
+      "path": "nodes/seal-completion-frontier.json",
+      "digest": "21da9284ae94c500e724bafc0d7f0fbaafd138aad1692364d70b9d870b923a65"
+    },
+    {
+      "path": "nodes/select-improvement-target.json",
+      "digest": "e9968bac8bfd2ad65d6d33ac7a01a5b514e3fae5e0be48edac03005b06f00c54"
+    },
+    {
+      "path": "nodes/semantic-judgment.json",
+      "digest": "dbc1610bd2cbe4d46a988b3ab45cc4feaf73fb883fc3e4ab8135879e227ba0d6"
+    },
+    {
+      "path": "nodes/semantic-reduction.json",
+      "digest": "fe853aafda16fb874b26bb1a87f9e5772f6a5e5b23497d3ebcc3e71a97bc29d5"
+    },
+    {
+      "path": "nodes/technique-candidate.json",
+      "digest": "d6a6f03d785a20894f20936d420f97565cf5c5ad9522bde8225c190a31574c45"
+    },
+    {
+      "path": "nodes/upgrade-decision.json",
+      "digest": "79a0ab947f817579ac4c5f99ca1fedc07c9f2bf8d68953f9865bef91b295d47c"
+    },
+    {
+      "path": "nodes/validate-cycle-definition.json",
+      "digest": "73a1ab63aa8c4c631a20c81fe103fdb3d4b66d28b2f3dd5f76cd79a9011e829f"
+    },
+    {
+      "path": "nodes/validate-evolution-command.json",
+      "digest": "190bec5ac2586e5bfcf76352d86ba53d56caa0548e673a559b2f73f1a3158666"
+    },
+    {
+      "path": "nodes/variant-comparison.json",
+      "digest": "67769a808eb9129bd69dcb06e90d937017a35b3356df41dbaa99877ae7dccf3a"
+    },
+    {
+      "path": "nodes/verify-product-stability.json",
+      "digest": "7f61f6d199ce16765fd5edb6d273738c30e9a23b4178eb07f1bbd36fbc528ccc"
+    },
+    {
+      "path": "project.json",
+      "digest": "07c30354db3f213b38a2f05f2579c9f4d0b6b6fa787579bd7f68e1e36d673db2"
+    }
+  ],
+  "records": [
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.advanced-state-creates-branch",
+      "source_path": "nodes/manage-advanced-reasoning-state.json",
+      "source_digest": "edcea27bd994971271d99bb20e344e2a72642801254aaee53db8a79c57e7028d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.advanced-state-reads-epoch",
+      "source_path": "nodes/manage-advanced-reasoning-state.json",
+      "source_digest": "edcea27bd994971271d99bb20e344e2a72642801254aaee53db8a79c57e7028d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.apply-upgrade-reads-comparison",
+      "source_path": "nodes/apply-upgrade-decision.json",
+      "source_digest": "b568e1f34d9af2586e0ff25b48f661e5b80016c24a61fe08d21648929de7ea41"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.apply-upgrade-reads-decision",
+      "source_path": "nodes/apply-upgrade-decision.json",
+      "source_digest": "b568e1f34d9af2586e0ff25b48f661e5b80016c24a61fe08d21648929de7ea41"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.authority-separation-enforces-continuation",
+      "source_path": "nodes/authority-separation.json",
+      "source_digest": "d7a5e53583fe1b36ca29bb540941502452df65ff0c6f03e991da4803ed0e1a76"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.authority-separation-enforces-reduction",
+      "source_path": "nodes/authority-separation.json",
+      "source_digest": "d7a5e53583fe1b36ca29bb540941502452df65ff0c6f03e991da4803ed0e1a76"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.authority-separation-enforces-route",
+      "source_path": "nodes/authority-separation.json",
+      "source_digest": "d7a5e53583fe1b36ca29bb540941502452df65ff0c6f03e991da4803ed0e1a76"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.authority-separation-enforces-view",
+      "source_path": "nodes/authority-separation.json",
+      "source_digest": "d7a5e53583fe1b36ca29bb540941502452df65ff0c6f03e991da4803ed0e1a76"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.basis-construction-creates-basis",
+      "source_path": "nodes/context-basis-construction.json",
+      "source_digest": "52c7990379ce2eecd0d15488c3186d5619276fa9ad5913eda7bdde8930d8b6be"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.basis-construction-reads-capability-selection",
+      "source_path": "nodes/context-basis-construction.json",
+      "source_digest": "52c7990379ce2eecd0d15488c3186d5619276fa9ad5913eda7bdde8930d8b6be"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.basis-construction-reads-definition-closure",
+      "source_path": "nodes/context-basis-construction.json",
+      "source_digest": "52c7990379ce2eecd0d15488c3186d5619276fa9ad5913eda7bdde8930d8b6be"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.basis-construction-reads-request-context",
+      "source_path": "nodes/context-basis-construction.json",
+      "source_digest": "52c7990379ce2eecd0d15488c3186d5619276fa9ad5913eda7bdde8930d8b6be"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.basis-construction-reads-selector-lock",
+      "source_path": "nodes/context-basis-construction.json",
+      "source_digest": "52c7990379ce2eecd0d15488c3186d5619276fa9ad5913eda7bdde8930d8b6be"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.checkpoint-state-creates-checkpoint",
+      "source_path": "nodes/checkpoint-reasoning-state.json",
+      "source_digest": "6181fc74a5c8635f23e3c54a1732fa0c74d5f96bb435eebc9e9b0e95a37a5fda"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.checkpoint-state-reads-epoch",
+      "source_path": "nodes/checkpoint-reasoning-state.json",
+      "source_digest": "6181fc74a5c8635f23e3c54a1732fa0c74d5f96bb435eebc9e9b0e95a37a5fda"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.commit-evolution-command-creates-commit",
+      "source_path": "nodes/commit-evolution-command.json",
+      "source_digest": "d29dec8f81919b76bdfbfed663a8f6b8898e718edf160e2507442982d36ebd72"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.commit-evolution-command-reads-command",
+      "source_path": "nodes/commit-evolution-command.json",
+      "source_digest": "d29dec8f81919b76bdfbfed663a8f6b8898e718edf160e2507442982d36ebd72"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.completion-frontier-boundary-enforces-sealing",
+      "source_path": "nodes/completion-frontier-boundary.json",
+      "source_digest": "e011862bf7b5b9f4b54a728daa1eeebd56b367154fe12f696b514edb390aa0a6"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.context-assembly-creates-envelope",
+      "source_path": "nodes/context-assembly.json",
+      "source_digest": "c679f2fb7cb7a6d871988e091a17a251d55ae2236beef1fb61b9ceb0051fc622"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.context-assembly-reads-context-item",
+      "source_path": "nodes/context-assembly.json",
+      "source_digest": "c679f2fb7cb7a6d871988e091a17a251d55ae2236beef1fb61b9ceb0051fc622"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.context-assembly-reads-view",
+      "source_path": "nodes/context-assembly.json",
+      "source_digest": "c679f2fb7cb7a6d871988e091a17a251d55ae2236beef1fb61b9ceb0051fc622"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.context-bound-semantic-integrity-enforces-reduction",
+      "source_path": "nodes/context-bound-semantic-integrity.json",
+      "source_digest": "acc4e6e47c08211fa275b493522da0c3c5f975623e132db82b93416e2868de1c"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.context-integrity-enforces-assembly",
+      "source_path": "nodes/context-integrity.json",
+      "source_digest": "a7058c6817721e882a398816235157a658ba23e945d702c2403eb06e57822136"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.context-integrity-enforces-basis",
+      "source_path": "nodes/context-integrity.json",
+      "source_digest": "a7058c6817721e882a398816235157a658ba23e945d702c2403eb06e57822136"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.context-integrity-enforces-view",
+      "source_path": "nodes/context-integrity.json",
+      "source_digest": "a7058c6817721e882a398816235157a658ba23e945d702c2403eb06e57822136"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.context-refresh-enforces-view-binding",
+      "source_path": "nodes/context-refresh.json",
+      "source_digest": "4d8414bd5a4714fdc3ae53028df929e83108a7ded9519df7771939b1923ff723"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.continuation-reads-judgment",
+      "source_path": "nodes/continuation-decision.json",
+      "source_digest": "5f09463debd3e957fdc7634c5c17f08aa409bd31869b95a461a045db5575df62"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.continuation-reads-receipt",
+      "source_path": "nodes/continuation-decision.json",
+      "source_digest": "5f09463debd3e957fdc7634c5c17f08aa409bd31869b95a461a045db5575df62"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.continuation-reads-receipt-constraint",
+      "source_path": "nodes/continuation-decision.json",
+      "source_digest": "5f09463debd3e957fdc7634c5c17f08aa409bd31869b95a461a045db5575df62"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.coordinate-transition-creates-plan",
+      "source_path": "nodes/coordinate-reasoning-state-transition.json",
+      "source_digest": "be5ceb73fdecb7bb4c2102e5e9514547475494f43e017a8d5a2e80c9683db618"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.coordinate-transition-reads-epoch",
+      "source_path": "nodes/coordinate-reasoning-state-transition.json",
+      "source_digest": "be5ceb73fdecb7bb4c2102e5e9514547475494f43e017a8d5a2e80c9683db618"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.cycle-definition-admission-boundary-enforces-definition-validation",
+      "source_path": "nodes/cycle-definition-admission-boundary.json",
+      "source_digest": "6c516a2a08a4e78199d55c0366892bc8e42ff36ca6ccfc1edd2ba0a8dac06366"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.definition-closure-creates-definition-closure",
+      "source_path": "nodes/definition-closure-resolution.json",
+      "source_digest": "20405539c34e211a63bd116a9842b326afcb4c7e19233c92e1227fe3495fbc0e"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.definition-closure-reads-capability-selection",
+      "source_path": "nodes/definition-closure-resolution.json",
+      "source_digest": "20405539c34e211a63bd116a9842b326afcb4c7e19233c92e1227fe3495fbc0e"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.definition-closure-reads-request-context",
+      "source_path": "nodes/definition-closure-resolution.json",
+      "source_digest": "20405539c34e211a63bd116a9842b326afcb4c7e19233c92e1227fe3495fbc0e"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.diagnose-evolution-kernel-reads-commit",
+      "source_path": "nodes/diagnose-evolution-kernel.json",
+      "source_digest": "202274844bca4499206d3bd58890264fba438f4d7b886071e222f9b72b236cf3"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.diagnose-evolution-kernel-reads-objects",
+      "source_path": "nodes/diagnose-evolution-kernel.json",
+      "source_digest": "202274844bca4499206d3bd58890264fba438f4d7b886071e222f9b72b236cf3"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.dispatch-preparation-creates-dispatch",
+      "source_path": "nodes/exact-dispatch-preparation.json",
+      "source_digest": "b3e08686d01fd3183176c106e905b8dab990606d6ce1646db7a88c6147be065d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.dispatch-preparation-reads-epoch",
+      "source_path": "nodes/exact-dispatch-preparation.json",
+      "source_digest": "b3e08686d01fd3183176c106e905b8dab990606d6ce1646db7a88c6147be065d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.durable-evolution-kernel-orchestrates-commit",
+      "source_path": "nodes/durable-evolution-kernel.json",
+      "source_digest": "a53f3ae1d187bfd57927861bdd9210e948214642240a3c8f1aa90f83a5050451"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.durable-evolution-kernel-orchestrates-diagnosis",
+      "source_path": "nodes/durable-evolution-kernel.json",
+      "source_digest": "a53f3ae1d187bfd57927861bdd9210e948214642240a3c8f1aa90f83a5050451"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.durable-evolution-kernel-orchestrates-recovery",
+      "source_path": "nodes/durable-evolution-kernel.json",
+      "source_digest": "a53f3ae1d187bfd57927861bdd9210e948214642240a3c8f1aa90f83a5050451"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.evaluate-variant-creates-comparison",
+      "source_path": "nodes/evaluate-engine-variant.json",
+      "source_digest": "1e10992235bd6ffa8f43ad9d0aa7e0b897c7c20cef61496a2b91869ecbb9799b"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.evaluate-variant-reads-target",
+      "source_path": "nodes/evaluate-engine-variant.json",
+      "source_digest": "1e10992235bd6ffa8f43ad9d0aa7e0b897c7c20cef61496a2b91869ecbb9799b"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.evaluate-variant-reads-variant",
+      "source_path": "nodes/evaluate-engine-variant.json",
+      "source_digest": "1e10992235bd6ffa8f43ad9d0aa7e0b897c7c20cef61496a2b91869ecbb9799b"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.evolution-orchestrates-comparison",
+      "source_path": "nodes/evolution-cycle.json",
+      "source_digest": "8a772f66338dce8621cf94805ce78903013da04d9d5c34ca6271df63cbe6b94d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.evolution-orchestrates-selection",
+      "source_path": "nodes/evolution-cycle.json",
+      "source_digest": "8a772f66338dce8621cf94805ce78903013da04d9d5c34ca6271df63cbe6b94d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.evolution-orchestrates-upgrade",
+      "source_path": "nodes/evolution-cycle.json",
+      "source_digest": "8a772f66338dce8621cf94805ce78903013da04d9d5c34ca6271df63cbe6b94d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.evolution-state-derived-boundary-enforces-command-validation",
+      "source_path": "nodes/evolution-state-derived-boundary.json",
+      "source_digest": "27911619b3a5051f166161a32e1ea2f7c4ac7a14f6ca7b68a3d153a3a88e280d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.evolution-state-derived-boundary-enforces-event-recording",
+      "source_path": "nodes/evolution-state-derived-boundary.json",
+      "source_digest": "27911619b3a5051f166161a32e1ea2f7c4ac7a14f6ca7b68a3d153a3a88e280d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.frontier-sealing-creates-frontier",
+      "source_path": "nodes/seal-completion-frontier.json",
+      "source_digest": "21da9284ae94c500e724bafc0d7f0fbaafd138aad1692364d70b9d870b923a65"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.frontier-sealing-reads-consequence-assessment",
+      "source_path": "nodes/seal-completion-frontier.json",
+      "source_digest": "21da9284ae94c500e724bafc0d7f0fbaafd138aad1692364d70b9d870b923a65"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.frontier-sealing-reads-ledger",
+      "source_path": "nodes/seal-completion-frontier.json",
+      "source_digest": "21da9284ae94c500e724bafc0d7f0fbaafd138aad1692364d70b9d870b923a65"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.frontier-sealing-reads-semantic-judgment",
+      "source_path": "nodes/seal-completion-frontier.json",
+      "source_digest": "21da9284ae94c500e724bafc0d7f0fbaafd138aad1692364d70b9d870b923a65"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.gateway-connection-creates-consumer-session",
+      "source_path": "nodes/gateway-connection.json",
+      "source_digest": "9beb554368c60e2f8a62ba8966db188a1d31cd79590f6974a7e8aa354fd12d15"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.gateway-connection-reads-gateway",
+      "source_path": "nodes/gateway-connection.json",
+      "source_digest": "9beb554368c60e2f8a62ba8966db188a1d31cd79590f6974a7e8aa354fd12d15"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.gateway-recovery-reads-gateway",
+      "source_path": "nodes/recover-gateway-reasoning-state.json",
+      "source_digest": "c2ab0eaa7d504ceb321b25a182388e3c08d47f52959d23a4125f80cc37601448"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.gateway-recovery-reads-writer-lock",
+      "source_path": "nodes/recover-gateway-reasoning-state.json",
+      "source_digest": "c2ab0eaa7d504ceb321b25a182388e3c08d47f52959d23a4125f80cc37601448"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.intent-route-creates-capability-selection",
+      "source_path": "nodes/intent-route-resolution.json",
+      "source_digest": "7d9fc490d93bbb14898fe66aac88d1f7169f1bb194af945638b85d9ca6ae443b"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.intent-route-reads-request-context",
+      "source_path": "nodes/intent-route-resolution.json",
+      "source_digest": "7d9fc490d93bbb14898fe66aac88d1f7169f1bb194af945638b85d9ca6ae443b"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.journal-replay-reads-runtime-journal",
+      "source_path": "nodes/journal-replay.json",
+      "source_digest": "1b838eb45dc0fe8dad3957b0f39c471ce7999a76c013083dfa1724fd11c201e1"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-basis-construction",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-completion-frontier",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-context-assembly",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-continuation",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-definition-closure",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-dispatch-preparation",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-gateway-connection",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-intent-route",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-journal-replay",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-reasoning-checkpoint",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-reasoning-index-rebuild",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-reasoning-recovery",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-reasoning-state",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-selector-binding",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-semantic-reduction",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-view-binding",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.materialize-cache-creates-projection",
+      "source_path": "nodes/materialize-cache-affinity.json",
+      "source_digest": "1b1643dfa395c4697c5e85a5aab4f75fb712695a039fbfacd005470fbd1bb3a5"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.materialize-cache-reads-epoch",
+      "source_path": "nodes/materialize-cache-affinity.json",
+      "source_digest": "1b1643dfa395c4697c5e85a5aab4f75fb712695a039fbfacd005470fbd1bb3a5"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.multi-cycle-protocol-orchestrates-command-validation",
+      "source_path": "nodes/multi-cycle-evolution-protocol.json",
+      "source_digest": "2e8e231fc987d927ed8f1948690ac505f0cbf4fd631126e364b062c239dda4c2"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.multi-cycle-protocol-orchestrates-definition-validation",
+      "source_path": "nodes/multi-cycle-evolution-protocol.json",
+      "source_digest": "2e8e231fc987d927ed8f1948690ac505f0cbf4fd631126e364b062c239dda4c2"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.multi-cycle-protocol-orchestrates-event-recording",
+      "source_path": "nodes/multi-cycle-evolution-protocol.json",
+      "source_digest": "2e8e231fc987d927ed8f1948690ac505f0cbf4fd631126e364b062c239dda4c2"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.reasoning-state-boundary-enforces-checkpoint",
+      "source_path": "nodes/reasoning-state-boundary.json",
+      "source_digest": "b75936740ba915d2c5637cfbb658dcbdee978142e633cc6ee5bc547d9887edd7"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.reasoning-state-boundary-enforces-dispatch",
+      "source_path": "nodes/reasoning-state-boundary.json",
+      "source_digest": "b75936740ba915d2c5637cfbb658dcbdee978142e633cc6ee5bc547d9887edd7"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.reasoning-state-boundary-enforces-formation",
+      "source_path": "nodes/reasoning-state-boundary.json",
+      "source_digest": "b75936740ba915d2c5637cfbb658dcbdee978142e633cc6ee5bc547d9887edd7"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.reasoning-state-formation-creates-epoch",
+      "source_path": "nodes/reasoning-state-formation.json",
+      "source_digest": "0880ac28f117994723794c6ea477e7328cdf81adbc5484c4890453adff443457"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.reasoning-state-formation-reads-envelope",
+      "source_path": "nodes/reasoning-state-formation.json",
+      "source_digest": "0880ac28f117994723794c6ea477e7328cdf81adbc5484c4890453adff443457"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.reasoning-state-formation-reads-ledger",
+      "source_path": "nodes/reasoning-state-formation.json",
+      "source_digest": "0880ac28f117994723794c6ea477e7328cdf81adbc5484c4890453adff443457"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.rebuild-reasoning-index-creates-index",
+      "source_path": "nodes/rebuild-reasoning-state-index.json",
+      "source_digest": "8dddc10a638d81eafa81c1919d4ee6e161086c8be27c97bcd95fb64a3febc2ef"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.rebuild-reasoning-index-reads-ledger",
+      "source_path": "nodes/rebuild-reasoning-state-index.json",
+      "source_digest": "8dddc10a638d81eafa81c1919d4ee6e161086c8be27c97bcd95fb64a3febc2ef"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.record-evolution-event-creates-event",
+      "source_path": "nodes/record-evolution-event.json",
+      "source_digest": "ec80c6e879601045d701b8a87befaa09835bb82208ff5913fd4d67da9f053dfb"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.record-evolution-event-reads-command",
+      "source_path": "nodes/record-evolution-event.json",
+      "source_digest": "ec80c6e879601045d701b8a87befaa09835bb82208ff5913fd4d67da9f053dfb"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.recover-evolution-kernel-creates-projection",
+      "source_path": "nodes/recover-evolution-kernel.json",
+      "source_digest": "26813e6e2519ade0faa71b797e755dddf7c54b74495f7c64467c3385c6c7f33d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.recover-evolution-kernel-reads-commit",
+      "source_path": "nodes/recover-evolution-kernel.json",
+      "source_digest": "26813e6e2519ade0faa71b797e755dddf7c54b74495f7c64467c3385c6c7f33d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.recover-evolution-kernel-reads-objects",
+      "source_path": "nodes/recover-evolution-kernel.json",
+      "source_digest": "26813e6e2519ade0faa71b797e755dddf7c54b74495f7c64467c3385c6c7f33d"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.recover-reasoning-state-creates-assessment",
+      "source_path": "nodes/recover-reasoning-state.json",
+      "source_digest": "3f766589be4673e18661b8489d56cd98e1ed2cc002fdcb79c51203d673b6aa7c"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.recover-reasoning-state-reads-checkpoint",
+      "source_path": "nodes/recover-reasoning-state.json",
+      "source_digest": "3f766589be4673e18661b8489d56cd98e1ed2cc002fdcb79c51203d673b6aa7c"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.recover-reasoning-state-reads-index",
+      "source_path": "nodes/recover-reasoning-state.json",
+      "source_digest": "3f766589be4673e18661b8489d56cd98e1ed2cc002fdcb79c51203d673b6aa7c"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.recover-reasoning-state-reads-ledger",
+      "source_path": "nodes/recover-reasoning-state.json",
+      "source_digest": "3f766589be4673e18661b8489d56cd98e1ed2cc002fdcb79c51203d673b6aa7c"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.recovery-boundary-enforces-index-rebuild",
+      "source_path": "nodes/reasoning-state-recovery-boundary.json",
+      "source_digest": "bd544420e3820cdc015b333305f154b41c6a5f47281219ff3fcc0d5a5ca50223"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.recovery-boundary-enforces-recovery",
+      "source_path": "nodes/reasoning-state-recovery-boundary.json",
+      "source_digest": "bd544420e3820cdc015b333305f154b41c6a5f47281219ff3fcc0d5a5ca50223"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.select-target-creates-target",
+      "source_path": "nodes/select-improvement-target.json",
+      "source_digest": "e9968bac8bfd2ad65d6d33ac7a01a5b514e3fae5e0be48edac03005b06f00c54"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.select-target-reads-signal",
+      "source_path": "nodes/select-improvement-target.json",
+      "source_digest": "e9968bac8bfd2ad65d6d33ac7a01a5b514e3fae5e0be48edac03005b06f00c54"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.selector-binding-creates-selector-lock",
+      "source_path": "nodes/ontology-selector-binding.json",
+      "source_digest": "8d3c9e8fe1d6feb7d627167e22187c4ef28740c3ca38549745f9aa6ea991d71c"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.selector-binding-reads-definition-closure",
+      "source_path": "nodes/ontology-selector-binding.json",
+      "source_digest": "8d3c9e8fe1d6feb7d627167e22187c4ef28740c3ca38549745f9aa6ea991d71c"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.semantic-reduction-creates-judgment",
+      "source_path": "nodes/semantic-reduction.json",
+      "source_digest": "fe853aafda16fb874b26bb1a87f9e5772f6a5e5b23497d3ebcc3e71a97bc29d5"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.semantic-reduction-reads-envelope",
+      "source_path": "nodes/semantic-reduction.json",
+      "source_digest": "fe853aafda16fb874b26bb1a87f9e5772f6a5e5b23497d3ebcc3e71a97bc29d5"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.semantic-reduction-reads-runtime-journal",
+      "source_path": "nodes/semantic-reduction.json",
+      "source_digest": "fe853aafda16fb874b26bb1a87f9e5772f6a5e5b23497d3ebcc3e71a97bc29d5"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.system-rule-enforces-assembly",
+      "source_path": "nodes/reasoning-and-context-management.json",
+      "source_digest": "8ab3c21d69241dc8541f9f4c4e900dfc131efbe6dcdcc0717bcca2f003cfd236"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.system-rule-enforces-basis",
+      "source_path": "nodes/reasoning-and-context-management.json",
+      "source_digest": "8ab3c21d69241dc8541f9f4c4e900dfc131efbe6dcdcc0717bcca2f003cfd236"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.system-rule-enforces-continuation",
+      "source_path": "nodes/reasoning-and-context-management.json",
+      "source_digest": "8ab3c21d69241dc8541f9f4c4e900dfc131efbe6dcdcc0717bcca2f003cfd236"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.system-rule-enforces-definition-closure",
+      "source_path": "nodes/reasoning-and-context-management.json",
+      "source_digest": "8ab3c21d69241dc8541f9f4c4e900dfc131efbe6dcdcc0717bcca2f003cfd236"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.system-rule-enforces-reduction",
+      "source_path": "nodes/reasoning-and-context-management.json",
+      "source_digest": "8ab3c21d69241dc8541f9f4c4e900dfc131efbe6dcdcc0717bcca2f003cfd236"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.system-rule-enforces-route",
+      "source_path": "nodes/reasoning-and-context-management.json",
+      "source_digest": "8ab3c21d69241dc8541f9f4c4e900dfc131efbe6dcdcc0717bcca2f003cfd236"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.system-rule-enforces-selector-binding",
+      "source_path": "nodes/reasoning-and-context-management.json",
+      "source_digest": "8ab3c21d69241dc8541f9f4c4e900dfc131efbe6dcdcc0717bcca2f003cfd236"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.system-rule-enforces-view",
+      "source_path": "nodes/reasoning-and-context-management.json",
+      "source_digest": "8ab3c21d69241dc8541f9f4c4e900dfc131efbe6dcdcc0717bcca2f003cfd236"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.validate-cycle-definition-reads-definition",
+      "source_path": "nodes/validate-cycle-definition.json",
+      "source_digest": "73a1ab63aa8c4c631a20c81fe103fdb3d4b66d28b2f3dd5f76cd79a9011e829f"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.validate-evolution-command-creates-receipt",
+      "source_path": "nodes/validate-evolution-command.json",
+      "source_digest": "190bec5ac2586e5bfcf76352d86ba53d56caa0548e673a559b2f73f1a3158666"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.validate-evolution-command-reads-command",
+      "source_path": "nodes/validate-evolution-command.json",
+      "source_digest": "190bec5ac2586e5bfcf76352d86ba53d56caa0548e673a559b2f73f1a3158666"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.validate-evolution-command-reads-definition",
+      "source_path": "nodes/validate-evolution-command.json",
+      "source_digest": "190bec5ac2586e5bfcf76352d86ba53d56caa0548e673a559b2f73f1a3158666"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.verify-product-stability-reads-surface",
+      "source_path": "nodes/verify-product-stability.json",
+      "source_digest": "7f61f6d199ce16765fd5edb6d273738c30e9a23b4178eb07f1bbd36fbc528ccc"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.view-binding-creates-view",
+      "source_path": "nodes/context-view-binding.json",
+      "source_digest": "fe335250d6a1fe790dc10bbc46d8e2fe3de19db1fa2c3550eb36f795d232717c"
+    },
+    {
+      "record_type": "edge",
+      "graph_id": "agent-reasoning-engine.edge.view-binding-reads-basis",
+      "source_path": "nodes/context-view-binding.json",
+      "source_digest": "fe335250d6a1fe790dc10bbc46d8e2fe3de19db1fa2c3550eb36f795d232717c"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ApplyUpgradeDecision",
+      "source_path": "nodes/apply-upgrade-decision.json",
+      "source_digest": "b568e1f34d9af2586e0ff25b48f661e5b80016c24a61fe08d21648929de7ea41"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.AuthoritySeparation",
+      "source_path": "nodes/authority-separation.json",
+      "source_digest": "d7a5e53583fe1b36ca29bb540941502452df65ff0c6f03e991da4803ed0e1a76"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.CacheAffinityProjection",
+      "source_path": "nodes/cache-affinity-projection.json",
+      "source_digest": "dc911ab59fd344f46b2ba99f824d6928c2c27feaeb89da57a46aa4b11f05acf2"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.CapabilitySelection",
+      "source_path": "nodes/capability-selection.json",
+      "source_digest": "f6423ddfbeed614617eefa4ee224bed1c22859f64c453751bc752665375fb8e3"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.CheckpointReasoningState",
+      "source_path": "nodes/checkpoint-reasoning-state.json",
+      "source_digest": "6181fc74a5c8635f23e3c54a1732fa0c74d5f96bb435eebc9e9b0e95a37a5fda"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.CommitEvolutionCommand",
+      "source_path": "nodes/commit-evolution-command.json",
+      "source_digest": "d29dec8f81919b76bdfbfed663a8f6b8898e718edf160e2507442982d36ebd72"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.CompletionFrontierBoundary",
+      "source_path": "nodes/completion-frontier-boundary.json",
+      "source_digest": "e011862bf7b5b9f4b54a728daa1eeebd56b367154fe12f696b514edb390aa0a6"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ConsequenceAssessment",
+      "source_path": "nodes/consequence-assessment.json",
+      "source_digest": "377ef07ee5227ae39315ad3021ea8285d86854dd118b1b63bc2d4588240bd6ec"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContextAssembly",
+      "source_path": "nodes/context-assembly.json",
+      "source_digest": "c679f2fb7cb7a6d871988e091a17a251d55ae2236beef1fb61b9ceb0051fc622"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContextBasisConstruction",
+      "source_path": "nodes/context-basis-construction.json",
+      "source_digest": "52c7990379ce2eecd0d15488c3186d5619276fa9ad5913eda7bdde8930d8b6be"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContextBoundSemanticIntegrity",
+      "source_path": "nodes/context-bound-semantic-integrity.json",
+      "source_digest": "acc4e6e47c08211fa275b493522da0c3c5f975623e132db82b93416e2868de1c"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContextEnvelope",
+      "source_path": "nodes/context-envelope.json",
+      "source_digest": "bef833b79e1f57a9064f25578c87239ece5372422bf1a59b4848fde135c1f256"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContextIntegrity",
+      "source_path": "nodes/context-integrity.json",
+      "source_digest": "a7058c6817721e882a398816235157a658ba23e945d702c2403eb06e57822136"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContextItem",
+      "source_path": "nodes/context-item.json",
+      "source_digest": "9d8a678eb4f66b4a32ec1c7863646ddadf9bf464bc42e69d0cec25a65adb862a"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContextRefresh",
+      "source_path": "nodes/context-refresh.json",
+      "source_digest": "4d8414bd5a4714fdc3ae53028df929e83108a7ded9519df7771939b1923ff723"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContextRevision",
+      "source_path": "nodes/context-revision.json",
+      "source_digest": "3467ed76d6b295daa8ec0f7561bdc2770ee39637c3eed85f9868d205d9cca182"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContextViewBinding",
+      "source_path": "nodes/context-view-binding.json",
+      "source_digest": "fe335250d6a1fe790dc10bbc46d8e2fe3de19db1fa2c3550eb36f795d232717c"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContextWindowView",
+      "source_path": "nodes/context-window-view.json",
+      "source_digest": "933d5ab3b56ca874fe5fa48f729ac9165bdd7b3401760a65db04f57ea81c7d60"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ContinuationDecision",
+      "source_path": "nodes/continuation-decision.json",
+      "source_digest": "5f09463debd3e957fdc7634c5c17f08aa409bd31869b95a461a045db5575df62"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.CoordinateReasoningStateTransition",
+      "source_path": "nodes/coordinate-reasoning-state-transition.json",
+      "source_digest": "be5ceb73fdecb7bb4c2102e5e9514547475494f43e017a8d5a2e80c9683db618"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.CycleDefinitionAdmissionBoundary",
+      "source_path": "nodes/cycle-definition-admission-boundary.json",
+      "source_digest": "6c516a2a08a4e78199d55c0366892bc8e42ff36ca6ccfc1edd2ba0a8dac06366"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.DecisionGateProfile",
+      "source_path": "nodes/decision-gate-profile.json",
+      "source_digest": "05049849bd2d5744875826359f0d7257ce073073c590e172ac5173ee023d0c57"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.DefinitionClosure",
+      "source_path": "nodes/definition-closure.json",
+      "source_digest": "423192314f80ae1ce4bfa1dbd964b6311fb533b1b539439b6155174dbdeb1bab"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.DefinitionClosureResolution",
+      "source_path": "nodes/definition-closure-resolution.json",
+      "source_digest": "20405539c34e211a63bd116a9842b326afcb4c7e19233c92e1227fe3495fbc0e"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.DiagnoseEvolutionKernel",
+      "source_path": "nodes/diagnose-evolution-kernel.json",
+      "source_digest": "202274844bca4499206d3bd58890264fba438f4d7b886071e222f9b72b236cf3"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.DurableEvolutionKernel",
+      "source_path": "nodes/durable-evolution-kernel.json",
+      "source_digest": "a53f3ae1d187bfd57927861bdd9210e948214642240a3c8f1aa90f83a5050451"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EngineVariant",
+      "source_path": "nodes/engine-variant.json",
+      "source_digest": "00c11afee434798490453620163149d11e94f71e9eed83f92168b1227be0deb3"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvaluateEngineVariant",
+      "source_path": "nodes/evaluate-engine-variant.json",
+      "source_digest": "1e10992235bd6ffa8f43ad9d0aa7e0b897c7c20cef61496a2b91869ecbb9799b"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionArtifactIdentity",
+      "source_path": "nodes/evolution-artifact-identity.json",
+      "source_digest": "adbd7b4c01f7569188c55e06fbe3630802288e4c0535ce394d410698c0ac4115"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionCommand",
+      "source_path": "nodes/evolution-command.json",
+      "source_digest": "47adfb65a5cfc7216ed292c4aa3080b4f4db12c01cc2741a9d3640825d6a3e55"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionCommandReceipt",
+      "source_path": "nodes/evolution-command-receipt.json",
+      "source_digest": "caee450a6df7bf05e86f069d5d34e9e7061319b87801bc2253baf2b966d3e0b4"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionCycle",
+      "source_path": "nodes/evolution-cycle.json",
+      "source_digest": "8a772f66338dce8621cf94805ce78903013da04d9d5c34ca6271df63cbe6b94d"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionCycleDefinition",
+      "source_path": "nodes/evolution-cycle-definition.json",
+      "source_digest": "857a6c3d1afbd0bd42f48225618d952c120bdbb436906463cf3a5fe7b50e2109"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionEffectEnvelope",
+      "source_path": "nodes/evolution-effect-envelope.json",
+      "source_digest": "a7d4fea0e018680070bf999ce75785699ec94250c36575b62f06b7bf20c57556"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionEvent",
+      "source_path": "nodes/evolution-event.json",
+      "source_digest": "0f369d5f84a8411329a5054dc770dd9276b724a2a3970011a2120509a2d5b27a"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionHandoff",
+      "source_path": "nodes/evolution-handoff.json",
+      "source_digest": "2bc704d2fd143d24611befbf794d2879639627542c226d44b8e694d95c960659"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionKernelCommit",
+      "source_path": "nodes/evolution-kernel-commit.json",
+      "source_digest": "7221c3248acf13e7cfcae083248b810d11554256be27ed27c87348117aa53517"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionKernelProjection",
+      "source_path": "nodes/evolution-kernel-projection.json",
+      "source_digest": "b06ebd9da922932fb3068b83bdb68b25c2b46c48babbd3c9475a21cbc4c18dbf"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionObjectStore",
+      "source_path": "nodes/evolution-object-store.json",
+      "source_digest": "8a40ae8db1ec4a282bbc488aaf1e9e0e4b8897ed96942a8abbefc49e5ece03dd"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionPhaseAdmission",
+      "source_path": "nodes/evolution-phase-admission.json",
+      "source_digest": "2915b739af10f4f546fbc0a99dd6dd0d4d09d348ee8eb933431abd446411e696"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.EvolutionStateDerivedBoundary",
+      "source_path": "nodes/evolution-state-derived-boundary.json",
+      "source_digest": "27911619b3a5051f166161a32e1ea2f7c4ac7a14f6ca7b68a3d153a3a88e280d"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ExactDispatchPreparation",
+      "source_path": "nodes/exact-dispatch-preparation.json",
+      "source_digest": "b3e08686d01fd3183176c106e905b8dab990606d6ce1646db7a88c6147be065d"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.GatewayConnection",
+      "source_path": "nodes/gateway-connection.json",
+      "source_digest": "9beb554368c60e2f8a62ba8966db188a1d31cd79590f6974a7e8aa354fd12d15"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.GatewayConsumerSession",
+      "source_path": "nodes/gateway-consumer-session.json",
+      "source_digest": "9cef3cea10b717b1d25e244705ad87b74ec6c573fec3b606a577196edb727f5d"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ImprovementSignal",
+      "source_path": "nodes/improvement-signal.json",
+      "source_digest": "b28f1db3d7d86f338a6cdd409b003ea1f51a237806485ce7b81748b6274425f4"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ImprovementTarget",
+      "source_path": "nodes/improvement-target.json",
+      "source_digest": "b97db2a4b30b91d1c8266da07bd3c5d573a85b7a2e686a455032dcfb5d084d34"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.IntegratedProductSurface",
+      "source_path": "nodes/integrated-product-surface.json",
+      "source_digest": "a4aef0d32e0b24373353d36214e782edc7755eecbb88b17f456f94aca26cc173"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.IntentRouteResolution",
+      "source_path": "nodes/intent-route-resolution.json",
+      "source_digest": "7d9fc490d93bbb14898fe66aac88d1f7169f1bb194af945638b85d9ca6ae443b"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.JournalReplay",
+      "source_path": "nodes/journal-replay.json",
+      "source_digest": "1b838eb45dc0fe8dad3957b0f39c471ce7999a76c013083dfa1724fd11c201e1"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ManageAdvancedReasoningState",
+      "source_path": "nodes/manage-advanced-reasoning-state.json",
+      "source_digest": "edcea27bd994971271d99bb20e344e2a72642801254aaee53db8a79c57e7028d"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.MaterializeCacheAffinity",
+      "source_path": "nodes/materialize-cache-affinity.json",
+      "source_digest": "1b1643dfa395c4697c5e85a5aab4f75fb712695a039fbfacd005470fbd1bb3a5"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.MultiCycleEvolutionProtocol",
+      "source_path": "nodes/multi-cycle-evolution-protocol.json",
+      "source_digest": "2e8e231fc987d927ed8f1948690ac505f0cbf4fd631126e364b062c239dda4c2"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.NecessaryContextBasis",
+      "source_path": "nodes/necessary-context-basis.json",
+      "source_digest": "3df292b12c5de58da91514c7f18a8286b41f04f85cc71c3d28fe55d7906445fc"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.OntologySelectorBinding",
+      "source_path": "nodes/ontology-selector-binding.json",
+      "source_digest": "8d3c9e8fe1d6feb7d627167e22187c4ef28740c3ca38549745f9aa6ea991d71c"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.OntologySelectorLock",
+      "source_path": "nodes/ontology-selector-lock.json",
+      "source_digest": "0dfc16938816b4d8e50a91c3845cbe9c899f624ac05d68e4c1b8da551d0b3741"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.PersistentAppServerGateway",
+      "source_path": "nodes/persistent-app-server-gateway.json",
+      "source_digest": "f92c5f3a3b88ee31110d4758d4550bf74f5eb97b65235b83f7fe60554229c854"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.PortableReasoningEpoch",
+      "source_path": "nodes/portable-reasoning-epoch.json",
+      "source_digest": "9144b4643dc99b13c02515a891adec24ef26661c1a8c5276be1de6e4801df90c"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningAndContextManagement",
+      "source_path": "nodes/reasoning-and-context-management.json",
+      "source_digest": "8ab3c21d69241dc8541f9f4c4e900dfc131efbe6dcdcc0717bcca2f003cfd236"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "source_path": "nodes/reasoning-context-lifecycle.json",
+      "source_digest": "96c34157da812963454284564ae56515317e403c11e0c5fc2a8bd1a06714dd61"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningCounterevidence",
+      "source_path": "nodes/reasoning-counterevidence.json",
+      "source_digest": "096720a65475f7a9f2ff0db5985c1b1dae6228126bd0f7b8abec6b9fc9b46850"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningDispatch",
+      "source_path": "nodes/reasoning-dispatch.json",
+      "source_digest": "713170427052a3218bb9939967809573442330edc75db9041d82c58d1e0fbb50"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningImprovementIteration",
+      "source_path": "nodes/reasoning-improvement-iteration.json",
+      "source_digest": "09752897dca82be9b65ff6160d620eb0cbcc4dc8458323d4ef9cef76e6c366f0"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningProvenanceComparison",
+      "source_path": "nodes/reasoning-provenance-comparison.json",
+      "source_digest": "14c9eec1d159524f765e22d52bd4f901339a396bedb22e3ee786c1ad4a019c4e"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningReceipt",
+      "source_path": "nodes/reasoning-receipt.json",
+      "source_digest": "566c6e80a9e178e58fafc89538367c9bff37f3d1fb6a1a86f0bdf370f4015545"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningReceiptConstraint",
+      "source_path": "nodes/reasoning-receipt-constraint.json",
+      "source_digest": "a4a4b45c84b7d97d74319b76616ec32c2122ff6a97e170cbf5ec465dc517628b"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningReplayFixture",
+      "source_path": "nodes/reasoning-replay-fixture.json",
+      "source_digest": "f54cd214bdd879db5a537530fc52a585816c4d9349607acdfe1717463b78e8dd"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningRequest",
+      "source_path": "nodes/reasoning-request.json",
+      "source_digest": "6da5c9c0c7cf329a62f2cdc3cf7d186eff53dc5af954bc5dabe79129b8509d55"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateBoundary",
+      "source_path": "nodes/reasoning-state-boundary.json",
+      "source_digest": "b75936740ba915d2c5637cfbb658dcbdee978142e633cc6ee5bc547d9887edd7"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateBranch",
+      "source_path": "nodes/reasoning-state-branch.json",
+      "source_digest": "db6b4b932b3841cc3629283eaad41627279722d43cab22373091d24de1f83499"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateCheckpoint",
+      "source_path": "nodes/reasoning-state-checkpoint.json",
+      "source_digest": "ccbe28cdbcae1026f61149711f651f45a4645c39b86f8bc1a58334bb3e33de5c"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateDerivedIndex",
+      "source_path": "nodes/reasoning-state-derived-index.json",
+      "source_digest": "40f076ef47f21c099951163cedb70314aeb7b2c9264e4423952cd4fbda7c0f2d"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateEpoch",
+      "source_path": "nodes/reasoning-state-epoch.json",
+      "source_digest": "0d307321f07a572fe859cc5256c70a64492dc8f7b99fe9b88ae9f1d33c818d7c"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateFormation",
+      "source_path": "nodes/reasoning-state-formation.json",
+      "source_digest": "0880ac28f117994723794c6ea477e7328cdf81adbc5484c4890453adff443457"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateFrontier",
+      "source_path": "nodes/reasoning-state-frontier.json",
+      "source_digest": "4e3765f590661d85ea1bf0885df67b17c632a212d99af6f878e85695c196b8a4"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateLedger",
+      "source_path": "nodes/reasoning-state-ledger.json",
+      "source_digest": "75e21eca12b10f2472c0ad3a54560cc37195b3267420d69dac03a62cd0129506"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateRecoveryAssessment",
+      "source_path": "nodes/reasoning-state-recovery-assessment.json",
+      "source_digest": "1fd3dacad26c5b225e311d1767e5699785340cad4265b42efea8a21dbd614caf"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateRecoveryBoundary",
+      "source_path": "nodes/reasoning-state-recovery-boundary.json",
+      "source_digest": "bd544420e3820cdc015b333305f154b41c6a5f47281219ff3fcc0d5a5ca50223"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateReduction",
+      "source_path": "nodes/reasoning-state-reduction.json",
+      "source_digest": "81cbfbd1d3332147209dbe5beb7136c36a0aed96ccb1593b6ff39c447d4f7511"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateTransitionPlan",
+      "source_path": "nodes/reasoning-state-transition-plan.json",
+      "source_digest": "1c3f5705c5119a43be0c8128110c6cc500f6cd9cde07330e44280eb82e38e5c1"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateTransitionReceipt",
+      "source_path": "nodes/reasoning-state-transition-receipt.json",
+      "source_digest": "69c70f8d4d9c64a21f37c9c44e2f48d0a775c7f64d0d1102010fcc9d341f1151"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ReasoningStateWriterLock",
+      "source_path": "nodes/reasoning-state-writer-lock.json",
+      "source_digest": "650cc57647ed5fad129657868e78a227a01b69c4f73a5d73aef3306f787caadb"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.RebuildReasoningStateIndex",
+      "source_path": "nodes/rebuild-reasoning-state-index.json",
+      "source_digest": "8dddc10a638d81eafa81c1919d4ee6e161086c8be27c97bcd95fb64a3febc2ef"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.RecordEvolutionEvent",
+      "source_path": "nodes/record-evolution-event.json",
+      "source_digest": "ec80c6e879601045d701b8a87befaa09835bb82208ff5913fd4d67da9f053dfb"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.RecoverEvolutionKernel",
+      "source_path": "nodes/recover-evolution-kernel.json",
+      "source_digest": "26813e6e2519ade0faa71b797e755dddf7c54b74495f7c64467c3385c6c7f33d"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.RecoverGatewayReasoningState",
+      "source_path": "nodes/recover-gateway-reasoning-state.json",
+      "source_digest": "c2ab0eaa7d504ceb321b25a182388e3c08d47f52959d23a4125f80cc37601448"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.RecoverReasoningState",
+      "source_path": "nodes/recover-reasoning-state.json",
+      "source_digest": "3f766589be4673e18661b8489d56cd98e1ed2cc002fdcb79c51203d673b6aa7c"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.RequestContext",
+      "source_path": "nodes/request-context.json",
+      "source_digest": "0a3267d1b5279fc8a59575dd3495676a2ec59c750546595aaa5be16f94d900de"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.RuntimeJournal",
+      "source_path": "nodes/runtime-journal.json",
+      "source_digest": "9b91f6c7008b6003c3100c2768f59aca4df8e5f25ffb559dac96b6f6d9c6a3e3"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.SealCompletionFrontier",
+      "source_path": "nodes/seal-completion-frontier.json",
+      "source_digest": "21da9284ae94c500e724bafc0d7f0fbaafd138aad1692364d70b9d870b923a65"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.SelectImprovementTarget",
+      "source_path": "nodes/select-improvement-target.json",
+      "source_digest": "e9968bac8bfd2ad65d6d33ac7a01a5b514e3fae5e0be48edac03005b06f00c54"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.SemanticJudgment",
+      "source_path": "nodes/semantic-judgment.json",
+      "source_digest": "dbc1610bd2cbe4d46a988b3ab45cc4feaf73fb883fc3e4ab8135879e227ba0d6"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.SemanticReduction",
+      "source_path": "nodes/semantic-reduction.json",
+      "source_digest": "fe853aafda16fb874b26bb1a87f9e5772f6a5e5b23497d3ebcc3e71a97bc29d5"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.TechniqueCandidate",
+      "source_path": "nodes/technique-candidate.json",
+      "source_digest": "d6a6f03d785a20894f20936d420f97565cf5c5ad9522bde8225c190a31574c45"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.UpgradeDecision",
+      "source_path": "nodes/upgrade-decision.json",
+      "source_digest": "79a0ab947f817579ac4c5f99ca1fedc07c9f2bf8d68953f9865bef91b295d47c"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ValidateCycleDefinition",
+      "source_path": "nodes/validate-cycle-definition.json",
+      "source_digest": "73a1ab63aa8c4c631a20c81fe103fdb3d4b66d28b2f3dd5f76cd79a9011e829f"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.ValidateEvolutionCommand",
+      "source_path": "nodes/validate-evolution-command.json",
+      "source_digest": "190bec5ac2586e5bfcf76352d86ba53d56caa0548e673a559b2f73f1a3158666"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.VariantComparison",
+      "source_path": "nodes/variant-comparison.json",
+      "source_digest": "67769a808eb9129bd69dcb06e90d937017a35b3356df41dbaa99877ae7dccf3a"
+    },
+    {
+      "record_type": "node",
+      "graph_id": "agent-reasoning-engine.VerifyProductStability",
+      "source_path": "nodes/verify-product-stability.json",
+      "source_digest": "7f61f6d199ce16765fd5edb6d273738c30e9a23b4178eb07f1bbd36fbc528ccc"
+    }
+  ]
+}

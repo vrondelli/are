@@ -1,0 +1,1930 @@
+{
+  "schema_version": "domainspec.composition-ontology/v1",
+  "domain": "are-route-availability",
+  "source": {
+    "path": "route-availability.alch",
+    "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+  },
+  "nodes": [
+    {
+      "id": "ALCH-1D107F55AB21AD4048B45EF9",
+      "name": "RouteAvailabilityFacts",
+      "kind": "schema",
+      "meta_type": null,
+      "stable_key": "RouteAvailabilityFacts",
+      "key_origin": "derived",
+      "identity_origin": "derived",
+      "meaning": {
+        "text": "Boundary record RouteAvailabilityFacts, structurally derived from its Alch declaration.",
+        "origin": "derived-structural",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 6,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 6,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [
+        {
+          "name": "registry_declared",
+          "ontology": "ALCH-1D107F55AB21AD4048B45EF9#registry_declared",
+          "type": "boolean",
+          "required": true,
+          "meaning": "registry_declared is a boolean property of RouteAvailabilityFacts.",
+          "meaning_origin": "derived-structural",
+          "meaning_line": 7,
+          "line": 7,
+          "source": {
+            "path": "route-availability.alch",
+            "line": 7,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          },
+          "meaning_source": {
+            "path": "route-availability.alch",
+            "line": 7,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "name": "lifecycle_available",
+          "ontology": "ALCH-1D107F55AB21AD4048B45EF9#lifecycle_available",
+          "type": "boolean",
+          "required": true,
+          "meaning": "lifecycle_available is a boolean property of RouteAvailabilityFacts.",
+          "meaning_origin": "derived-structural",
+          "meaning_line": 8,
+          "line": 8,
+          "source": {
+            "path": "route-availability.alch",
+            "line": 8,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          },
+          "meaning_source": {
+            "path": "route-availability.alch",
+            "line": 8,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "name": "capability_required",
+          "ontology": "ALCH-1D107F55AB21AD4048B45EF9#capability_required",
+          "type": "boolean",
+          "required": true,
+          "meaning": "capability_required is a boolean property of RouteAvailabilityFacts.",
+          "meaning_origin": "derived-structural",
+          "meaning_line": 9,
+          "line": 9,
+          "source": {
+            "path": "route-availability.alch",
+            "line": 9,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          },
+          "meaning_source": {
+            "path": "route-availability.alch",
+            "line": 9,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "name": "capability_available",
+          "ontology": "ALCH-1D107F55AB21AD4048B45EF9#capability_available",
+          "type": "boolean",
+          "required": true,
+          "meaning": "capability_available is a boolean property of RouteAvailabilityFacts.",
+          "meaning_origin": "derived-structural",
+          "meaning_line": 10,
+          "line": 10,
+          "source": {
+            "path": "route-availability.alch",
+            "line": 10,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          },
+          "meaning_source": {
+            "path": "route-availability.alch",
+            "line": 10,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "name": "route_identity_matches",
+          "ontology": "ALCH-1D107F55AB21AD4048B45EF9#route_identity_matches",
+          "type": "boolean",
+          "required": true,
+          "meaning": "route_identity_matches is a boolean property of RouteAvailabilityFacts.",
+          "meaning_origin": "derived-structural",
+          "meaning_line": 11,
+          "line": 11,
+          "source": {
+            "path": "route-availability.alch",
+            "line": 11,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          },
+          "meaning_source": {
+            "path": "route-availability.alch",
+            "line": 11,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "clauses": [
+        {
+          "text": "registry_declared: boolean",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 7,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "lifecycle_available: boolean",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 8,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "capability_required: boolean",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 9,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "capability_available: boolean",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 10,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "route_identity_matches: boolean",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 11,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": null,
+      "record_type": {
+        "registry_declared": "Bool",
+        "lifecycle_available": "Bool",
+        "capability_required": "Bool",
+        "capability_available": "Bool",
+        "route_identity_matches": "Bool"
+      },
+      "constraints": {
+        "registry_declared": {
+          "type": "boolean"
+        },
+        "lifecycle_available": {
+          "type": "boolean"
+        },
+        "capability_required": {
+          "type": "boolean"
+        },
+        "capability_available": {
+          "type": "boolean"
+        },
+        "route_identity_matches": {
+          "type": "boolean"
+        }
+      }
+    },
+    {
+      "id": "ALCH-CC0B63C174C76F84793F56E1",
+      "name": "RouteAvailabilityDecision",
+      "kind": "schema",
+      "meta_type": null,
+      "stable_key": "RouteAvailabilityDecision",
+      "key_origin": "derived",
+      "identity_origin": "derived",
+      "meaning": {
+        "text": "Boundary record RouteAvailabilityDecision, structurally derived from its Alch declaration.",
+        "origin": "derived-structural",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 13,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 13,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [
+        {
+          "name": "status",
+          "ontology": "ALCH-CC0B63C174C76F84793F56E1#status",
+          "type": "string",
+          "required": true,
+          "meaning": "status is a string property of RouteAvailabilityDecision.",
+          "meaning_origin": "derived-structural",
+          "meaning_line": 14,
+          "line": 14,
+          "source": {
+            "path": "route-availability.alch",
+            "line": 14,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          },
+          "meaning_source": {
+            "path": "route-availability.alch",
+            "line": 14,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "name": "repair_focus",
+          "ontology": "ALCH-CC0B63C174C76F84793F56E1#repair_focus",
+          "type": "string",
+          "required": true,
+          "meaning": "repair_focus is a string property of RouteAvailabilityDecision.",
+          "meaning_origin": "derived-structural",
+          "meaning_line": 15,
+          "line": 15,
+          "source": {
+            "path": "route-availability.alch",
+            "line": 15,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          },
+          "meaning_source": {
+            "path": "route-availability.alch",
+            "line": 15,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "name": "authority_effect",
+          "ontology": "ALCH-CC0B63C174C76F84793F56E1#authority_effect",
+          "type": "string",
+          "required": true,
+          "meaning": "authority_effect is a string property of RouteAvailabilityDecision.",
+          "meaning_origin": "derived-structural",
+          "meaning_line": 16,
+          "line": 16,
+          "source": {
+            "path": "route-availability.alch",
+            "line": 16,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          },
+          "meaning_source": {
+            "path": "route-availability.alch",
+            "line": 16,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "clauses": [
+        {
+          "text": "status: string pattern \"^(available|unavailable)$\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 14,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "repair_focus: string pattern \"^(registry|lifecycle|module-capability|route-identity|none)$\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 15,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "authority_effect: string const \"none\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 16,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": null,
+      "record_type": {
+        "status": "String",
+        "repair_focus": "String",
+        "authority_effect": "String"
+      },
+      "constraints": {
+        "status": {
+          "type": "string",
+          "pattern": "^(available|unavailable)$"
+        },
+        "repair_focus": {
+          "type": "string",
+          "pattern": "^(registry|lifecycle|module-capability|route-identity|none)$"
+        },
+        "authority_effect": {
+          "type": "string",
+          "const": "none"
+        }
+      }
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-REGISTRY-UNAVAILABLE",
+      "name": "RegistryUnavailable",
+      "kind": "mapping",
+      "meta_type": "Mapping",
+      "stable_key": "RegistryUnavailable",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "A module cannot introduce a route that the verified route registry does not declare.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 20,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 18,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "target RouteAvailabilityDecision",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 21,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field status = \"unavailable\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 22,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field repair_focus = \"registry\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 23,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field authority_effect = \"none\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 24,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "RegistryUnavailable",
+        "kind": "Mapping",
+        "fields": {
+          "status": {
+            "op": "literal",
+            "value": "unavailable"
+          },
+          "repair_focus": {
+            "op": "literal",
+            "value": "registry"
+          },
+          "authority_effect": {
+            "op": "literal",
+            "value": "none"
+          }
+        },
+        "ontology": "ARE-ROUTE-AVAILABILITY-REGISTRY-UNAVAILABLE",
+        "meaning": "A module cannot introduce a route that the verified route registry does not declare.",
+        "target": "RouteAvailabilityDecision"
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-LIFECYCLE-UNAVAILABLE",
+      "name": "LifecycleUnavailable",
+      "kind": "mapping",
+      "meta_type": "Mapping",
+      "stable_key": "LifecycleUnavailable",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "A registered route with a blocked lifecycle remains unavailable regardless of module presence.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 28,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 26,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "target RouteAvailabilityDecision",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 29,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field status = \"unavailable\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 30,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field repair_focus = \"lifecycle\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 31,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field authority_effect = \"none\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 32,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "LifecycleUnavailable",
+        "kind": "Mapping",
+        "fields": {
+          "status": {
+            "op": "literal",
+            "value": "unavailable"
+          },
+          "repair_focus": {
+            "op": "literal",
+            "value": "lifecycle"
+          },
+          "authority_effect": {
+            "op": "literal",
+            "value": "none"
+          }
+        },
+        "ontology": "ARE-ROUTE-AVAILABILITY-LIFECYCLE-UNAVAILABLE",
+        "meaning": "A registered route with a blocked lifecycle remains unavailable regardless of module presence.",
+        "target": "RouteAvailabilityDecision"
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-CAPABILITY-UNAVAILABLE",
+      "name": "CapabilityUnavailable",
+      "kind": "mapping",
+      "meta_type": "Mapping",
+      "stable_key": "CapabilityUnavailable",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "A module-bound route is unavailable when its exact declared capability cannot answer.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 36,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 34,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "target RouteAvailabilityDecision",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 37,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field status = \"unavailable\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 38,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field repair_focus = \"module-capability\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 39,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field authority_effect = \"none\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 40,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "CapabilityUnavailable",
+        "kind": "Mapping",
+        "fields": {
+          "status": {
+            "op": "literal",
+            "value": "unavailable"
+          },
+          "repair_focus": {
+            "op": "literal",
+            "value": "module-capability"
+          },
+          "authority_effect": {
+            "op": "literal",
+            "value": "none"
+          }
+        },
+        "ontology": "ARE-ROUTE-AVAILABILITY-CAPABILITY-UNAVAILABLE",
+        "meaning": "A module-bound route is unavailable when its exact declared capability cannot answer.",
+        "target": "RouteAvailabilityDecision"
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-IDENTITY-UNAVAILABLE",
+      "name": "IdentityUnavailable",
+      "kind": "mapping",
+      "meta_type": "Mapping",
+      "stable_key": "IdentityUnavailable",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "A module response for a different route cannot satisfy the declared route binding.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 44,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 42,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "target RouteAvailabilityDecision",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 45,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field status = \"unavailable\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 46,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field repair_focus = \"route-identity\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 47,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field authority_effect = \"none\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 48,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "IdentityUnavailable",
+        "kind": "Mapping",
+        "fields": {
+          "status": {
+            "op": "literal",
+            "value": "unavailable"
+          },
+          "repair_focus": {
+            "op": "literal",
+            "value": "route-identity"
+          },
+          "authority_effect": {
+            "op": "literal",
+            "value": "none"
+          }
+        },
+        "ontology": "ARE-ROUTE-AVAILABILITY-IDENTITY-UNAVAILABLE",
+        "meaning": "A module response for a different route cannot satisfy the declared route binding.",
+        "target": "RouteAvailabilityDecision"
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-AVAILABLE",
+      "name": "RouteAvailable",
+      "kind": "mapping",
+      "meta_type": "Mapping",
+      "stable_key": "RouteAvailable",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "The registered route is lifecycle-available and any declared module capability answered for the same route.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 52,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 50,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "target RouteAvailabilityDecision",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 53,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field status = \"available\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 54,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field repair_focus = \"none\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 55,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "field authority_effect = \"none\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 56,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "RouteAvailable",
+        "kind": "Mapping",
+        "fields": {
+          "status": {
+            "op": "literal",
+            "value": "available"
+          },
+          "repair_focus": {
+            "op": "literal",
+            "value": "none"
+          },
+          "authority_effect": {
+            "op": "literal",
+            "value": "none"
+          }
+        },
+        "ontology": "ARE-ROUTE-AVAILABILITY-AVAILABLE",
+        "meaning": "The registered route is lifecycle-available and any declared module capability answered for the same route.",
+        "target": "RouteAvailabilityDecision"
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-REGISTRY-MISSING",
+      "name": "RegistryIsMissing",
+      "kind": "rule",
+      "meta_type": "Rule",
+      "stable_key": "RegistryIsMissing",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "Registry declaration precedes every module availability claim.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 60,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 58,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "condition input.registry_declared == false",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 61,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "RegistryIsMissing",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-REGISTRY-MISSING",
+        "meaning": "Registry declaration precedes every module availability claim.",
+        "expression": {
+          "op": "call",
+          "name": "eq",
+          "args": [
+            {
+              "op": "path",
+              "path": [
+                "input",
+                "registry_declared"
+              ]
+            },
+            {
+              "op": "literal",
+              "value": false
+            }
+          ]
+        }
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-LIFECYCLE-BLOCKED",
+      "name": "LifecycleIsBlocked",
+      "kind": "rule",
+      "meta_type": "Rule",
+      "stable_key": "LifecycleIsBlocked",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "Registry lifecycle blocking cannot be overridden by a module.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 65,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 63,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "condition input.registry_declared and input.lifecycle_available == false",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 66,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "LifecycleIsBlocked",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-LIFECYCLE-BLOCKED",
+        "meaning": "Registry lifecycle blocking cannot be overridden by a module.",
+        "expression": {
+          "op": "call",
+          "name": "and",
+          "args": [
+            {
+              "op": "path",
+              "path": [
+                "input",
+                "registry_declared"
+              ]
+            },
+            {
+              "op": "call",
+              "name": "eq",
+              "args": [
+                {
+                  "op": "path",
+                  "path": [
+                    "input",
+                    "lifecycle_available"
+                  ]
+                },
+                {
+                  "op": "literal",
+                  "value": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-REQUIRED-CAPABILITY-MISSING",
+      "name": "RequiredCapabilityIsMissing",
+      "kind": "rule",
+      "meta_type": "Rule",
+      "stable_key": "RequiredCapabilityIsMissing",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "An explicitly module-bound route requires an available capability receipt.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 70,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 68,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "condition input.registry_declared and input.lifecycle_available and input.capability_required and input.capability_available == false",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 71,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "RequiredCapabilityIsMissing",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-REQUIRED-CAPABILITY-MISSING",
+        "meaning": "An explicitly module-bound route requires an available capability receipt.",
+        "expression": {
+          "op": "call",
+          "name": "and",
+          "args": [
+            {
+              "op": "call",
+              "name": "and",
+              "args": [
+                {
+                  "op": "call",
+                  "name": "and",
+                  "args": [
+                    {
+                      "op": "path",
+                      "path": [
+                        "input",
+                        "registry_declared"
+                      ]
+                    },
+                    {
+                      "op": "path",
+                      "path": [
+                        "input",
+                        "lifecycle_available"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "op": "path",
+                  "path": [
+                    "input",
+                    "capability_required"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "call",
+              "name": "eq",
+              "args": [
+                {
+                  "op": "path",
+                  "path": [
+                    "input",
+                    "capability_available"
+                  ]
+                },
+                {
+                  "op": "literal",
+                  "value": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-IDENTITY-DIFFERS",
+      "name": "RouteIdentityDiffers",
+      "kind": "rule",
+      "meta_type": "Rule",
+      "stable_key": "RouteIdentityDiffers",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "The available capability result must name the exact registered route.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 75,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 73,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "condition input.registry_declared and input.lifecycle_available and input.capability_required and input.capability_available and input.route_identity_matches == false",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 76,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "RouteIdentityDiffers",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-IDENTITY-DIFFERS",
+        "meaning": "The available capability result must name the exact registered route.",
+        "expression": {
+          "op": "call",
+          "name": "and",
+          "args": [
+            {
+              "op": "call",
+              "name": "and",
+              "args": [
+                {
+                  "op": "call",
+                  "name": "and",
+                  "args": [
+                    {
+                      "op": "call",
+                      "name": "and",
+                      "args": [
+                        {
+                          "op": "path",
+                          "path": [
+                            "input",
+                            "registry_declared"
+                          ]
+                        },
+                        {
+                          "op": "path",
+                          "path": [
+                            "input",
+                            "lifecycle_available"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "op": "path",
+                      "path": [
+                        "input",
+                        "capability_required"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "op": "path",
+                  "path": [
+                    "input",
+                    "capability_available"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "call",
+              "name": "eq",
+              "args": [
+                {
+                  "op": "path",
+                  "path": [
+                    "input",
+                    "route_identity_matches"
+                  ]
+                },
+                {
+                  "op": "literal",
+                  "value": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-REGISTRY-ROUTE-AVAILABLE",
+      "name": "RegistryRouteIsAvailable",
+      "kind": "rule",
+      "meta_type": "Rule",
+      "stable_key": "RegistryRouteIsAvailable",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "A route without a module binding uses only its declared registry lifecycle.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 80,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 78,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "condition input.registry_declared and input.lifecycle_available and input.capability_required == false",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 81,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "RegistryRouteIsAvailable",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-REGISTRY-ROUTE-AVAILABLE",
+        "meaning": "A route without a module binding uses only its declared registry lifecycle.",
+        "expression": {
+          "op": "call",
+          "name": "and",
+          "args": [
+            {
+              "op": "call",
+              "name": "and",
+              "args": [
+                {
+                  "op": "path",
+                  "path": [
+                    "input",
+                    "registry_declared"
+                  ]
+                },
+                {
+                  "op": "path",
+                  "path": [
+                    "input",
+                    "lifecycle_available"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "call",
+              "name": "eq",
+              "args": [
+                {
+                  "op": "path",
+                  "path": [
+                    "input",
+                    "capability_required"
+                  ]
+                },
+                {
+                  "op": "literal",
+                  "value": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-ROUTE-AVAILABILITY-MODULE-ROUTE-AVAILABLE",
+      "name": "ModuleRouteIsAvailable",
+      "kind": "rule",
+      "meta_type": "Rule",
+      "stable_key": "ModuleRouteIsAvailable",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "A module-bound route is available only after an exact matching capability response.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 85,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 83,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "condition input.registry_declared and input.lifecycle_available and input.capability_required and input.capability_available and input.route_identity_matches",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 86,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": {
+        "id": "ModuleRouteIsAvailable",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-MODULE-ROUTE-AVAILABLE",
+        "meaning": "A module-bound route is available only after an exact matching capability response.",
+        "expression": {
+          "op": "call",
+          "name": "and",
+          "args": [
+            {
+              "op": "call",
+              "name": "and",
+              "args": [
+                {
+                  "op": "call",
+                  "name": "and",
+                  "args": [
+                    {
+                      "op": "call",
+                      "name": "and",
+                      "args": [
+                        {
+                          "op": "path",
+                          "path": [
+                            "input",
+                            "registry_declared"
+                          ]
+                        },
+                        {
+                          "op": "path",
+                          "path": [
+                            "input",
+                            "lifecycle_available"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "op": "path",
+                      "path": [
+                        "input",
+                        "capability_required"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "op": "path",
+                  "path": [
+                    "input",
+                    "capability_available"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "path",
+              "path": [
+                "input",
+                "route_identity_matches"
+              ]
+            }
+          ]
+        }
+      },
+      "record_type": null
+    },
+    {
+      "id": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "name": "EvaluateRouteAvailability",
+      "kind": "result",
+      "meta_type": "Query",
+      "stable_key": "EvaluateRouteAvailability",
+      "key_origin": "derived",
+      "identity_origin": "authored",
+      "meaning": {
+        "text": "Evaluate availability only; do not select the route, run its adapter, or enforce its workflow.",
+        "origin": "authored",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 90,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "when RegistryIsMissing yield RegistryUnavailable",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 91,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "when LifecycleIsBlocked yield LifecycleUnavailable",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 92,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "when RequiredCapabilityIsMissing yield CapabilityUnavailable",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 93,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "when RouteIdentityDiffers yield IdentityUnavailable",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 94,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "when RegistryRouteIsAvailable yield RouteAvailable",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 95,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "when ModuleRouteIsAvailable yield RouteAvailable",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 96,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": null,
+      "record_type": null,
+      "assertions": [],
+      "cases": [
+        {
+          "condition": {
+            "op": "path",
+            "path": [
+              "RegistryIsMissing"
+            ]
+          },
+          "value": {
+            "op": "path",
+            "path": [
+              "RegistryUnavailable"
+            ]
+          }
+        },
+        {
+          "condition": {
+            "op": "path",
+            "path": [
+              "LifecycleIsBlocked"
+            ]
+          },
+          "value": {
+            "op": "path",
+            "path": [
+              "LifecycleUnavailable"
+            ]
+          }
+        },
+        {
+          "condition": {
+            "op": "path",
+            "path": [
+              "RequiredCapabilityIsMissing"
+            ]
+          },
+          "value": {
+            "op": "path",
+            "path": [
+              "CapabilityUnavailable"
+            ]
+          }
+        },
+        {
+          "condition": {
+            "op": "path",
+            "path": [
+              "RouteIdentityDiffers"
+            ]
+          },
+          "value": {
+            "op": "path",
+            "path": [
+              "IdentityUnavailable"
+            ]
+          }
+        },
+        {
+          "condition": {
+            "op": "path",
+            "path": [
+              "RegistryRouteIsAvailable"
+            ]
+          },
+          "value": {
+            "op": "path",
+            "path": [
+              "RouteAvailable"
+            ]
+          }
+        },
+        {
+          "condition": {
+            "op": "path",
+            "path": [
+              "ModuleRouteIsAvailable"
+            ]
+          },
+          "value": {
+            "op": "path",
+            "path": [
+              "RouteAvailable"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALCH-86562BD582347008A17DF4FD",
+      "name": "RouteAvailability",
+      "kind": "endpoint",
+      "meta_type": "Interface",
+      "stable_key": "RouteAvailability",
+      "key_origin": "derived",
+      "identity_origin": "derived",
+      "meaning": {
+        "text": "Interface RouteAvailability, structurally derived from its Alch declaration.",
+        "origin": "derived-structural",
+        "source": {
+          "path": "route-availability.alch",
+          "line": 98,
+          "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+        }
+      },
+      "source": {
+        "path": "route-availability.alch",
+        "line": 98,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      },
+      "properties": [],
+      "clauses": [
+        {
+          "text": "target node-http",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 99,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "runtime node>=26.8.1",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 100,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "method POST",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 101,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "path \"/are/route-availability\"",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 102,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "input RouteAvailabilityFacts",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 103,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "output RouteAvailabilityDecision",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 104,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "result EvaluateRouteAvailability",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 105,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "auth-env ARE_RUNTIME_TOKEN",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 106,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "max-bytes 8192",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 107,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "timeout-ms 1000",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 108,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "error-status 422",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 109,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "status unavailable 409",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 110,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        },
+        {
+          "text": "status available 200",
+          "source": {
+            "path": "route-availability.alch",
+            "line": 111,
+            "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+          }
+        }
+      ],
+      "typed_contract": null,
+      "record_type": null,
+      "binding": {
+        "id": "RouteAvailability",
+        "target": "node-http",
+        "runtime": "node>=26.8.1",
+        "method": "POST",
+        "path": "/are/route-availability",
+        "input": "RouteAvailabilityFacts",
+        "output": "RouteAvailabilityDecision",
+        "authEnv": "ARE_RUNTIME_TOKEN",
+        "maxBytes": 8192,
+        "timeout": 1000,
+        "errorStatus": 422,
+        "statuses": {
+          "unavailable": 409,
+          "available": 200
+        },
+        "errors": {},
+        "result": "EvaluateRouteAvailability"
+      }
+    }
+  ],
+  "references": [
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-REGISTRY-UNAVAILABLE",
+      "target": "ALCH-CC0B63C174C76F84793F56E1",
+      "role": "maps-to",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 18,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-LIFECYCLE-UNAVAILABLE",
+      "target": "ALCH-CC0B63C174C76F84793F56E1",
+      "role": "maps-to",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 26,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-CAPABILITY-UNAVAILABLE",
+      "target": "ALCH-CC0B63C174C76F84793F56E1",
+      "role": "maps-to",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 34,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-IDENTITY-UNAVAILABLE",
+      "target": "ALCH-CC0B63C174C76F84793F56E1",
+      "role": "maps-to",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 42,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-AVAILABLE",
+      "target": "ALCH-CC0B63C174C76F84793F56E1",
+      "role": "maps-to",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 50,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-REGISTRY-MISSING",
+      "target": "ALCH-1D107F55AB21AD4048B45EF9",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 58,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-LIFECYCLE-BLOCKED",
+      "target": "ALCH-1D107F55AB21AD4048B45EF9",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 63,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-REQUIRED-CAPABILITY-MISSING",
+      "target": "ALCH-1D107F55AB21AD4048B45EF9",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 68,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-IDENTITY-DIFFERS",
+      "target": "ALCH-1D107F55AB21AD4048B45EF9",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 73,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-REGISTRY-ROUTE-AVAILABLE",
+      "target": "ALCH-1D107F55AB21AD4048B45EF9",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 78,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-ROUTE-AVAILABILITY-MODULE-ROUTE-AVAILABLE",
+      "target": "ALCH-1D107F55AB21AD4048B45EF9",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 83,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ALCH-86562BD582347008A17DF4FD",
+      "target": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "role": "exposes",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 98,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ALCH-86562BD582347008A17DF4FD",
+      "target": "ALCH-1D107F55AB21AD4048B45EF9",
+      "role": "input",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 98,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ALCH-86562BD582347008A17DF4FD",
+      "target": "ALCH-CC0B63C174C76F84793F56E1",
+      "role": "output",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 98,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ALCH-CC0B63C174C76F84793F56E1",
+      "role": "returns",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-REGISTRY-MISSING",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-REGISTRY-UNAVAILABLE",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-LIFECYCLE-BLOCKED",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-LIFECYCLE-UNAVAILABLE",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-REQUIRED-CAPABILITY-MISSING",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-CAPABILITY-UNAVAILABLE",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-IDENTITY-DIFFERS",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-IDENTITY-UNAVAILABLE",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-REGISTRY-ROUTE-AVAILABLE",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-AVAILABLE",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    },
+    {
+      "source": "ARE-EVALUATE-ROUTE-AVAILABILITY",
+      "target": "ARE-ROUTE-AVAILABILITY-MODULE-ROUTE-AVAILABLE",
+      "role": "depends-on",
+      "evidence": {
+        "path": "route-availability.alch",
+        "line": 88,
+        "sha256": "2f1c5026a89cd877afbd8d5efb61c1ad882511b0af23b055d790c5ea26a20e9b"
+      }
+    }
+  ],
+  "composition_trace": {
+    "profile": "domainspec.declarative-function/v1",
+    "observation_profile": "domainspec.declarative-observation/v1",
+    "nodes": [
+      {
+        "id": "RegistryUnavailable",
+        "kind": "Mapping",
+        "ontology": "ARE-ROUTE-AVAILABILITY-REGISTRY-UNAVAILABLE",
+        "meaning": "A module cannot introduce a route that the verified route registry does not declare.",
+        "type": "RouteAvailabilityDecision",
+        "dependencies": []
+      },
+      {
+        "id": "LifecycleUnavailable",
+        "kind": "Mapping",
+        "ontology": "ARE-ROUTE-AVAILABILITY-LIFECYCLE-UNAVAILABLE",
+        "meaning": "A registered route with a blocked lifecycle remains unavailable regardless of module presence.",
+        "type": "RouteAvailabilityDecision",
+        "dependencies": []
+      },
+      {
+        "id": "CapabilityUnavailable",
+        "kind": "Mapping",
+        "ontology": "ARE-ROUTE-AVAILABILITY-CAPABILITY-UNAVAILABLE",
+        "meaning": "A module-bound route is unavailable when its exact declared capability cannot answer.",
+        "type": "RouteAvailabilityDecision",
+        "dependencies": []
+      },
+      {
+        "id": "IdentityUnavailable",
+        "kind": "Mapping",
+        "ontology": "ARE-ROUTE-AVAILABILITY-IDENTITY-UNAVAILABLE",
+        "meaning": "A module response for a different route cannot satisfy the declared route binding.",
+        "type": "RouteAvailabilityDecision",
+        "dependencies": []
+      },
+      {
+        "id": "RouteAvailable",
+        "kind": "Mapping",
+        "ontology": "ARE-ROUTE-AVAILABILITY-AVAILABLE",
+        "meaning": "The registered route is lifecycle-available and any declared module capability answered for the same route.",
+        "type": "RouteAvailabilityDecision",
+        "dependencies": []
+      },
+      {
+        "id": "RegistryIsMissing",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-REGISTRY-MISSING",
+        "meaning": "Registry declaration precedes every module availability claim.",
+        "type": "Bool",
+        "dependencies": []
+      },
+      {
+        "id": "LifecycleIsBlocked",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-LIFECYCLE-BLOCKED",
+        "meaning": "Registry lifecycle blocking cannot be overridden by a module.",
+        "type": "Bool",
+        "dependencies": []
+      },
+      {
+        "id": "RequiredCapabilityIsMissing",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-REQUIRED-CAPABILITY-MISSING",
+        "meaning": "An explicitly module-bound route requires an available capability receipt.",
+        "type": "Bool",
+        "dependencies": []
+      },
+      {
+        "id": "RouteIdentityDiffers",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-IDENTITY-DIFFERS",
+        "meaning": "The available capability result must name the exact registered route.",
+        "type": "Bool",
+        "dependencies": []
+      },
+      {
+        "id": "RegistryRouteIsAvailable",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-REGISTRY-ROUTE-AVAILABLE",
+        "meaning": "A route without a module binding uses only its declared registry lifecycle.",
+        "type": "Bool",
+        "dependencies": []
+      },
+      {
+        "id": "ModuleRouteIsAvailable",
+        "kind": "Rule",
+        "ontology": "ARE-ROUTE-AVAILABILITY-MODULE-ROUTE-AVAILABLE",
+        "meaning": "A module-bound route is available only after an exact matching capability response.",
+        "type": "Bool",
+        "dependencies": []
+      }
+    ],
+    "authority_effect": "none",
+    "ontology_admitted": false
+  },
+  "status": "generated-scaffold",
+  "reference_semantics": "compiler dependencies; not admitted ontology relationships",
+  "authority_effect": "none",
+  "ontology_admitted": false,
+  "source_format": "alchlang"
+}

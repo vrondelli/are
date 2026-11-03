@@ -1,0 +1,49 @@
+{
+  "schema_version": "are.codex-app-server-selected-projection/v1",
+  "projection_id": "ARE-CODEX-APP-SERVER-SELECTED-PROJECTION-005-CANDIDATE",
+  "observed_codex_version": "codex-cli 0.162.0-alpha.2",
+  "source_files": [
+    {
+      "path": "ClientRequest.json",
+      "sha256": "13f9606d09c9334288fd9de03c8b942b39b1b03788e9088126f26cee8c1a1112"
+    },
+    {
+      "path": "ServerNotification.json",
+      "sha256": "c0d2c87f78054a8b21f42f9a32256e9412603a85d7151671e914493f84739e7a"
+    },
+    {
+      "path": "ServerRequest.json",
+      "sha256": "3d7bc481f84dc042984a74420e65c5a8d3c423f37a91b7d5df2365c903a12ac6"
+    },
+    {
+      "path": "codex_app_server_protocol.v2.schemas.json",
+      "sha256": "9be20dabc0516c68cbe7ad4480affd2953c43ad0e7770a3949663967c00f5ca5"
+    }
+  ],
+  "selectors": {
+    "client_requests": [
+      "turn/start",
+      "turn/steer",
+      "turn/interrupt"
+    ],
+    "server_requests": [
+      "item/commandExecution/requestApproval",
+      "item/fileChange/requestApproval",
+      "item/permissions/requestApproval",
+      "item/tool/requestUserInput"
+    ],
+    "server_notifications": [
+      "turn/started",
+      "item/started",
+      "item/completed",
+      "hook/started",
+      "hook/completed",
+      "turn/completed"
+    ]
+  },
+  "projection_method": "Exact selector presence verified in the three named request/notification schemas generated from the measured 0.162.0-alpha.2 binary. The aggregate schema is byte-pinned provenance; schema presence does not prove native behavior or activate this candidate.",
+  "authority_effect": "none",
+  "open_questions": [
+    "Native owned-client lifecycle behavior is qualified separately; stock Desktop writer ownership is not established by this projection."
+  ]
+}

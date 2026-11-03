@@ -1,0 +1,220 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "653b962f32aa88042341c1592d7c42663e37781c79f00d77f9ac66a4c11e468d",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-provider-bootstrap254",
+    "material_digest": "033ad840bfa2cddb30fbc27940d9030eed7f3858ed7a01ff994982f2ece94631"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-provider-ui255",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 12747,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/adapter-observation.mjs",
+        "relative_path": "src/adapter-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/adapter-observation.mjs",
+        "sha256": "5c03a78dc765571d4f384a719b0d4addc781bdad4e544fc4570b98122b6320ea"
+      },
+      "after": {
+        "byte_count": 13443,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/adapter-observation.mjs",
+        "relative_path": "src/adapter-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/adapter-observation.mjs",
+        "sha256": "94960403fb1cffeec98cb72351759d0cc5673e62fede2796f097e787d6c8d7f5"
+      },
+      "reason": "Separate read-only owner provider lifetime/bootstrap projection through exact inherited managed IPC or direct DSH owner and existing observer; fail unknown, no provider probe, controls, default selection or native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 17897,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/adapter-observation-client.mjs",
+        "relative_path": "src/adapter-observation-client.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/adapter-observation-client.mjs",
+        "sha256": "061781cedab8d9e00ccfc6ecd6b2f22b649a887e9b42c0ae59aa64f918d7f499"
+      },
+      "after": {
+        "byte_count": 18669,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/adapter-observation-client.mjs",
+        "relative_path": "src/adapter-observation-client.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/adapter-observation-client.mjs",
+        "sha256": "94ad386f1fe8233b58e7918e09459c8f707deb3a3f06a36e024f6af6045b4e93"
+      },
+      "reason": "Separate read-only owner provider lifetime/bootstrap projection through exact inherited managed IPC or direct DSH owner and existing observer; fail unknown, no provider probe, controls, default selection or native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 214196,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "relative_path": "src/gateway.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "sha256": "c3f9a597e8a17dbcbd8ddb3c83d7d2bca73d68b6458c47d5cf1dd15523cd5599"
+      },
+      "after": {
+        "byte_count": 215123,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "relative_path": "src/gateway.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "sha256": "7ac2d2308d25ee9cc40a25fc3dc538ebc7224be8229048870e2e6dfe7a38a2eb"
+      },
+      "reason": "Separate read-only owner provider lifetime/bootstrap projection through exact inherited managed IPC or direct DSH owner and existing observer; fail unknown, no provider probe, controls, default selection or native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 52821,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "b164193361b189b2c5fb17d988fc0fefb8614c3b902229a2880b277fdd9773c8"
+      },
+      "after": {
+        "byte_count": 53161,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "369e83ad0cc89efb76eef327de7edc38c1462d6e8e2148ea63c39609f832c635"
+      },
+      "reason": "Separate read-only owner provider lifetime/bootstrap projection through exact inherited managed IPC or direct DSH owner and existing observer; fail unknown, no provider probe, controls, default selection or native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 18451,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-adapter-observation.mjs",
+        "relative_path": "src/web-adapter-observation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-adapter-observation.mjs",
+        "sha256": "c04300274c0845070e036df28380bcb3e83d18089c75d4c5c7cd6cd4cb8c934c"
+      },
+      "after": {
+        "byte_count": 18918,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-adapter-observation.mjs",
+        "relative_path": "src/web-adapter-observation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-adapter-observation.mjs",
+        "sha256": "938b5cf3d2ee26ca3ce4f2e52d93b3c6ee5bdd4ab5413b14e9d294957f4d0252"
+      },
+      "reason": "Separate read-only owner provider lifetime/bootstrap projection through exact inherited managed IPC or direct DSH owner and existing observer; fail unknown, no provider probe, controls, default selection or native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 30646,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "1c6a909dfaa434036756c13534c95ba15f1087965c1f28da1f2bffcdaad5eb59"
+      },
+      "after": {
+        "byte_count": 30846,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "086ad37c878060283013d791929fd5d7f925498b247c612f4c7fa55b20658b5c"
+      },
+      "reason": "Separate read-only owner provider lifetime/bootstrap projection through exact inherited managed IPC or direct DSH owner and existing observer; fail unknown, no provider probe, controls, default selection or native qualification."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 8504,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-lifetime-observation.mjs",
+        "relative_path": "src/provider-lifetime-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-lifetime-observation.mjs",
+        "sha256": "6372dc0dd16bd896cdfe9875aa0b9bce8cc31ce954b02a59cea0dd6b809e7373"
+      },
+      "reason": "Closed shared owner summary and bounded on-demand inherited IPC read, exact endpoint identity, no cache/polling/retry or callbacks."
+    },
+    {
+      "pin": {
+        "byte_count": 32788,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "relative_path": "bin/are-codex-gateway.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "sha256": "afa54bbd28f22c0b93a8b4d4bd6f4aabdacbb6d2808f5245ba583343df45e137"
+      },
+      "reason": "Explicitly include the existing Codex child entry now wired to owner IPC; this runtime entry was previously an indirect unlisted launch path, not a new gateway or native acceptance."
+    },
+    {
+      "pin": {
+        "byte_count": 956,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/desktop-host-profile.mjs",
+        "relative_path": "src/desktop-host-profile.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/desktop-host-profile.mjs",
+        "sha256": "8be3a7e430bbc2c0ceba1420d8656808092fb1b96f6853dbdeaa381a9f6d6ee3"
+      },
+      "reason": "Exact existing dependency of the newly pinned Codex child entry; discovered by literal static-closure refusal, not an assumed dependency or implicit runtime fallback."
+    },
+    {
+      "pin": {
+        "byte_count": 7633,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/host-catalog-verification.mjs",
+        "relative_path": "src/host-catalog-verification.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/host-catalog-verification.mjs",
+        "sha256": "80d3be17d290c2e42a7cd5b6e0ba56020d6dbd4458b4dcbd376019a8b3e6f314"
+      },
+      "reason": "Exact existing dependency of the newly pinned Codex child entry; discovered by literal static-closure refusal, not an assumed dependency or implicit runtime fallback."
+    },
+    {
+      "pin": {
+        "byte_count": 842,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/pinned-backend-digest.mjs",
+        "relative_path": "src/pinned-backend-digest.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/pinned-backend-digest.mjs",
+        "sha256": "e3cabf4cf2395b9bdf36fdb4f2dec0e1e9e314cfe6ee143eaaf0688de8953463"
+      },
+      "reason": "Exact existing dependency of the newly pinned Codex child entry; discovered by literal static-closure refusal, not an assumed dependency or implicit runtime fallback."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/PROVIDER-LIFETIME-UI-2026-10-11.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/PROVIDER-LIFETIME-UI-2026-10-11.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

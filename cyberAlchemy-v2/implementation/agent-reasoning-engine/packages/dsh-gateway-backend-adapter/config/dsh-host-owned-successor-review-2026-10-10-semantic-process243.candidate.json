@@ -1,0 +1,154 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "c0361f30c854e26568d7faab6aaa5ad2723967b13b9049d00cbc0a2257ea0d90",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-semantic242",
+    "material_digest": "6de7e22de53c262b11aefd735397d2667fb1b9d4fd8a9a2510b6842a134fe74f"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-semantic-process243",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 3745,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-provider-selection.mjs",
+        "relative_path": "src/web-provider-selection.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-provider-selection.mjs",
+        "sha256": "4a2202cc01484fa967f496ce55c7401533483cd6510731456a023f53ed376b78"
+      },
+      "after": {
+        "byte_count": 6906,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-provider-selection.mjs",
+        "relative_path": "src/web-provider-selection.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-provider-selection.mjs",
+        "sha256": "ccfc91d592a783decbbdf60c3fd612e659e0dbf0915f907ec4cf806f9b7e92aa"
+      },
+      "reason": "Data-only private capsule loader exact byte-pin, strict ownership/size/no-follow/portable verification, paired captured semantic callback consumer; defaults off."
+    },
+    {
+      "before": {
+        "byte_count": 8919,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-are-gateway-process.mjs",
+        "relative_path": "src/web-are-gateway-process.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-are-gateway-process.mjs",
+        "sha256": "ac1aaaed076b58dd36e43c270bb16276a43b436a8edbb0328c0c6369653b7ecc"
+      },
+      "after": {
+        "byte_count": 9604,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-are-gateway-process.mjs",
+        "relative_path": "src/web-are-gateway-process.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-are-gateway-process.mjs",
+        "sha256": "a07e8c1f721ce0cda078393ebda44bd39fc5267c266bbadc0e314b691e19e3e4"
+      },
+      "reason": "Dedicated process independently verifies capsule before journals and wires actual portable owner; bounded serialized private completion operation and existing orderly local cancellation, no backend/model launch."
+    },
+    {
+      "before": {
+        "byte_count": 16024,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-gateway-journal-worker.mjs",
+        "relative_path": "src/web-gateway-journal-worker.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-gateway-journal-worker.mjs",
+        "sha256": "80cdd1849918baa08ffa1c6133be6b9f9241773d57fb22316a8863e5926830f3"
+      },
+      "after": {
+        "byte_count": 17043,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-gateway-journal-worker.mjs",
+        "relative_path": "src/web-gateway-journal-worker.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-gateway-journal-worker.mjs",
+        "sha256": "702ffa6c2120c96aac4de4effb7883b7a5a6a1b16e4ddcc3677de17339cfdafd"
+      },
+      "reason": "Explicit verified descriptor crosses private WorkerData as path/digest only; genuine asynchronous completion IPC retains shared sixteen-request bound and watchdog/close behavior without Host Atomics wait during provider work."
+    },
+    {
+      "before": {
+        "byte_count": 101280,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-host-owner.mjs",
+        "relative_path": "src/web-host-owner.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-host-owner.mjs",
+        "sha256": "ef07c10c685564b129f8153fdda7a739dcf1987a3949ed0d2fa992990f4fb0c2"
+      },
+      "after": {
+        "byte_count": 102344,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-host-owner.mjs",
+        "relative_path": "src/web-host-owner.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-host-owner.mjs",
+        "sha256": "19fe584b8846541dff7d967f841ebdc50e2a669cd322348bc98badc065ad5f60"
+      },
+      "reason": "Committed terminal fsync and native journal observation precede actual async semantic delivery independently of learning; advisory semantic block does not recast native completion, transport failure retains existing revocation."
+    },
+    {
+      "before": {
+        "byte_count": 28079,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "e40530d8976fedd1559638b1c3ae93aefbfbe3ee10bdc811a7e0f391743d9a9f"
+      },
+      "after": {
+        "byte_count": 29117,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "1f387a36fe52e2be3b1870fbd440b589bbff0e5d6c516451ab08a03d9a4853b6"
+      },
+      "reason": "Paired explicit capsule path/SHA CLI flags verified alongside authenticated owned endpoint before native imports; defaults and native environment handling unchanged."
+    },
+    {
+      "before": {
+        "byte_count": 106074,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owner.test.mjs",
+        "relative_path": "test/web-host-owner.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owner.test.mjs",
+        "sha256": "d26675b1348e9b7e53293b33644773e57c5a0ccde9326e7c4e26d9e97b690508"
+      },
+      "after": {
+        "byte_count": 114242,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owner.test.mjs",
+        "relative_path": "test/web-host-owner.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owner.test.mjs",
+        "sha256": "0714e4df2fc38a8705ac56fb2cf563a26680b8c3a76da0d2e2c4b5e685a3e2c5"
+      },
+      "reason": "Pure native Session/Host fixture verifies terminal durability/observation before actual async delivery, Host event-loop work and advisory non-revocation with learning off; not native backend qualification."
+    }
+  ],
+  "additions": [],
+  "review_ref": "../codex-app-server-wrapper/docs/DSH-SEMANTIC-PROCESS-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/DSH-SEMANTIC-PROCESS-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

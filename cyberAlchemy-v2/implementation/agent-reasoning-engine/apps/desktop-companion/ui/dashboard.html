@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en" data-page="dashboard" data-skin="verdant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>ARE · Observatory</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="app.js" type="module"></script>
+  </head>
+  <body class="dashboard-body">
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="ARE dashboard navigation">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">◈</span>
+          <div><span class="eyebrow">CyberAlchemy</span><strong>ARE</strong></div>
+        </div>
+        <p class="nav-caption">Observatory</p>
+        <div class="nav-strip"><button id="nav-scroll-prev" class="nav-scroll" type="button" aria-label="Previous sections" title="Previous sections" hidden>‹</button><nav class="nav-list" aria-label="Sections">
+          <button class="nav-item active" type="button" data-panel="overview" aria-current="page"><span>01</span> Overview</button>
+          <button class="nav-item" type="button" data-panel="adapters"><span>02</span> Adapters</button>
+          <button class="nav-item" type="button" data-panel="threads"><span>03</span> Threads</button>
+          <button class="nav-item" type="button" data-panel="decisions"><span>04</span> Decisions</button>
+          <button class="nav-item" type="button" data-panel="evolution"><span>05</span> Evolution</button>
+          <button class="nav-item" type="button" data-panel="diagnostics"><span>06</span> Evidence</button>
+          <button class="nav-item" type="button" data-panel="appearance"><span>07</span> Appearance</button>
+        </nav><button id="nav-scroll-next" class="nav-scroll" type="button" aria-label="Next sections" title="Next sections" hidden>›</button></div>
+        <div class="sidebar-foot" id="sidebar-adapter" data-adapter-posture="unknown"><span class="fine-dot" aria-hidden="true"></span><p><span id="sidebar-adapter-label">Adapter not checked</span><br><small>Read-only Companion</small></p></div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <span class="topbar-label">AGENT REASONING ENGINE <span class="slash">/</span> LOCAL COMPANION</span>
+          <div class="topbar-actions"><span class="prototype-tag">DESKTOP PROTOTYPE</span><button id="refresh" class="ghost-button" type="button">Refresh view</button></div>
+        </header>
+
+        <section id="panel-overview" class="panel" aria-labelledby="overview-title">
+          <div class="hero">
+            <div class="hero-copy"><span class="section-kicker">CURRENT VIEW · 01</span><h1 id="overview-title">What is<br><em>observed.</em></h1><p id="overview-summary">Reading the product diagnostic; gateway path not observed.</p><p class="overview-boundary">These are separate readings. Neither establishes control of this chat.</p></div>
+          </div>
+          <div id="connection-banner" class="connection-banner" role="status" aria-live="polite"><span class="banner-indicator"></span><div><strong id="connection-title">Awaiting ARE snapshot</strong><p id="connection-detail">The local diagnostic will run when the dashboard opens.</p></div><span id="observed-at" class="banner-time">NOT OBSERVED</span></div>
+          <div class="overview-readings" aria-label="Independent source readings">
+            <div><span>Product diagnostic</span><strong id="overview-product-title">Reading…</strong><small id="overview-product-detail">Local product check; no service-readiness claim.</small></div>
+            <div><span>Adapter path</span><strong id="overview-adapter-title">Not observed</strong><div class="overview-adapter-reading"><small id="overview-adapter-detail">Product health does not establish a live gateway or backend.</small><details class="overview-adapter-details"><summary>Technical path details</summary><small id="overview-adapter-technical">No adapter observation yet.</small></details></div></div>
+            <div><span>Information freshness</span><strong id="overview-freshness-title">Not observed</strong><small id="overview-freshness-detail">Product and adapter readings expire independently.</small></div>
+          </div>
+          <button id="overview-next-link" class="text-link overview-next-link" type="button" data-panel-link="diagnostics" data-diagnostic-issue="product">Explain diagnostic ↗</button>
+          <details id="overview-other-sources" class="overview-other-sources"><summary>Other source readings <span>Only sources already inspected in this dashboard</span></summary>
+            <p>Opening this list does not read ARE. Open a source page or Evidence to request a fresh, bounded observation.</p>
+            <div class="overview-source-list" aria-label="Other independent source readings">
+              <div><span>Backend threads</span><strong id="overview-thread-posture">Not inspected</strong><small id="overview-thread-detail">No thread read requested yet.</small><button class="text-link" type="button" data-panel-link="threads">Open Threads ↗</button></div>
+              <div><span>Decisions</span><strong id="overview-decision-posture">Not inspected</strong><small id="overview-decision-detail">No decision read requested yet.</small><button class="text-link" type="button" data-panel-link="decisions">Open Decisions ↗</button></div>
+              <div><span>Evolution ledger</span><strong id="overview-evolution-posture">Not inspected</strong><small id="overview-evolution-detail">No Evolution ledger read requested yet.</small><button class="text-link" type="button" data-panel-link="evolution">Open Evolution ↗</button></div>
+              <div><span>Improvement candidates</span><strong id="overview-evolution-signal-posture">Not inspected</strong><small id="overview-evolution-signal-detail">No candidate-inbox read requested yet.</small><button class="text-link" type="button" data-panel-link="evolution">Open Evolution ↗</button></div>
+            </div>
+          </details>
+          <details class="overview-details"><summary>Product profile details</summary><div class="metric-grid" aria-label="Product snapshot">
+            <article class="metric-card"><span class="metric-label">PRODUCT STATUS</span><strong id="product-status">—</strong><small>Candidate claim only</small></article>
+            <article class="metric-card"><span class="metric-label">SELECTED CORE</span><strong id="selected-components">—</strong><small>Components in current profile</small></article>
+            <article class="metric-card"><span class="metric-label">NODE RUNTIME</span><strong id="node-match">—</strong><small>Exact version match</small></article>
+          </div>
+          <div class="lower-grid"><article class="detail-card"><span class="section-kicker">SOURCE BOUNDARY</span><h2>One engine.<br>Visible evidence.</h2><p>The companion reads ARE’s diagnostic projection. It does not open a service, approve an effect, or change repository authority.</p></article><article class="detail-card detail-card-accent"><span class="section-kicker">IDENTITY</span><h2 id="product-version">Version unavailable</h2><p id="product-id">Waiting for ARE</p><span class="micro-label">WORKING PROTOTYPE · NOT RELEASE APPROVAL</span></article></div></details>
+        </section>
+
+        <section id="panel-adapters" class="panel" aria-labelledby="adapters-title" hidden>
+          <span class="section-kicker">CURRENT VIEW · 02</span><h1 id="adapters-title" class="section-title">A path,<br><em>not a promise.</em></h1>
+          <div class="observation-header" role="status" aria-live="polite"><span id="adapter-observation-status" class="observation-status">Not observed</span><span id="adapter-observation-source">Source: selected ARE gateway · read only when this page opens</span><button class="text-link" type="button" data-panel-link="diagnostics" data-diagnostic-issue="adapter">Explain adapter status ↗</button></div>
+          <section id="adapter-inventory" class="adapter-inventory" aria-labelledby="adapter-inventory-title" hidden><h2 id="adapter-inventory-title">Other observed adapters</h2><p id="adapter-inventory-summary">Additional local observation sources are being checked.</p><div id="adapter-inventory-list" class="adapter-inventory-list"></div><small>Independent observations. No row proves control of this desktop task or a shared session.</small></section>
+          <div id="adapter-empty" class="empty-state"><span class="empty-glyph" aria-hidden="true">⌁</span><div><h2>No adapter path to show yet.</h2><p id="adapter-empty-detail">This view will show the selected client, gateway, backend and their link states. A passing product diagnostic does not mean any adapter is connected or running.</p></div></div>
+          <details id="verified-provider-history" class="adapter-inspection">
+            <summary>Verified provider history <span>Explicit read · historical evidence</span></summary>
+            <p class="adapter-claim-limit">Checks the configured journal and retained returns, including after an owner restart. This is not live status, proof of owner death, delivered answers or permission to retry or repair. It does not include every archive. No automatic polling.</p>
+            <button id="verified-provider-history-read" class="text-link" type="button">Read verified history</button>
+            <p id="verified-provider-history-status" role="status" aria-live="polite">Not inspected. A private source must be configured outside this dashboard.</p>
+            <div id="verified-provider-history-result" aria-label="Verified historical provider counts"></div>
+          </details>
+          <details id="provider-history" class="adapter-inspection" hidden>
+            <summary>Last-seen provider evidence <span>Historical counts only · not live status</span></summary>
+            <p class="adapter-claim-limit">These earlier readings are kept only in this dashboard's memory. A pending, stale or failed read does not prove the owner died. They do not establish current retention, work completion or permission to retry or repair.</p>
+            <div id="provider-history-list" class="adapter-inventory-list" aria-label="Historical provider counts"></div>
+          </details>
+          <div id="adapter-live" hidden>
+            <p class="adapter-source-line">Selected backend <strong id="adapter-id">—</strong><span id="adapter-observed-at">—</span></p>
+            <p class="adapter-claim-limit" role="status">Observation transport: <strong id="adapter-observation-transport">—</strong>. <span id="adapter-observation-transport-detail">Source transport not observed.</span></p>
+            <div class="adapter-path" aria-label="Observed adapter path">
+              <article><span>CLIENT LINK</span><strong id="adapter-client-state">—</strong><small>At least one gateway attachment</small></article>
+              <article><span>ARE GATEWAY</span><strong id="adapter-gateway-state">—</strong><small>Local observation source</small></article>
+              <article><span>BACKEND</span><strong id="adapter-backend-state">—</strong><small>Ready requires protocol initialization</small></article>
+            </div>
+            <p class="adapter-claim-limit" role="status">One connected, backend-initialized session: <strong id="adapter-selected-path-state">—</strong>. Individual link states are gateway aggregates and may describe different sessions.</p>
+            <p class="adapter-claim-limit">Gateway session paths: <strong id="adapter-session-paths">Not reported</strong>. Counts describe this selected gateway only, not desktop-task ownership or worker liveness.</p>
+            <section class="adapter-capabilities" aria-labelledby="provider-handoff-title"><h2 id="provider-handoff-title">Reasoning provider handoff</h2><p id="provider-handoff-status" role="status" aria-live="polite">Not observed</p><dl><div><dt>IPC calls in flight</dt><dd id="provider-handoff-active">—</dd></div><div><dt>Explicit callback bindings</dt><dd id="provider-handoff-bindings">—</dd></div><div><dt>Declared features</dt><dd id="provider-handoff-features">Not reported</dd></div></dl><p id="provider-handoff-detail">Transport and configuration facts only. They do not prove reasoning correctness, interpreter readiness or control of this chat. Local requirement seeding is not an IPC call.</p></section>
+            <section class="adapter-capabilities" aria-labelledby="provider-lifetime-title"><h2 id="provider-lifetime-title">Provider service</h2><p id="provider-lifetime-status" role="status" aria-live="polite">Not observed</p><details class="thread-evidence-details"><summary>Ownership and recovery evidence</summary><p id="provider-lifetime-detail">No current owner-service reading. Client transport and per-thread reasoning are separate.</p></details></section>
+            <section class="adapter-capabilities" aria-labelledby="managed-companion-title"><h2 id="managed-companion-title">Companion child</h2><p id="managed-companion-status" role="status" aria-live="polite">Not observed</p><details class="thread-evidence-details"><summary>Process evidence</summary><p id="managed-companion-detail">No current owning-host child reading. Dashboard rendering is not verified.</p></details></section>
+            <details class="adapter-inspection"><summary>DSH semantic checkpoints · <span id="adapter-dsh-semantic-status" role="status" aria-live="polite">Not inspected</span></summary><p id="adapter-dsh-semantic-list" class="dsh-agent-state-list">No current semantic checkpoint reading.</p><p class="adapter-claim-limit">Current Host binding generation only. Retained attempts may be unresolved after interruption; they do not prove that a provider is running. Results are separate from learning, native activity and release qualification.</p></details>
+            <p id="adapter-dsh-activity" class="adapter-claim-limit" role="status" hidden>DSH Host-owned native Agents: <strong id="adapter-dsh-active-agents">—</strong> · retained model-entry intents: <strong id="adapter-dsh-model-entries">—</strong> · retained native turn terminals: <strong id="adapter-dsh-turn-terminals">—</strong>. These Host/journal counts do not establish a connected browser or control of this desktop task.</p>
+            <p class="adapter-claim-limit" role="status">Gateway model-entry ingress: <strong id="adapter-managed-turn-ingress-state">—</strong>. <span id="adapter-managed-turn-ingress-detail">Gateway posture not observed.</span></p>
+            <p class="adapter-claim-limit" role="status">Hosted command path: <strong id="adapter-hosted-effect-tool-state">—</strong>. <span id="adapter-hosted-effect-tool-detail">Gateway configuration is not observed.</span></p>
+            <p class="adapter-claim-limit" role="status">Windows backend sandbox: <strong id="adapter-windows-backend-sandbox-state">—</strong>. <span id="adapter-windows-backend-sandbox-detail">Same-process attestation is not observed.</span></p>
+            <p class="adapter-claim-limit">Host effect coverage: <strong>unverified</strong>. A restricted Codex startup profile is not reported by this gateway observation; relay listing and backend readiness do not prove all host effect paths are mediated.</p>
+            <p class="adapter-claim-limit" role="status">This desktop task: <strong id="adapter-host-control-state">—</strong> for ARE control. A gateway connection does not verify task ownership.</p>
+            <p class="adapter-claim-limit" role="status">Durable session fault: <strong id="adapter-session-fault-state">—</strong>. This is an aggregate gateway signal, not an exact-task diagnosis.</p>
+            <p class="adapter-claim-limit" role="status">History-audit quarantine: <strong id="adapter-session-quarantine-state">—</strong>. An observed quarantine blocks reconnect for an affected session; this aggregate signal does not identify a task.</p>
+            <details id="adapter-host-checks" class="adapter-inspection"><summary>Additional host checks <span>Guard heartbeat, Plan questions, proof-key configuration, and MCP relay</span></summary>
+              <p class="adapter-claim-limit" role="status">Managed model-wire guard: <strong id="adapter-model-wire-guard-state">—</strong>. <span id="adapter-model-wire-guard-detail">Parent heartbeat not observed.</span></p>
+              <p class="adapter-claim-limit" role="status">Guarded Plan questions: <strong id="adapter-guarded-plan-input-state">—</strong>. <span id="adapter-guarded-plan-input-detail">Managed hosted-client mode not observed.</span></p>
+              <p class="adapter-claim-limit" role="status">Hosted-input proof key: <strong id="adapter-hosted-input-attestation-state">—</strong>. Configuration only; this does not identify a person or prove this desktop task is ARE-managed.</p>
+              <p class="adapter-claim-limit" role="status">MCP hook relay preflight: <strong id="adapter-mcp-relay-preflight-state">—</strong>. <span id="adapter-mcp-relay-preflight-detail">Gateway requirement not observed.</span></p>
+              <p id="adapter-decision-mcp-boundary" class="adapter-claim-limit">ARE decision MCP connection: <strong>not observed by Companion</strong>. The relay preflight above is a separate gateway hook check; it does not show whether this app has the ARE decision tools connected.</p>
+            </details>
+            <details id="adapter-protocol-details" class="adapter-inspection"><summary>Capabilities and protocol receipts <span>Declarations and bounded history; not authorization</span></summary>
+              <p class="adapter-claim-limit" role="status">Pinned host method policy: <strong id="adapter-host-method-policy">Not reported</strong>. <span id="adapter-host-method-policy-detail">This is a gateway allowlist, not a measure of desktop compatibility or task control.</span></p>
+              <div class="adapter-capabilities"><span>ADAPTER-DECLARED CAPABILITIES · NOT EXACT-HOST PROOF</span><dl><div><dt>Turn start</dt><dd id="adapter-turn-start">—</dd></div><div><dt>Interrupt</dt><dd id="adapter-interrupt">—</dd></div><div><dt>Steering</dt><dd id="adapter-steering">—</dd></div><div><dt>Thread resume</dt><dd id="adapter-resume">—</dd></div><div><dt>Compaction</dt><dd id="adapter-compaction">—</dd></div><div><dt>Effect requests</dt><dd id="adapter-effects">—</dd></div><div><dt>History</dt><dd id="adapter-history">—</dd></div></dl></div>
+              <div class="adapter-capabilities"><span>RETAINED HOST-PROTOCOL RECEIPTS · NOT GENERAL CAPABILITY PROOF</span><p id="adapter-receipt-posture">Unknown</p><dl><div><dt>Accepted turn starts</dt><dd id="adapter-receipt-turn-start">—</dd></div><div><dt>Verified turn histories</dt><dd id="adapter-receipt-history">—</dd></div><div><dt>Accepted steers</dt><dd id="adapter-receipt-steer">—</dd></div><div><dt>Accepted compaction turns</dt><dd id="adapter-receipt-compaction-turn">—</dd></div><div><dt>Native completed compaction items</dt><dd id="adapter-receipt-compaction">—</dd></div><div><dt>Recovered completed compactions</dt><dd id="adapter-receipt-compaction-history">—</dd></div></dl><p>Counts cover retained records for gateway-owned sessions only. Zero means no retained receipt, not unsupported. An accepted compaction turn does not prove its item completed. Recovered completion requires exact full host history. They do not prove this desktop task is ARE-managed.</p></div>
+            </details>
+            <p class="adapter-claim-limit">This is an aggregate gateway observation, not proof that this desktop chat is ARE-managed. It does not expose thread content or open a control session.</p>
+          </div>
+        </section>
+
+        <section id="panel-threads" class="panel" aria-labelledby="threads-title" hidden>
+          <span class="section-kicker">CURRENT VIEW · 03</span><h1 id="threads-title" class="section-title">Threads,<br><em>with context.</em></h1>
+          <div class="observation-header" role="status" aria-live="polite"><span id="thread-observation-status" class="observation-status">Not configured</span><span id="thread-observation-source">Source: gateway backend threads · no observation path configured</span></div>
+          <details class="thread-evidence-details"><summary>Companion process · <span id="thread-companion-status">Not observed</span></summary><p id="thread-companion-detail">Process facts are separate from per-thread reasoning.</p></details>
+          <p id="dsh-agent-source-status" class="adapter-claim-limit" role="status" aria-live="polite" hidden>DSH Host owner · Not inspected. Separate from the gateway thread source.</p>
+          <details class="adapter-inspection"><summary>DSH semantic reasoning · <span id="thread-dsh-semantic-status" role="status" aria-live="polite">Not inspected</span></summary><p id="thread-dsh-semantic-list" class="dsh-agent-state-list">No current semantic checkpoint reading.</p><p class="adapter-claim-limit">Content-free owner checkpoints, not hidden reasoning. Missing or stale readings do not mean evaluation is off. No automatic retry, feedback application or completed-plan claim is inferred.</p></details>
+          <div id="dsh-agent-state" class="adapter-inspection" aria-label="DSH Host-owned Agent states" hidden>
+            <h2>DSH Host-owned Agents</h2>
+            <p class="adapter-claim-limit">Retained preparation and checkpoint references, not live model activity or a completion frontier.</p>
+            <details class="adapter-claim-limit"><summary>Reading limits</summary><p>Shows the latest retained ARE preparation and its model-entry relationship, an optional Host-retained objective checkpoint reference, native turn state at this Host reading, and the latest retained journal event. Checkpoint references are not independently verified ledger state, dispatch permission, a completed plan, or a Reasoning State Frontier. Feedback shows owner-held counts only; pending notes are not instructions, verified improvements, or an automatic Evolution cycle. This does not expose hidden reasoning or prove a browser connection or control of this desktop task.</p></details>
+            <p id="dsh-agent-observed-at" class="adapter-claim-limit">Observation time unavailable.</p>
+            <p id="dsh-agent-state-list" class="adapter-claim-limit dsh-agent-state-list">No current DSH Host reading.</p>
+          </div>
+          <p id="thread-rejoin-scope" class="adapter-claim-limit">Gateway Reasoning State shows backend threads, not control of this chat. Hosted-client Rejoin is separate and read-only.</p>
+          <details id="thread-recovery-details" class="thread-recovery-details"><summary><span id="thread-recovery-summary" aria-live="polite">Gateway continuity · no current reading</span></summary>
+            <p id="thread-continuity-status" class="adapter-claim-limit" role="status">Steer continuity is not currently observed.</p>
+            <p id="thread-dispatch-status" class="adapter-claim-limit" role="status">Gateway dispatch recovery is not currently observed.</p>
+            <p id="thread-hosted-effect-status" class="adapter-claim-limit" role="status">Hosted-effect dispatch outcomes are not currently observed.</p>
+            <p id="thread-creation-status" class="adapter-claim-limit" role="status">Thread-creation outcomes are not currently observed.</p>
+          </details>
+          <div id="thread-empty" class="empty-state"><span class="empty-glyph" aria-hidden="true">∴</span><div><h2>No backend thread state to show yet.</h2><p id="thread-empty-detail">Connect the development-only gateway observation path to inspect explicit Reasoning State. This cannot infer control of this desktop chat.</p></div></div>
+          <div id="thread-live" hidden><p class="adapter-source-line">Backend-thread records <strong id="thread-count">0</strong><span id="thread-observed-at">—</span></p><p id="thread-truncation" class="adapter-claim-limit" hidden>Thread observation is shown in pages of 32, with ongoing states first.</p><div id="thread-pagination" class="adapter-source-line" hidden><button id="thread-page-prev" class="text-link" type="button">← Previous 32</button><span id="thread-page-range" role="status" aria-live="polite" aria-atomic="true">—</span><button id="thread-page-next" class="text-link" type="button">Next 32 →</button><button id="thread-page-reset" class="text-link" type="button">Start fresh</button></div><div id="thread-list" class="thread-list"></div><p class="adapter-claim-limit">These are gateway-observed backend threads, not verified ARE-managed host tasks. A frontier is explicit checkpointed state, never hidden model chain-of-thought. This view does not include thread titles, transcripts, or approvals.</p></div>
+          <button class="text-link" type="button" data-panel-link="diagnostics" data-diagnostic-issue="thread">Explain thread status ↗</button>
+          <p id="thread-rejoin-status" class="adapter-claim-limit" role="status">Hosted-client Rejoin observation is not configured.</p>
+          <details id="thread-scope-details" class="thread-recovery-details"><summary>Why gateway and Rejoin differ</summary><p>A retained steer checkpoint means an exact outcome still needs confirmation, not that guidance was accepted. A Rejoin reading applies only to a managed hosted client; it cannot authorize Send or prove control of this desktop chat.</p></details>
+        </section>
+
+        <section id="panel-decisions" class="panel" aria-labelledby="decisions-title" hidden>
+          <span class="section-kicker">CURRENT VIEW · 04</span><h1 id="decisions-title" class="section-title">Decisions,<br><em>with a boundary.</em></h1>
+          <div class="observation-header" role="status" aria-live="polite"><span id="decision-observation-status" class="observation-status">Not configured</span><span id="decision-observation-source">Source: current gateway process · no observation path configured</span><button class="text-link" type="button" data-panel-link="diagnostics" data-diagnostic-issue="decision">Explain decision status ↗</button></div>
+          <div id="decision-filter" class="adapter-source-line" hidden><span id="decision-filter-label">Backend thread filter</span><button id="decision-filter-back" class="text-link" type="button">Back to thread ↖</button><button id="decision-filter-clear" class="text-link" type="button">Show all recent decisions</button></div>
+          <div id="decision-empty" class="empty-state"><span class="empty-glyph" aria-hidden="true">◇</span><div><h2>No gateway decision trace to show yet.</h2><p id="decision-empty-detail">The development-only read path is not configured. This is not a complete or durable history of this desktop chat.</p></div></div>
+          <div id="decision-live" hidden><p class="adapter-source-line">Recent gateway decisions <strong id="decision-count">0</strong><span id="decision-observed-at">—</span></p><div id="decision-list" class="thread-list"></div><p id="decision-truncation" class="adapter-claim-limit" hidden>Showing the 32 most recent decisions for current gateway consumers.</p><p class="adapter-claim-limit">These are backend-thread evaluations for current gateway consumers. A file-backed consumer may include recovered, content-free evaluations. “Direct” does not authorize or prove an effect. This is not complete host-task history, a transcript, or this chat's activation record.</p></div>
+        </section>
+
+        <section id="panel-evolution" class="panel" aria-labelledby="evolution-title" hidden>
+          <span class="section-kicker">CURRENT VIEW · 05</span><h1 id="evolution-title" class="section-title">Evolution,<br><em>under review.</em></h1>
+          <div class="observation-header" role="status" aria-live="polite"><span id="evolution-observation-status" class="observation-status">Not configured</span><span id="evolution-observation-source">Source: explicit Evolution runtime root · no root configured for this Companion</span><button class="text-link" type="button" data-panel-link="diagnostics" data-diagnostic-issue="evolution">Explain ledger status ↗</button></div>
+          <div class="evolution-signal-teaser" aria-label="Separate gateway improvement candidate source"><div><span>GATEWAY CANDIDATES · SEPARATE SOURCE</span><strong id="evolution-signal-teaser-status">Not configured</strong><small id="evolution-signal-teaser-count">No current count</small></div><button id="evolution-signal-jump" class="text-link" type="button" aria-label="Review gateway improvement candidates">Details ↓</button></div>
+          <div id="evolution-empty" class="empty-state"><span class="empty-glyph" aria-hidden="true">↗</span><div><h2>No evolution cycle is projected.</h2><p id="evolution-empty-detail">Reading bundled candidate definitions. An explicit runtime root is needed for durable cycle evidence; this dashboard cannot activate a cycle.</p></div></div>
+          <div id="evolution-live" hidden>
+            <p id="evolution-history-note" class="evolution-history-note" role="status" hidden></p>
+            <p id="evolution-evidence-line" class="adapter-source-line">Durable evidence <strong id="evolution-evidence-status">—</strong><span id="evolution-observed-at">—</span></p>
+            <details id="evolution-index-line" class="evolution-index-details" hidden><summary aria-live="polite">Index · <strong id="evolution-index-status">—</strong></summary><p id="evolution-index-detail">No index reading yet.</p></details>
+            <p id="evolution-registry-summary" class="evolution-registry-summary" hidden></p>
+            <div id="evolution-evidence-metrics" class="adapter-path" aria-label="Evolution observation summary">
+              <article><span>CANDIDATE DEFINITIONS</span><strong id="evolution-definition-count">—</strong><small>Registry entries, not runnable cycles</small></article>
+              <article><span>OBSERVED CYCLES</span><strong id="evolution-cycle-count">—</strong><small>From verified durable ledger only</small></article>
+              <article><span>DURABLE COMMITS</span><strong id="evolution-commit-count">—</strong><small>Not a service activity signal</small></article>
+            </div>
+            <div id="evolution-definition-card" class="adapter-capabilities"><h2>WHAT CAN EVOLVE · SOURCE REGISTRY</h2><p class="adapter-claim-limit">Candidate designs, not running jobs. Descriptions do not grant admission or enablement.</p><div id="evolution-definitions" class="evolution-list"></div></div>
+            <div id="evolution-cycle-card" class="adapter-capabilities"><h2>OBSERVED CYCLES · RECORDED DISPOSITION</h2><div id="evolution-cycle-filter" class="evolution-cycle-filter" hidden><label for="evolution-cycle-definition">Recorded definition</label><select id="evolution-cycle-definition" aria-describedby="evolution-cycle-filter-status"><option value="">All visible definitions</option></select></div><div id="evolution-cycles" class="evolution-list"></div><small id="evolution-cycle-filter-status" class="evolution-cycle-filter-status" role="status" aria-live="polite"></small></div>
+            <div class="adapter-capabilities"><h2>SUPPLIED EVIDENCE · READ ONLY</h2><div id="evolution-supplied-evidence" class="evolution-list"></div><p class="adapter-claim-limit">Preparation is not admission. Settlement is verified history, not current worker liveness or an applied improvement. This view never starts work.</p></div>
+            <div class="adapter-capabilities"><h2>COORDINATION · VERIFIED LEDGER</h2><div id="evolution-coordination" class="evolution-list"></div><p class="adapter-claim-limit">A leased item is a durable claim, not evidence that its worker is running now.</p></div>
+            <p id="evolution-truncation" class="adapter-claim-limit" hidden>Showing the first 24 cycles. This is a bounded overview, not the full ledger.</p>
+            <p id="evolution-disposition-claim-limit" class="adapter-claim-limit">A cycle's derived disposition summarizes recorded events; it does not establish current execution. Candidate definitions remain disabled unless separately admitted.</p>
+          </div>
+          <div class="adapter-capabilities" aria-labelledby="evolution-feedback-title">
+            <h2 id="evolution-feedback-title">THREAD FEEDBACK · LEARNING OWNER</h2>
+            <p class="adapter-claim-limit" role="status" aria-live="polite"><strong id="evolution-feedback-status">Not inspected</strong> · <span id="evolution-feedback-source">Same authenticated thread read as Threads; no feedback read requested yet.</span></p>
+            <details class="evolution-cycle" id="evolution-feedback-disclosure"><summary id="evolution-feedback-summary">Inspect owner feedback for the current thread page</summary><p id="evolution-feedback-page">No current page.</p><div id="evolution-feedback-list"></div></details>
+            <details class="evolution-cycle" id="evolution-dsh-feedback-disclosure"><summary>DSH Host-owned feedback · <span id="evolution-dsh-feedback-status">Not inspected</span></summary><p id="evolution-dsh-feedback-source">Independent authenticated DSH adapter read; not part of the gateway thread page.</p><p id="evolution-dsh-feedback-list" class="dsh-agent-state-list">No current DSH owner counts.</p><p class="adapter-claim-limit">Counts apply only to the displayed Host-owned Agents. Pending notes are not accepted instructions; retained lessons and evaluation counts do not prove improvement, model-context application, or cycle admission.</p></details>
+            <p class="adapter-claim-limit">Pending review is not an attributed lesson. Retained lessons and dispatched or evaluated applications are not proof of improvement. No thread feedback is joined to a candidate signal or cycle without explicit provenance; those sources below remain independent. This view cannot review feedback, change learning policy or admit a cycle.</p>
+            <button class="text-link" type="button" data-panel-link="threads">Browse thread pages and evidence ↗</button>
+          </div>
+          <div class="adapter-capabilities" aria-label="Gateway improvement signal candidates">
+            <h2 id="evolution-signals-title" tabindex="-1">GATEWAY IMPROVEMENT SIGNALS · CANDIDATES ONLY</h2>
+            <p class="adapter-claim-limit" role="status" aria-live="polite"><strong id="evolution-signal-status">Not configured</strong> · <span id="evolution-signal-source">Separate, explicit gateway candidate inbox</span></p>
+            <p class="adapter-source-line">Verified candidates <strong id="evolution-signal-count">—</strong><span id="evolution-signal-observed-at">—</span></p>
+            <div id="evolution-signal-list" class="evolution-list"></div>
+            <p id="evolution-signal-truncation" class="adapter-claim-limit" hidden>Showing the latest 16 candidate signals.</p>
+            <p class="adapter-claim-limit">A candidate signal records an observed improvement opportunity. It is not an admitted cycle, a deployed change, or proof this desktop task is ARE-managed. This view cannot activate a cycle.</p>
+            <button class="text-link" type="button" data-panel-link="diagnostics" data-diagnostic-issue="evolution-signal">Explain candidate-inbox status ↗</button>
+          </div>
+        </section>
+
+        <section id="panel-diagnostics" class="panel" aria-labelledby="diagnostics-title" hidden>
+          <button id="diagnostic-back" class="text-link" type="button" hidden>Back to source ↖</button>
+          <span class="section-kicker">CURRENT VIEW · 06</span><h1 id="diagnostics-title" class="section-title">A precise<br><em>reading.</em></h1>
+          <div class="diagnostic-list"><div><span>Health schema</span><code>are.companion-health/v1</code></div><div><span>Components observed</span><code id="component-count">—</code></div><div><span>Integrations declared</span><code id="integration-count">—</code></div><div><span>Source closure digest</span><code id="closure-digest">—</code></div></div>
+          <details class="thread-evidence-details"><summary>Companion process · <span id="diagnostic-companion-status">Not observed</span></summary><p id="diagnostic-companion-detail">No current owning-host child reading.</p></details>
+          <article id="diagnostic-product-issue" class="reason-card" tabindex="-1" aria-labelledby="diagnostic-product-issue-title"><span class="section-kicker">PRODUCT DIAGNOSTIC · SOURCE-SCOPED</span><h2 id="diagnostic-product-issue-title">What this reading means</h2><p id="diagnostic-issue-summary">Waiting for a product diagnostic.</p><ul id="diagnostic-issue-meanings"><li>No findings observed yet.</li></ul><details><summary>Technical reason codes</summary><ul id="reason-codes"><li>No snapshot yet.</li></ul></details><details id="diagnostic-product-read-reason" class="source-read-reason" hidden><summary aria-label="Read boundary code for product diagnostic">Read boundary code</summary><code id="diagnostic-product-read-code">No current read-boundary failure.</code><p id="diagnostic-product-read-scope">Read boundary only; not permission or safe retry.</p></details></article>
+          <article class="source-health"><span class="section-kicker">INDEPENDENT READ SOURCES</span><h2>No aggregate readiness claim.</h2><p>Each status below belongs only to its named source. A passing product diagnostic does not make another source live.</p><div class="source-health-list">
+            <div><span>Product diagnostic</span><strong id="diagnostic-product-posture">Reading…</strong><button class="text-link" type="button" data-panel-link="overview">Overview ↗</button><small id="diagnostic-product-detail">Checking the local product profile; no service-readiness claim.</small></div>
+            <div id="diagnostic-adapter-issue" tabindex="-1" aria-labelledby="diagnostic-adapter-label" aria-describedby="diagnostic-adapter-detail"><span id="diagnostic-adapter-label">Adapter path</span><strong id="diagnostic-adapter-posture">Not observed</strong><button class="text-link" type="button" data-panel-link="adapters">Adapters ↗</button><small id="diagnostic-adapter-detail">No selected gateway-path reading yet.</small><details id="diagnostic-adapter-read-reason" class="source-read-reason" hidden><summary aria-label="Read boundary code for adapter path">Read boundary code</summary><code id="diagnostic-adapter-read-code">No current read-boundary failure.</code><p id="diagnostic-adapter-read-scope">Read boundary only; not permission or safe retry.</p></details></div>
+            <div id="diagnostic-thread-issue" tabindex="-1" aria-labelledby="diagnostic-thread-label" aria-describedby="diagnostic-thread-detail"><span id="diagnostic-thread-label">Backend threads</span><strong id="diagnostic-thread-posture">Not observed</strong><button class="text-link" type="button" data-panel-link="threads">Threads ↗</button><small id="diagnostic-thread-detail">No gateway Reasoning State reading yet.</small><details id="diagnostic-thread-read-reason" class="source-read-reason" hidden><summary aria-label="Read boundary code for backend threads">Read boundary code</summary><code id="diagnostic-thread-read-code">No current read-boundary failure.</code><p id="diagnostic-thread-read-scope">Read boundary only; not permission or safe retry.</p></details></div>
+            <div id="diagnostic-evolution-issue" tabindex="-1" aria-labelledby="diagnostic-evolution-label" aria-describedby="diagnostic-evolution-detail"><span id="diagnostic-evolution-label">Evolution evidence</span><strong id="diagnostic-evolution-posture">Not observed</strong><button class="text-link" type="button" data-panel-link="evolution">Evolution ↗</button><small id="diagnostic-evolution-detail">No explicit-root ledger reading yet.</small><details id="diagnostic-evolution-read-reason" class="source-read-reason" hidden><summary aria-label="Read boundary code for Evolution evidence">Read boundary code</summary><code id="diagnostic-evolution-read-code">No current read-boundary failure.</code><p id="diagnostic-evolution-read-scope">Read boundary only; not permission or safe retry.</p></details></div>
+            <div id="diagnostic-evolution-signal-issue" tabindex="-1" aria-labelledby="diagnostic-evolution-signal-label" aria-describedby="diagnostic-evolution-signal-detail"><span id="diagnostic-evolution-signal-label">Gateway improvement candidates</span><strong id="diagnostic-evolution-signal-posture">Not observed</strong><button class="text-link" type="button" data-panel-link="evolution">Evolution ↗</button><small id="diagnostic-evolution-signal-detail">No separate candidate-inbox reading yet.</small><details id="diagnostic-evolution-signal-read-reason" class="source-read-reason" hidden><summary aria-label="Read boundary code for candidate inbox">Read boundary code</summary><code id="diagnostic-evolution-signal-read-code">No current read-boundary failure.</code><p id="diagnostic-evolution-signal-read-scope">Read boundary only; not permission or safe retry.</p></details></div>
+            <div id="diagnostic-decision-issue" tabindex="-1" aria-labelledby="diagnostic-decision-label" aria-describedby="diagnostic-decision-detail"><span id="diagnostic-decision-label">Gateway decisions</span><strong id="diagnostic-decision-posture">Not observed</strong><button class="text-link" type="button" data-panel-link="decisions">Decisions ↗</button><small id="diagnostic-decision-detail">No bounded decision reading yet.</small><details id="diagnostic-decision-read-reason" class="source-read-reason" hidden><summary aria-label="Read boundary code for gateway decisions">Read boundary code</summary><code id="diagnostic-decision-read-code">No current read-boundary failure.</code><p id="diagnostic-decision-read-scope">Read boundary only; not permission or safe retry.</p></details></div>
+          </div></article>
+        </section>
+
+        <section id="panel-appearance" class="panel" aria-labelledby="appearance-title" hidden>
+          <span class="section-kicker">CURRENT VIEW · 07</span><h1 id="appearance-title" class="section-title">Make it<br><em>your own.</em></h1><p class="appearance-intro">Local preferences change only the companion’s skin and orb placement. They do not alter ARE configuration or decisions.</p>
+          <div class="skin-grid" role="group" aria-label="Companion skin">
+            <button type="button" class="skin-choice" data-skin-choice="verdant"><span class="skin-preview preview-verdant"><span>◈</span></span><strong>Verdant</strong><small>Light through dark glass</small></button>
+            <button type="button" class="skin-choice" data-skin-choice="cobalt"><span class="skin-preview preview-cobalt"><span>◈</span></span><strong>Cobalt</strong><small>Electric and composed</small></button>
+            <button type="button" class="skin-choice" data-skin-choice="ember"><span class="skin-preview preview-ember"><span>◈</span></span><strong>Ember</strong><small>Warm signal, soft glow</small></button>
+          </div>
+          <div class="placement-control"><h2>Place the floating mark</h2><p>Choose a corner without dragging. Presets use the current screen’s usable area and are saved locally; drag remains temporary.</p><div class="placement-choices" role="group" aria-label="Floating mark placement"><button type="button" data-orb-placement="top-left">Top left</button><button type="button" data-orb-placement="top-right">Top right</button><button type="button" data-orb-placement="bottom-left">Bottom left</button><button type="button" data-orb-placement="bottom-right">Bottom right</button><button type="button" data-orb-placement="center">Reset to center</button></div></div>
+          <p id="appearance-feedback" class="appearance-note" role="status" aria-live="polite"></p>
+          <p class="appearance-note">Drag the floating mark to move it for this session. Click or press Enter to reopen this dashboard.</p>
+        </section>
+
+        <footer class="footer"><span>ARE COMPANION <span class="slash">/</span> NON-AUTHORIZING VIEW</span><span>BUILT FOR QUIET OBSERVATION</span></footer>
+      </main>
+    </div>
+  </body>
+</html>

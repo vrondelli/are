@@ -1,0 +1,99 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "de7aa6f597108e44fa0143899b9c34c4221d13e12ca80b7b2ff3530d424f0690",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-recovery-transaction259",
+    "material_digest": "db3f17d6c99c58d63b6665941fc22e316392243108f7a728d2be344ff183ad6b"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-outcome-witness260",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 9086,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "089fb5130c4074e32618232b3e8b9ef9a2790f92d20645f5c73c5de528fc3bdd"
+      },
+      "after": {
+        "byte_count": 9128,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "54af3c3df6e2a860840a975c950e2fb823f13b7bc3f3c1316aab734d2007ed38"
+      },
+      "reason": "Retain exact validated local callback results before completion with bounded private fsynced witnesses and issued-owner read-only joins; unknown outcomes never adopted or retried, no native/effect/semantic qualification."
+    },
+    {
+      "before": {
+        "byte_count": 36485,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "7fbefa3f6a0bd1e42c279315978965e8eacae66ac76bbd1bd48456eb34237409"
+      },
+      "after": {
+        "byte_count": 36912,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "da8870ba186089f18f9aa5374558689e84d3b33de8858dfcc6c99b01d26a1855"
+      },
+      "reason": "Retain exact validated local callback results before completion with bounded private fsynced witnesses and issued-owner read-only joins; unknown outcomes never adopted or retried, no native/effect/semantic qualification."
+    },
+    {
+      "before": {
+        "byte_count": 17556,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "5175dab21ecaaa329164f5a652eaa0b0b2ccdcd75abb0d0c319814c6cbb0ac39"
+      },
+      "after": {
+        "byte_count": 21752,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "d90ae1a89bb60f42a29535c25c2cf37427524abaebc1a1ac21ca62d00b9c6a46"
+      },
+      "reason": "Retain exact validated local callback results before completion with bounded private fsynced witnesses and issued-owner read-only joins; unknown outcomes never adopted or retried, no native/effect/semantic qualification."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 9210,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-outcome-witness.mjs",
+        "relative_path": "src/provider-outcome-witness.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-outcome-witness.mjs",
+        "sha256": "764c5869a122792d8c28d81a92ecec29a492e87735f22803f882194285b62eb7"
+      },
+      "reason": "Retain exact validated local callback results before completion with bounded private fsynced witnesses and issued-owner read-only joins; unknown outcomes never adopted or retried, no native/effect/semantic qualification."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/PROVIDER-OUTCOME-WITNESS-2026-10-11.md",
+  "open_questions_ref": "../../../development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

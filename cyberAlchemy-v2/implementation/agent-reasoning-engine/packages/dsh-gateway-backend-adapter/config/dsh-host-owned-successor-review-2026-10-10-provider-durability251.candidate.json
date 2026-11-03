@@ -1,0 +1,53 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "53a40d2019c5b00fb9e4af8e120ac962b49d78a1cbb93fd36172f98dcfbefa0b",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-provider-service250",
+    "material_digest": "ecafa12d8bb944b072fd5ff54e46fadac630286f72b5702051c711eaf121405c"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-provider-durability251",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 28665,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "ae4fbee6d0895b00b01adb75114ca511bd3ce7fef7558c0ecae65b77a9c9deca"
+      },
+      "after": {
+        "byte_count": 31147,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "2c6278ca3ab707684b309e8c4ada3160b6db2bb5c43bd881ea7a34eebf527a92"
+      },
+      "reason": "Explicit opt-in provider durability in existing service; fsync started before callback/completed before ack, exact owner-bound recovery and uncertain/drift refusal; no live interpreter launch."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 11526,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "f16e73c5f2b1bf34da56be9d3aa606d79dc27b3b3a0929dc05bc3fd681539b91"
+      },
+      "reason": "Private bounded owner-bound provider journal with exclusive writer, strict chained request joins, durable result replay and unresolved/stale-writer refusal; no takeover or history eviction."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/PROVIDER-DURABILITY-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/PROVIDER-DURABILITY-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

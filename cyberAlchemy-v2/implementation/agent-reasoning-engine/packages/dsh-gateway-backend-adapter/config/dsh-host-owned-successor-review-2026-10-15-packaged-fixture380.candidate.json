@@ -1,0 +1,39 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "8aab964a724789f5512c1c4feb366969b4a23b7eb4f7a050812eef0a797d197e",
+    "manifest_id": "dsh-web-host-owned-finishing379-07-2026-10-14",
+    "material_digest": "bda5cde1cd213f0289a75a9226dc0bf43a92dc33a3afb902aee7db7db4916685"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-packaged-fixture380-2026-10-15",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 5257,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/fixtures/packaged-web-host.mjs",
+        "relative_path": "test/fixtures/packaged-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/fixtures/packaged-web-host.mjs",
+        "sha256": "05b7113e700c210c5d66cf6368a5a691f6d19e5c55d6ee7580e21183ffcc592e"
+      },
+      "after": {
+        "byte_count": 5373,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/fixtures/packaged-web-host.mjs",
+        "relative_path": "test/fixtures/packaged-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/fixtures/packaged-web-host.mjs",
+        "sha256": "8eceed090ff8e2ed6cbc1c00ea391e5635c91d0863fe7b0c9cb4562732cbb911"
+      },
+      "reason": "Qualification-only packaged Host fixture now selects the explicit unchanged runtime500 candidate; no source-role drop, native launch, runtime byte or default selection change."
+    }
+  ],
+  "additions": [],
+  "review_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-REVIEWED-DAG-2026-10-11.md#snapshot380-relocated-runtime-copy",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-REVIEWED-DAG-2026-10-11.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

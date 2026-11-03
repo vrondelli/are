@@ -1,0 +1,237 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "aaecfc657187167bca141319ea19994ec3e13895f1c45b7dfdbecfa80b94d656",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-semantic-process243",
+    "material_digest": "60882713a2c0b66edded8eb0cf4550034ba349e6061f468a537631600dfbf5a4"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-semantic-observation244",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 22150,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-semantic.mjs",
+        "relative_path": "src/web-owned-semantic.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-semantic.mjs",
+        "sha256": "ab280559f1735d9c649d003fb7bc8b2952b9572f825c292c4a6339b895a294c3"
+      },
+      "after": {
+        "byte_count": 24439,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-semantic.mjs",
+        "relative_path": "src/web-owned-semantic.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-semantic.mjs",
+        "sha256": "2e0df448f9a849266c407d9ead1a9c7b5e3c71835c5c915a885b98b386fb5dfb"
+      },
+      "reason": "Current-binding content-free semantic owner checkpoint read through private IPC Host projection and closed shared observer; deterministic joined source test only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 24398,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-preparation.mjs",
+        "relative_path": "src/web-owned-preparation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-preparation.mjs",
+        "sha256": "8478e15356a7f8927b18afc78dfe849d4162759899357e13c5661d150b8b7531"
+      },
+      "after": {
+        "byte_count": 24453,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-preparation.mjs",
+        "relative_path": "src/web-owned-preparation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-preparation.mjs",
+        "sha256": "b5c62400232698c76489146627d8e0fca80ec51472b4002c5ac0091227a74d29"
+      },
+      "reason": "Current-binding content-free semantic owner checkpoint read through private IPC Host projection and closed shared observer; deterministic joined source test only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 9604,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-are-gateway-process.mjs",
+        "relative_path": "src/web-are-gateway-process.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-are-gateway-process.mjs",
+        "sha256": "a07e8c1f721ce0cda078393ebda44bd39fc5267c266bbadc0e314b691e19e3e4"
+      },
+      "after": {
+        "byte_count": 9659,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-are-gateway-process.mjs",
+        "relative_path": "src/web-are-gateway-process.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-are-gateway-process.mjs",
+        "sha256": "b49ed6bc0711e9c4abc4a21371ed5fcd676a93520e9870395c6b167db94c4831"
+      },
+      "reason": "Current-binding content-free semantic owner checkpoint read through private IPC Host projection and closed shared observer; deterministic joined source test only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 17043,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-gateway-journal-worker.mjs",
+        "relative_path": "src/web-gateway-journal-worker.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-gateway-journal-worker.mjs",
+        "sha256": "702ffa6c2120c96aac4de4effb7883b7a5a6a1b16e4ddcc3677de17339cfdafd"
+      },
+      "after": {
+        "byte_count": 17266,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-gateway-journal-worker.mjs",
+        "relative_path": "src/web-gateway-journal-worker.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-gateway-journal-worker.mjs",
+        "sha256": "746eeadeb430d33c6dbd97bd7e2fab6b215c05c9744447278711c461cb2086ce"
+      },
+      "reason": "Current-binding content-free semantic owner checkpoint read through private IPC Host projection and closed shared observer; deterministic joined source test only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 102344,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-host-owner.mjs",
+        "relative_path": "src/web-host-owner.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-host-owner.mjs",
+        "sha256": "19fe584b8846541dff7d967f841ebdc50e2a669cd322348bc98badc065ad5f60"
+      },
+      "after": {
+        "byte_count": 103607,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-host-owner.mjs",
+        "relative_path": "src/web-host-owner.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-host-owner.mjs",
+        "sha256": "a320e57debfd4425d1374bb7ba094e848b725c4ecd195be3b70dd1b876006dba"
+      },
+      "reason": "Current-binding content-free semantic owner checkpoint read through private IPC Host projection and closed shared observer; deterministic joined source test only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 29117,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "1f387a36fe52e2be3b1870fbd440b589bbff0e5d6c516451ab08a03d9a4853b6"
+      },
+      "after": {
+        "byte_count": 29200,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "5b4fbd1163468faaec966144665f0742218369044f89bef946a96d570a962155"
+      },
+      "reason": "Current-binding content-free semantic owner checkpoint read through private IPC Host projection and closed shared observer; deterministic joined source test only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 17782,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-adapter-observation.mjs",
+        "relative_path": "src/web-adapter-observation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-adapter-observation.mjs",
+        "sha256": "24bd2cfa769ffb2fbeb39920e60bf944174c92316e8888d4e024230086abc9df"
+      },
+      "after": {
+        "byte_count": 18451,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-adapter-observation.mjs",
+        "relative_path": "src/web-adapter-observation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-adapter-observation.mjs",
+        "sha256": "c04300274c0845070e036df28380bcb3e83d18089c75d4c5c7cd6cd4cb8c934c"
+      },
+      "reason": "Current-binding content-free semantic owner checkpoint read through private IPC Host projection and closed shared observer; deterministic joined source test only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 17612,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/adapter-observation-client.mjs",
+        "relative_path": "src/adapter-observation-client.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/adapter-observation-client.mjs",
+        "sha256": "5beb6b5d5aa0cff1103aa4ea12bf33d562f0b5d259ccd95e63b139c95db20286"
+      },
+      "after": {
+        "byte_count": 17897,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/adapter-observation-client.mjs",
+        "relative_path": "src/adapter-observation-client.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/adapter-observation-client.mjs",
+        "sha256": "061781cedab8d9e00ccfc6ecd6b2f22b649a887e9b42c0ae59aa64f918d7f499"
+      },
+      "reason": "Current-binding content-free semantic owner checkpoint read through private IPC Host projection and closed shared observer; deterministic joined source test only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 114242,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owner.test.mjs",
+        "relative_path": "test/web-host-owner.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owner.test.mjs",
+        "sha256": "0714e4df2fc38a8705ac56fb2cf563a26680b8c3a76da0d2e2c4b5e685a3e2c5"
+      },
+      "after": {
+        "byte_count": 116214,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/web-host-owner.test.mjs",
+        "relative_path": "test/web-host-owner.test.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/web-host-owner.test.mjs",
+        "sha256": "eb18253802cbddd6c9e60b6d62ce1ddc4bfa3150fcc70a69671daabfaa58fab3"
+      },
+      "reason": "Current-binding content-free semantic owner checkpoint read through private IPC Host projection and closed shared observer; deterministic joined source test only, not native qualification."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 3084,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/dsh-semantic-observation.mjs",
+        "relative_path": "src/dsh-semantic-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/dsh-semantic-observation.mjs",
+        "sha256": "956a7c619d7d7d7274b7eb00af155294788ca08084076c45db30e31ccb9a91e0"
+      },
+      "reason": "Closed reusable content-free semantic checkpoint contract, current binding generation integrity reference and empty unavailable postures."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/DSH-SEMANTIC-OBSERVATION-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/DSH-SEMANTIC-OBSERVATION-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

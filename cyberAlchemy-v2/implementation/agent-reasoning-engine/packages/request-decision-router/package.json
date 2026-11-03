@@ -1,0 +1,17 @@
+{
+  "name": "@cyberalchemy/request-decision-router",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.34.5",
+  "engines": {"node": "26.8.1"},
+  "type": "module",
+  "sideEffects": false,
+  "exports": {".": "./index.mjs", "./profile-loader": "./src/profile-loader.mjs"},
+  "scripts": {
+    "build-profile": "node scripts/build-profile.mjs",
+    "build-policy-bundle": "node scripts/build-policy-bundle.mjs",
+    "test": "node --test test/*.test.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "witness": "node scripts/run-witness.mjs"
+  }
+}

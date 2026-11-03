@@ -1,0 +1,387 @@
+{
+  "schema_version": "are.integration-surface-map/v1",
+  "status": "candidate-observed-not-activated",
+  "authority_effect": "none",
+  "dispositions": ["target-canonical", "compatibility-only", "experimental", "separate-boundary", "retired-provenance"],
+  "layers": ["session-controller", "interaction-client", "transport-edge", "host-backend", "agent-executor", "decision-interface", "context-injection", "conversation-facade", "model-broker", "provider-egress", "model-transport", "context-source", "internal-capability", "observer", "evolution-handoff", "integration-evidence"],
+  "entrypoints": [
+    {
+      "id": "persistent-gateway-acknowledged",
+      "layer": "session-controller",
+      "disposition": "target-canonical",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs", "packages/codex-app-server-wrapper/src/gateway.mjs", "packages/codex-app-server-wrapper/src/gateway-client.mjs"],
+      "claim_limit": "Tested local continuity primitive; no exact external chat handover or universal effect enforcement proof."
+    },
+    {
+      "id": "managed-session-launcher",
+      "layer": "transport-edge",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/bin/are-managed-session.mjs", "packages/codex-app-server-wrapper/bin/are-cross-os-wsl-supervisor.mjs"],
+      "claim_limit": "Opt-in supervisor composes the existing acknowledged gateway, hosted client and optional Companion for a new ARE-owned session. The development-only cross-OS WSL parent launches that managed session and exposes loopback observation without becoming a second reasoning controller. Normal Windows turn ingress remains paused because the hook callback boundary is unverified. An explicit guarded text-only development mode has fixed-loopback and extracted-package evidence, including a fresh parent/listener heartbeat in the read-only Companion view, but no live-provider, installed-package, wider effect-coverage, or existing-desktop-task handover proof. Neither supervisor activates this desktop task."
+    },
+    {
+      "id": "direct-codex-stdio-wrapper",
+      "layer": "session-controller",
+      "disposition": "compatibility-only",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/bin/are-codex-app-server.mjs", "packages/codex-app-server-wrapper/src/stdio-proxy.mjs"],
+      "claim_limit": "Wraps one Codex process without the acknowledged gateway recovery contract. Its current shared wrapper assesses three approval requests, passes three explicit client interaction/read requests, and denies other or unknown host server requests before client delivery; this does not make direct mode an activated session controller."
+    },
+    {
+      "id": "desktop-cli-launch-shim",
+      "layer": "transport-edge",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/bin/are-codex-desktop-shim.mjs", "packages/codex-app-server-wrapper/src/desktop-cli-shim.mjs"],
+      "claim_limit": "Opt-in, version-bound WSL desktop command adapter. Explicit direct-candidate mode starts the direct stdio wrapper; managed-gateway mode starts the separate acknowledged desktop client and has no direct fallback. It pins the backend and admits only observed launch forms. Standalone managed protocol canaries passed, but isolated desktop launches did not invoke the shim. It does not transfer an existing task or prove desktop UI ingress, exclusive writer, complete effect coverage, or rollback. The discontinued TUI is not a fallback."
+    },
+    {
+      "id": "desktop-gateway-jsonl-client",
+      "layer": "interaction-client",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/bin/are-codex-desktop-gateway-client.mjs", "packages/codex-app-server-wrapper/src/desktop-gateway-client.mjs", "packages/codex-app-server-wrapper/src/desktop-gateway-state.mjs"],
+      "claim_limit": "Opt-in WSL JSONL client for the acknowledged ARE gateway with private request and delivery state. Installed-backend protocol canaries cover initialize and bounded elicitation without a desktop-owned UI task. It is not an existing-task handover, complete native protocol proof, or activated desktop controller."
+    },
+    {
+      "id": "legacy-codex-governance-proxy",
+      "layer": "session-controller",
+      "disposition": "compatibility-only",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["development/agent-reasoning-engine/codex-integration/runtime/proxy.mjs", "development/agent-reasoning-engine/codex-integration/runtime/engine.mjs"],
+      "claim_limit": "Independently runnable, version-bound stdio proxy with its own approval and continuation handling; it does not use the persistent gateway or its acknowledged recovery. Its effect binder recognizes session-wide and policy-amending acceptances, so it does not inherit the newer wrapper's one-use approval guard. Historical digest-bound bindings remain unchanged."
+    },
+    {
+      "id": "legacy-codex-desktop-bridge",
+      "layer": "interaction-client",
+      "disposition": "compatibility-only",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["development/agent-reasoning-engine/codex-integration/client/desktop-bridge.mjs", "development/agent-reasoning-engine/codex-integration/client/session.mjs", "essays/development/agent-runtime/implementation/desktop/src-tauri/src/main.rs", "workspace/runtime/IMPLEMENTATION-MANIFEST.candidate.json"],
+      "claim_limit": "Environment-configured Workspace desktop bridge starts a separate ephemeral Codex thread through the legacy proxy; it is not an acknowledged gateway client or an activated existing desktop task."
+    },
+    {
+      "id": "transparent-gateway-stdio-client",
+      "layer": "interaction-client",
+      "disposition": "compatibility-only",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/bin/are-codex-client-proxy.mjs", "packages/codex-app-server-wrapper/src/gateway-client.mjs"],
+      "claim_limit": "Legacy unacknowledged stdio client now reuses the validated gateway receipt and JSON-lines transport; it still has no durable resume-secret recovery or activation eligibility for an existing desktop task."
+    },
+    {
+      "id": "host-hook-gateway-session-client",
+      "layer": "interaction-client",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["src/gateway-session-client.mjs", "src/hook-callback-bridge.mjs"],
+      "claim_limit": "Programmatic acknowledged gateway client used by an isolated native-hook canary; hook observations remain advisory and do not establish installed desktop-task control."
+    },
+    {
+      "id": "windows-browser-client",
+      "layer": "interaction-client",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/bin/are-codex-windows-client.mjs", "packages/codex-app-server-wrapper/src/windows-client-host.mjs"],
+      "claim_limit": "Interactive local browser client over the gateway. Normal Windows turn ingress remains paused; the explicit guarded text-only candidate permits only the restricted new-session path. A content-free latest accepted-turn receipt, isolated browser recovery canary and guarded fixed-loopback turns do not prove live-provider compatibility, wider effect coverage, same-desktop-task handover, or resolution of truly unknown backend delivery."
+    },
+    {
+      "id": "local-interaction-review-cli",
+      "layer": "session-controller",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/bin/are-interaction.mjs", "packages/codex-app-server-wrapper/src/interaction-review.mjs"],
+      "claim_limit": "Explicit local JSON-lines interaction harness owns a file-backed wrapper and injected response provider, not a gateway consumer or desktop-host session. It is backend development evidence, not a replacement product UI or an activated chat controller."
+    },
+    {
+      "id": "define-cli-interaction-client",
+      "layer": "interaction-client",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["implementation/define-cli/src/app-server-agent.mjs", "implementation/define-cli/implementation-binding.json"],
+      "claim_limit": "Define conversation client defaults to the acknowledged gateway on its own fixed codex:define-cli consumer, separate from the hosted codex:human-chat client; a second simultaneous Define attachment is rejected. It can explicitly use the direct Codex stdio wrapper, whose continuity differs. Its implementation binding is candidate-stale, and neither consumer ID is an exact host-task identity."
+    },
+    {
+      "id": "coding-agent-live-demo",
+      "layer": "interaction-client",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["bin/are.mjs", "packages/coding-agent-runtime/bin/live-demo.mjs", "packages/coding-agent-runtime/live-session.mjs"],
+      "claim_limit": "Executable coding-agent demo starts one ephemeral Codex thread through the direct stdio wrapper and can apply a bounded fixture patch only with explicit approval. It does not use acknowledged gateway continuity, own this desktop task, or establish a product chat controller."
+    },
+    {
+      "id": "configured-coding-agent-cli",
+      "layer": "agent-executor",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/coding-agent-runtime/bin/run.mjs", "packages/coding-agent-runtime/configured-runner.mjs"],
+      "claim_limit": "Configured proposal, iterative session, and approved candidate-apply executable owns its own bounded coding-agent state and model transport. Optional recommend-only Evolution remains separate; this is not a host chat session or desktop-task writer."
+    },
+    {
+      "id": "scripted-coding-agent-demo",
+      "layer": "integration-evidence",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/coding-agent-runtime/bin/demo.mjs"],
+      "claim_limit": "Disposable scripted-model fixture demonstrates one bounded coding-agent candidate and optional explicit approval in a temporary tree. It is neither live model ingress nor a product conversation interface."
+    },
+    {
+      "id": "customer-direct-wrapper",
+      "layer": "session-controller",
+      "disposition": "compatibility-only",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["keld-project/scripts/customer-runtime.mjs", "keld-project/scripts/customer-app-server.mjs"],
+      "claim_limit": "Customer launcher runs the direct Codex stdio wrapper with a checked customer profile and writer lock; it is not an acknowledged persistent-gateway client or this desktop task's writer."
+    },
+    {
+      "id": "public-website-chat",
+      "layer": "session-controller",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["keld-project/are-documentation/server/chat.mjs", "keld-project/are-documentation/server/http.mjs", "keld-project/are-documentation/server/reasoning-state.mjs"],
+      "claim_limit": "Website-local, no-tool conversation controller imports ARE conversation, routing and context modules but owns separate process-memory sessions and a distinct lightweight Reasoning State format; it is not the persistent gateway."
+    },
+    {
+      "id": "public-website-edge",
+      "layer": "transport-edge",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["keld-project/are-documentation/server/edge-server.mjs"],
+      "claim_limit": "Closed public HTTP reverse proxy for the website; it does not select routes, own conversations, or dispatch model turns."
+    },
+    {
+      "id": "public-website-inference-broker",
+      "layer": "model-broker",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["keld-project/are-documentation/server/broker-server.mjs", "keld-project/are-documentation/server/broker-quota.mjs"],
+      "claim_limit": "Website model-call quota and accounting boundary; it owns neither the chat session nor provider credentials."
+    },
+    {
+      "id": "public-website-provider-gateway",
+      "layer": "provider-egress",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["keld-project/are-documentation/server/provider-gateway-server.mjs", "keld-project/are-documentation/server/provider-transport.mjs"],
+      "claim_limit": "Website's fixed provider request and dedicated credential/egress boundary; not an ARE conversation gateway or interchangeable with a general model transport."
+    },
+    {
+      "id": "tui-conversation-client",
+      "layer": "interaction-client",
+      "disposition": "retired-provenance",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["implementation/cyberalchemy-tui/src/conversation-client.mjs"],
+      "claim_limit": "Discontinued TUI interface retained as source provenance only. Its in-process Conversation Runtime client has no production gateway, backend-thread identity or external-host handover binding; it is not a current product UI target."
+    },
+    {
+      "id": "tui-coding-proposal-client",
+      "layer": "interaction-client",
+      "disposition": "retired-provenance",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["implementation/cyberalchemy-tui/src/codex-coding-agent.mjs", "implementation/cyberalchemy-tui/src/pending-turn-reconciliation.mjs"],
+      "claim_limit": "Discontinued TUI coding-proposal interface retained as source provenance only, not a current product UI target. Its acknowledged gateway consumer and private resume/turn-intent records do not restore a lost proposal, release an uncertain turn, or bind the current desktop task."
+    },
+    {
+      "id": "luna-pilot-gateway-host",
+      "layer": "integration-evidence",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["workspace/plans/luna-vps/runtime/pilot-host.mjs"],
+      "claim_limit": "Bounded no-tool pilot composes the existing gateway, hook callback and a local provider proxy; it is not a second product controller or a live desktop-task integration."
+    },
+    {
+      "id": "exchange-scripted-artifact-adapter",
+      "layer": "agent-executor",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["cyberalchemy-exchange/knowledge-exchange-protocol/capabilities/alchlang-agent-exchange/v1/are-host.ts"],
+      "claim_limit": "Disposable scripted coding-agent artifact fixture with no live model, host chat or persistent gateway ownership."
+    },
+    {
+      "id": "codex-app-server-backend",
+      "layer": "host-backend",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/src/backend-adapter.mjs", "packages/codex-app-server-wrapper/src/backend.mjs"],
+      "capabilities": {"steering": "host-version-dependent", "effect_requests": "host-version-dependent", "history_resume": "host-history-dependent"},
+      "claim_limit": "Default backend adapter; exact installed host capability and task identity must be verified."
+    },
+    {
+      "id": "dsh-headless-backend",
+      "layer": "host-backend",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/dsh-gateway-backend-adapter/index.mjs", "packages/dsh-gateway-backend-adapter/src/server.mjs"],
+      "capabilities": {"steering": "unsupported", "effect_requests": "none-advertised", "history_resume": "durable-opt-in-ephemeral-default"},
+      "claim_limit": "One-shot text-only DSH bridge; durable backend history is opt-in through the gateway CLI with an existing DSH home, and gateway recovery is a distinct state layer."
+    },
+    {
+      "id": "generic-jsonl-process-backend",
+      "layer": "host-backend",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/src/backend-adapter.mjs"],
+      "capabilities": {"steering": "unverified", "effect_requests": "unverified", "history_resume": "unverified"},
+      "claim_limit": "Process transport shape only; no host-protocol or lifecycle conformance is implied."
+    },
+    {
+      "id": "orchestrator-are-agent-executor",
+      "layer": "agent-executor",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": [],
+      "repository_source_refs": ["orchestrator/capabilities/orchestration/src/are_adapter.rs", "orchestrator/docs/ARE-GATEWAY.md", "orchestrator/deployment/compose.gateway.yaml"],
+      "claim_limit": "Orchestrator command-to-AgentTurn adapter has a transport trait and deployment socket configuration, but no admitted live ARE socket transport; it is not a chat-session writer."
+    },
+    {
+      "id": "decision-cli",
+      "layer": "decision-interface",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": ["src/decision-cli.mjs"],
+      "claim_limit": "Caller-carried, non-executing decisions; not a chat transport."
+    },
+    {
+      "id": "mcp-server",
+      "layer": "decision-interface",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/are-mcp-server/src/server.mjs"],
+      "claim_limit": "Local tool interface reusing non-executing decisions and separately gated, potentially state-changing Evolution commands; not a chat turn writer or read-only observer."
+    },
+    {
+      "id": "native-hooks-and-callback",
+      "layer": "decision-interface",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["src/hook-event-session.mjs", "src/hook-callback-bridge.mjs"],
+      "claim_limit": "Advisory host observations; callback bridge is used by the native canary, not installed as an enforcing gateway."
+    },
+    {
+      "id": "checkpointed-compaction-context-hook",
+      "layer": "context-injection",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["src/compact-context-hook.mjs", "packages/reasoning-state-runtime/plan-context.mjs"],
+      "claim_limit": "Opt-in exact-session C1 projection from a verified checkpointed ledger; an isolated selected-PATH-CLI canary delivered it before the next model request, but not through the current desktop task, an installed hook, or automatic mid-turn compaction."
+    },
+    {
+      "id": "conversation-runtime-facade",
+      "layer": "conversation-facade",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/conversation-runtime/src/runtime.mjs", "packages/conversation-runtime/src/routed.mjs"],
+      "claim_limit": "Internal conversation identity is not bound to a gateway consumer or external host thread in the production entrypoint."
+    },
+    {
+      "id": "coding-agent-model-transports",
+      "layer": "model-transport",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/coding-agent-runtime/model-transport.mjs", "packages/coding-agent-runtime/openai-compatible-transport.mjs", "packages/coding-agent-runtime/native-provider-transports.mjs"],
+      "claim_limit": "Single model-turn/provider adapters, not host conversation controllers."
+    },
+    {
+      "id": "bounded-http-recycling-transport",
+      "layer": "model-transport",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/coding-agent-runtime/http-recycling-transport.mjs"],
+      "claim_limit": "Separate one-request accounting and token-bound transport; overlaps HTTP wiring but cannot replace the general provider facade without preserving its stronger proof contract."
+    },
+    {
+      "id": "kite-retrieval-adapter",
+      "layer": "context-source",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/coding-agent-runtime/kite-retrieval-v1/adapter.mjs"],
+      "claim_limit": "Bounded retrieval inside coding-agent context; no host session ingress or authority."
+    },
+    {
+      "id": "module-port-adapters",
+      "layer": "internal-capability",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/module-port/native-semantic-adapter.mjs", "packages/module-port/context-sources.mjs", "packages/module-port/route-availability.mjs"],
+      "claim_limit": "Explicit semantic, source and route-availability capability adapters; no chat transport, route invention or effect authority."
+    },
+    {
+      "id": "desktop-gateway-state-inspector",
+      "layer": "observer",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/codex-app-server-wrapper/bin/are-desktop-gateway-inspect.mjs", "packages/codex-app-server-wrapper/src/desktop-gateway-state.mjs"],
+      "claim_limit": "Read-only validated private desktop-gateway snapshot and content-free counters. The inspection does not acquire or repair a writer lock, assess gateway reconnect admission, prove desktop consumption beyond recorded receipts, dispatch turns or activate a desktop session."
+    },
+    {
+      "id": "finishing-baseline-inspector",
+      "layer": "observer",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": ["bin/are-finish-inspect.mjs", "src/finishing-baseline.mjs", "src/finishing-baseline.candidate.json"],
+      "claim_limit": "Read-only repository construction inspection of named source hooks and the complete selected finishing acceptance index. Structural PASS is not installed qualification, a full executable closure, live telemetry, operational Evolution, release readiness or chat control. No component is enabled and no session is activated."
+    },
+    {
+      "id": "desktop-companion",
+      "layer": "observer",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": ["apps/desktop-companion/src-tauri/src/main.rs"],
+      "claim_limit": "Read-only doctor and opt-in development-only gateway adapter, thread and decision projections; these are in-process observations, not packaged live activation status or exact host-task ownership."
+    },
+    {
+      "id": "evolution-handoffs",
+      "layer": "evolution-handoff",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": ["packages/evolution-runtime/src/conversation-handoff-adapter.mjs", "packages/evolution-runtime/src/vps-coordinator-bridge-v1.mjs"],
+      "claim_limit": "Improvement and worker coordination boundaries; neither owns chat ingress."
+    },
+    {
+      "id": "codex-desktop-bridge-declaration",
+      "layer": "integration-evidence",
+      "disposition": "experimental",
+      "activation_eligible_now": false,
+      "source_refs": ["product.json"],
+      "claim_limit": "Optional product declaration points to development integration evidence, not an installed desktop bridge."
+    },
+    {
+      "id": "are-product-package-declaration",
+      "layer": "integration-evidence",
+      "disposition": "separate-boundary",
+      "activation_eligible_now": false,
+      "source_refs": ["product.json"],
+      "claim_limit": "Required product ontology/package validation integration, not a chat client or gateway."
+    }
+  ],
+  "overlap_groups": [
+    {"id": "turn-ingress", "members": ["persistent-gateway-acknowledged", "direct-codex-stdio-wrapper", "legacy-codex-governance-proxy", "legacy-codex-desktop-bridge", "transparent-gateway-stdio-client", "host-hook-gateway-session-client", "windows-browser-client", "local-interaction-review-cli", "define-cli-interaction-client", "coding-agent-live-demo"], "decision": "One exclusive acknowledged writer is the activation target; retain current alternatives as compatibility or experimental paths without equivalent-control claims."},
+    {"id": "conversation-identity", "members": ["persistent-gateway-acknowledged", "dsh-headless-backend", "conversation-runtime-facade", "public-website-chat", "local-interaction-review-cli", "define-cli-interaction-client"], "decision": "Bind and reconcile current gateway consumer, backend thread, website session, local interaction ledger, Define conversation and ARE conversation identities; do not merge their different stores by name alone."},
+    {"id": "controller-modes", "members": ["persistent-gateway-acknowledged", "direct-codex-stdio-wrapper", "customer-direct-wrapper", "public-website-chat", "local-interaction-review-cli"], "decision": "These are distinct controller modes with different durability and effect capabilities; select one per bound conversation and prove migration before any consolidation."},
+    {"id": "agent-executor-modes", "members": ["configured-coding-agent-cli", "coding-agent-live-demo", "scripted-coding-agent-demo", "exchange-scripted-artifact-adapter", "orchestrator-are-agent-executor"], "decision": "Separate configured candidate execution, direct-host demonstration, scripted fixtures, exchange fixtures and Orchestrator command adapters; none supplies an existing-chat writer by itself."},
+    {"id": "decision-ingress", "members": ["decision-cli", "mcp-server", "native-hooks-and-callback"], "decision": "Reuse one decision implementation but keep non-executing, tool, and advisory enforcement postures distinct."},
+    {"id": "effect-approval", "members": ["persistent-gateway-acknowledged", "direct-codex-stdio-wrapper", "legacy-codex-governance-proxy", "windows-browser-client", "native-hooks-and-callback"], "decision": "The current wrapper and hosted client decline session-wide or policy-amending acceptance; the legacy proxy still has distinct acceptance semantics and hooks remain advisory. None of these proves universal interception of host effects."},
+    {"id": "model-http-wiring", "members": ["coding-agent-model-transports", "bounded-http-recycling-transport"], "decision": "Share only transport primitives whose timeout, credential and response contracts match; preserve recycling-specific token and one-request proofs."},
+    {"id": "cross-project-are", "members": ["legacy-codex-desktop-bridge", "orchestrator-are-agent-executor", "customer-direct-wrapper", "public-website-chat", "define-cli-interaction-client", "luna-pilot-gateway-host", "exchange-scripted-artifact-adapter", "codex-desktop-bridge-declaration"], "decision": "Record separately bound current Workspace, website, customer, Define, pilot, exchange and Orchestrator paths; neither names nor imported modules establish shared controller ownership."},
+    {"id": "retired-client-provenance", "members": ["tui-conversation-client", "tui-coding-proposal-client"], "decision": "Preserve discontinued TUI source and evidence as history only; neither client participates in current turn ingress, identity reconciliation, or product UI work."},
+    {"id": "website-provider-chain", "members": ["public-website-edge", "public-website-inference-broker", "public-website-provider-gateway", "coding-agent-model-transports"], "decision": "Retain separate HTTP ingress, quota and credential-egress boundaries; share only proven protocol primitives, not their authorities or failure policies."}
+  ],
+  "open_questions": [
+    "Can the installed desktop task hand over its exact history to an exclusive ARE gateway writer?",
+    "Which backend capability evidence and recovery proof are sufficient for each selected interaction client?",
+    "Which owner approves retirement of compatibility entrypoints after migration evidence?",
+    "How will the website's process-memory Reasoning State and inferred-route no-match behavior align with the selected ARE conversation contract without fabricating route authority?"
+  ]
+}

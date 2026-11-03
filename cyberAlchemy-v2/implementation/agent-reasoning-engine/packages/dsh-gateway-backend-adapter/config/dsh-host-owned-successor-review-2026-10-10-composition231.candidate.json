@@ -1,0 +1,168 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "fe837f9273371127978ed87cb187fc3b6de28e10097b7e4dfb69a7000a13476f",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-codex-alpha17-217",
+    "material_digest": "b4b323cb01933f417d8ae1c6be8449ea898537082deca55169d6320bc321851d"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-composition231",
+  "replacements": [
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/installed-successor-executable.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/installed-successor-executable.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/installed-successor-executable.mjs",
+        "byte_count": 3125,
+        "sha256": "9c92299e8f328de4ef8e45939a0b42f4765f0b44133906ca307cab5940e800bc"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/installed-successor-executable.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/installed-successor-executable.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/installed-successor-executable.mjs",
+        "byte_count": 5172,
+        "sha256": "f731e0d955d0a61c97804b024f3ca582b6e6351a4da71967f530575cb8d8cb10"
+      },
+      "reason": "Retain exact fixed executable/path/descriptor/digest refusal, with no retry or native invocation; add owner-origin closed file-read stage/code/count diagnostics and preserve primary refusal across close failure. All other intent223/model-wire220 deltas retained exactly."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/restricted-host-profile.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/restricted-host-profile.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/restricted-host-profile.mjs",
+        "byte_count": 14880,
+        "sha256": "9db31995de35862d9e3ab81cd9ca3bb489de156eace905f67d1c19d89447e26a"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/restricted-host-profile.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/restricted-host-profile.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/restricted-host-profile.mjs",
+        "byte_count": 16090,
+        "sha256": "b51b8e3d82e96b7c5da73b6dc5866ef8ad13d9c365913f9f826ede852678a157"
+      },
+      "reason": "Verify fixed successor executable before diagnostic native spawn; match structured binding with effective provider expectation; retain legacy transport."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway.mjs",
+        "byte_count": 213369,
+        "sha256": "4744e188fbec0f4000f933a062a60204387b181ea8caefa99108f69e0195a2ae"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway.mjs",
+        "byte_count": 213640,
+        "sha256": "1bd3e9ba32433ee0517b2e282698bd93585c26c0e8c820acad08fa1ef4f620b6"
+      },
+      "reason": "Require model-wire guard expectation and restricted home for binding-bearing backend; retain per-session fixed executable/bound argv verification."
+    },
+    {
+      "before": {
+        "byte_count": 142423,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "relative_path": "src/wrapper.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "sha256": "e38039de9668fcdce349e26ea89c56ef617b13bc19e39a1a1da8edbe3632508c"
+      },
+      "after": {
+        "byte_count": 145458,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "relative_path": "src/wrapper.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/wrapper.mjs",
+        "sha256": "1c6ca9931d41b9d6911f2d246228b48439a6a27cf004458946ef2d933a22680b"
+      },
+      "reason": "Restore prepared intent in exact thread/event order including completed and generated turns; checkpoint explicit owner control before publishing the successor; verify control operation, predecessor and its own durable checkpoint. Human and generated turns share exact context dependency/route/provider inputs. Other model-wire220 deltas retained exactly. Preserve explicitly supplied intent/correction interpreters with Observe; charge intent-only context to the unchanged shared budget. Full composed over-budget refusal retains all35 requirements and parent through fsync restart; not full-feature/native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 28673,
+        "package_name": "@cyberalchemy/semantic-input-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/semantic-input-runtime/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/semantic-input-runtime/index.mjs",
+        "sha256": "1826c045d84c40d1ce3ebb3a3d2b0d32e1de38b83611998edcbc1b0e7c09ba31"
+      },
+      "after": {
+        "byte_count": 37402,
+        "package_name": "@cyberalchemy/semantic-input-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/semantic-input-runtime/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/semantic-input-runtime/index.mjs",
+        "sha256": "700f13ed65af2d6cab514e6f0b0be3e934c0147e47639f4fcebf068e42e65a29"
+      },
+      "reason": "Owner-supported bounded portable profile/provider capsule; private verification issued on load; retain live loader, exact pinned provider bytes and non-authority posture."
+    },
+    {
+      "before": {
+        "byte_count": 6661,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/repository-runtime-bundle.mjs",
+        "relative_path": "src/repository-runtime-bundle.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/repository-runtime-bundle.mjs",
+        "sha256": "1481781b507cbdaf133ca5911ccd833bf56c0b8fe2b6da02e8f13163b8b1bd97"
+      },
+      "after": {
+        "byte_count": 7552,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/repository-runtime-bundle.mjs",
+        "relative_path": "src/repository-runtime-bundle.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/repository-runtime-bundle.mjs",
+        "sha256": "8a78853c6f457c78cdd0a33393fc75dc3fe338f08b1db17c2c688f8723a33a61"
+      },
+      "reason": "Compile capsule for explicitly enabled semantic profiles and restore owner verification; refuse legacy enabled JSON profiles; preserve disabled default bundle bytes and no checkout fallback."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-model-wire-binding.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/managed-model-wire-binding.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/managed-model-wire-binding.mjs",
+        "byte_count": 2080,
+        "sha256": "f06dcc18682357e6311453ca82057ee1ff679bdf18087b8f5d88268d9801b47b"
+      },
+      "reason": "Pure closed structured launch binding, exact literal dependency; integrity only, not native qualification or activation."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/FULL-FEATURE-COMPOSITION-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/FULL-FEATURE-COMPOSITION-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "5743ba87a27cefcb11f7b6c20f7c0512b6beaa1d8820270871c2ffb85f771f3c",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-codex-semantic245",
+    "material_digest": "7e678688f3c17cf59c11c7f132e5c305fe0adb8a9ca564cd5fa882863b7e4d44"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-semantic-recovery246",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 24453,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-preparation.mjs",
+        "relative_path": "src/web-owned-preparation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-preparation.mjs",
+        "sha256": "b5c62400232698c76489146627d8e0fca80ec51472b4002c5ac0091227a74d29"
+      },
+      "after": {
+        "byte_count": 24492,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-preparation.mjs",
+        "relative_path": "src/web-owned-preparation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-preparation.mjs",
+        "sha256": "57affd22970b289e8fb49196251200636cafa0c25c163aa2235fbc331c95ad85"
+      },
+      "reason": "Preserve delivered semantic uncertainty as a fsync-retained attempt; enforce verified participant barrier across Agent threads, restart and already-admitted preparations. No fabricated terminal settlement, redelivery or peer quiescence."
+    },
+    {
+      "before": {
+        "byte_count": 24439,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-semantic.mjs",
+        "relative_path": "src/web-owned-semantic.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-semantic.mjs",
+        "sha256": "2e0df448f9a849266c407d9ead1a9c7b5e3c71835c5c915a885b98b386fb5dfb"
+      },
+      "after": {
+        "byte_count": 25325,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-semantic.mjs",
+        "relative_path": "src/web-owned-semantic.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-semantic.mjs",
+        "sha256": "7affcb7766b5c51d5dc4909fd66fd018f7c503b2dff1777a64e241ded95e3f18"
+      },
+      "reason": "Preserve delivered semantic uncertainty as a fsync-retained attempt; enforce verified participant barrier across Agent threads, restart and already-admitted preparations. No fabricated terminal settlement, redelivery or peer quiescence."
+    }
+  ],
+  "additions": [],
+  "review_ref": "../codex-app-server-wrapper/docs/SEMANTIC-DELIVERY-RECOVERY-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/SEMANTIC-DELIVERY-RECOVERY-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

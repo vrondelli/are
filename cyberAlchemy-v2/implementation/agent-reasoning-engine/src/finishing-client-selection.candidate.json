@@ -1,0 +1,20 @@
+{
+  "schema_version": "are.finishing-client-selection/v1",
+  "decision_id": "stock-codex",
+  "selection_scope": "first-local-release-client-target",
+  "selected_client": "are-owned-controlled-client",
+  "user_answer": "ARE-owned controlled client first; stock Desktop remains a separately qualified integration",
+  "decision_record_ref": "repo:development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#codex-release-target-decision-2026-10-08",
+  "candidate_profile": {
+    "source_ref": "are:packages/codex-app-server-wrapper/profiles/repository-codex-0162.candidate.json",
+    "sha256": "6e005fdfc344a086ce60fe78f0e5430358304ed15835799305337e66009bbb4d",
+    "profile_id": "are-owned-codex-0162-candidate",
+    "observed_codex_version": "codex-cli 0.162.0-alpha.2"
+  },
+  "profile_posture": "construction-candidate-only",
+  "stock_desktop": "separately-qualified-integration",
+  "qualification": "unqualified",
+  "current_chat_control": false,
+  "authority_effect": "none",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions"
+}

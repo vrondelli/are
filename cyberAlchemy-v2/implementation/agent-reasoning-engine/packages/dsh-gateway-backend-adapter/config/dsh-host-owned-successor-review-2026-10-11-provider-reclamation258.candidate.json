@@ -1,0 +1,125 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "c37a01406b12f3922af47f7a894bf4e93ebcb8f71a1448c3a3f529810e626e47",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-provider-writer257",
+    "material_digest": "bf7698dd89aadd3b60aac28857e137287ad13146e8985b2ac6b20ec32fe38113"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-provider-reclamation258",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 8943,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "d6ca03657561f4c6aabb08c1334e92fae23fedf75dfb3e5877b14a72ca77adfe"
+      },
+      "after": {
+        "byte_count": 8983,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "62da81f1f7edb170ed499161c814981a9b723ab5b1d59452e3fa3e110c209f6b"
+      },
+      "reason": "Explicit completed-only owner-local reclamation, durable socket witness before readiness and cooperating writer exclusion; no automatic recovery, model calls or qualification."
+    },
+    {
+      "before": {
+        "byte_count": 32802,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "5158b6ab2d1966cef70f70fefd2f431f6bb5e9c2f6d6a3ca0cc8ba54f94c3ad3"
+      },
+      "after": {
+        "byte_count": 34770,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "7d8c6e3d0ded8a5e0477067ac3eb6557fe1ba45b178da1644cb90047829244d2"
+      },
+      "reason": "Explicit completed-only owner-local reclamation, durable socket witness before readiness and cooperating writer exclusion; no automatic recovery, model calls or qualification."
+    },
+    {
+      "before": {
+        "byte_count": 16632,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "a3e138366de1e3af7c511a5ebf674d2840d1aef56377ac3118ecd3ba12de27e2"
+      },
+      "after": {
+        "byte_count": 17549,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "923b208158cb742cec589b56e93be895afe150608746e364ed448e2bf75c8182"
+      },
+      "reason": "Explicit completed-only owner-local reclamation, durable socket witness before readiness and cooperating writer exclusion; no automatic recovery, model calls or qualification."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 3234,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-recovery-fence.mjs",
+        "relative_path": "src/provider-recovery-fence.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-recovery-fence.mjs",
+        "sha256": "710053e455df9eac90a0d64ca61dd3514d45ccf896017b26c5db80fdee515583"
+      },
+      "reason": "Private bounded retained evidence, exact writer/socket/parent witness and exclusive cooperating recovery fences; Linux source only, no operational action or security attestation."
+    },
+    {
+      "pin": {
+        "byte_count": 5626,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-socket-witness.mjs",
+        "relative_path": "src/provider-socket-witness.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-socket-witness.mjs",
+        "sha256": "115d6c1cd97c12c9dacf2c9601e5318ccfb918fefa4f41b4e2235150e122ab88"
+      },
+      "reason": "Private bounded retained evidence, exact writer/socket/parent witness and exclusive cooperating recovery fences; Linux source only, no operational action or security attestation."
+    },
+    {
+      "pin": {
+        "byte_count": 9054,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-reclamation.mjs",
+        "relative_path": "src/gateway-provider-reclamation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-reclamation.mjs",
+        "sha256": "60993c2883fe0eca2f6da4907f6809da4127a663bbf04e4d827ab25f06cfd557"
+      },
+      "reason": "Private bounded retained evidence, exact writer/socket/parent witness and exclusive cooperating recovery fences; Linux source only, no operational action or security attestation."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/PROVIDER-RECLAMATION-2026-10-11.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/PROVIDER-RECLAMATION-2026-10-11.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

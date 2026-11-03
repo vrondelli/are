@@ -1,0 +1,31 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+
+import {createAnthropicNativeModelTransport, createGoogleNativeModelTransport, createOpenAINativeModelTransport,createOpenAIInferenceTransport} from "../native-provider-transports.mjs";
+import {runProviderConformance} from "../provider-conformance.mjs";
+
+test("native provider SDK adapters normalize output and cache telemetry", async () => {
+  const output = '{"schema_version":"fixture/v1"}';
+  const transports = [
+    createOpenAINativeModelTransport({model: "openai-fixture", client: {responses: {create: async () => ({id: "o", output_text: output, usage: {input_tokens: 10, output_tokens: 4, input_tokens_details: {cached_tokens: 3}}})}}}),
+    createAnthropicNativeModelTransport({model: "anthropic-fixture", client: {messages: {create: async () => ({id: "a", content: [{type: "text", text: output}], usage: {input_tokens: 10, output_tokens: 4, cache_read_input_tokens: 3, cache_creation_input_tokens: 1}})}}}),
+    createGoogleNativeModelTransport({model: "google-fixture", client: {models: {generateContent: async () => ({responseId: "g", text: output, usageMetadata: {promptTokenCount: 10, candidatesTokenCount: 4, cachedContentTokenCount: 3}})}}}),
+  ];
+  const matrix = await runProviderConformance({transports, prompt: "fixture", expected_final_bytes: output});
+  assert.equal(matrix.status, "PASS_BOUNDED", JSON.stringify(matrix));
+  assert.equal(matrix.checks.length, 3);
+  assert.deepEqual(matrix.checks.map((entry) => entry.receipt.usage.cache_read_tokens), [3, 3, 3]);
+  assert.equal(matrix.live_calls_authorized, false);
+});
+
+test("provider conformance blocks unavailable adapters without fallback", async () => {
+  const matrix = await runProviderConformance({transports: [{transport_id: "broken", async generate() { throw new Error("offline"); }}], prompt: "fixture", expected_final_bytes: "expected"});
+  assert.equal(matrix.status, "BLOCK");
+  assert.deepEqual(matrix.reason_codes, ["provider.conformance-transport-failed"]);
+});
+
+function controlledClient(respond){const calls=[];return {calls,client:{withOptions:options=>({maxRetries:options.maxRetries,timeout:options.timeout,baseURL:'https://api.openai.com/v1',responses:{create:async(body,controls)=>{calls.push({body,controls,options});return respond(body,controls);}},embeddings:{create:async(body,controls)=>{calls.push({body,controls,options});return {model:'text-embedding-3-small',data:[{index:0,embedding:Array(1536).fill(0)}],usage:{prompt_tokens:7,total_tokens:7}};}}})}};}
+test('selected inference enforces actual retry0, abort, strict output, storefalse and tools-off controls',async()=>{const fixture=controlledClient(async()=>({id:'r',model:'gpt-6-luna',status:'completed',output_text:'{"ready":true}',usage:{input_tokens:10,output_tokens:5,input_tokens_details:{cached_tokens:7},output_tokens_details:{reasoning_tokens:3}}}));const transport=createOpenAIInferenceTransport({client:fixture.client});const signal=new AbortController().signal;const result=await transport.invoke({operation:'text.structured',prompt:'input',result_schema:{type:'object',properties:{ready:{type:'boolean'}},required:['ready'],additionalProperties:false},signal});assert.equal(result.kind,'candidate');assert.equal(result.usage.input_tokens,10);assert.equal(result.usage.output_tokens,5);assert.equal(fixture.calls[0].controls.signal,signal);assert.equal(fixture.calls[0].controls.maxRetries,0);assert.equal(fixture.calls[0].options.maxRetries,0);assert.equal(fixture.calls[0].body.text.format.strict,true);assert.equal(fixture.calls[0].body.store,false);assert.deepEqual(fixture.calls[0].body.tools,[]);await assert.rejects(()=>transport.invoke({operation:'text.generate',prompt:'input',signal,tools:[{type:'function'}]}),/CAPABILITY_UNSUPPORTED/);await assert.rejects(()=>transport.invoke({operation:'text.generate',prompt:'input',signal,store:true}),/CAPABILITY_UNSUPPORTED/);assert.equal(fixture.calls.length,1);});
+test('missing retry/abort enforcement or wrong target rejects; status error does not secretly retry',async()=>{assert.throws(()=>createOpenAIInferenceTransport({client:{responses:{create:async()=>{}}}}),/CONTROLS_REQUIRED/);assert.throws(()=>createOpenAIInferenceTransport({client:{withOptions:()=>({maxRetries:2,timeout:30000,baseURL:'https://api.openai.com/v1',responses:{create(){}},embeddings:{create(){}}})}}),/CONTROLS_REQUIRED/);const fixture=controlledClient(async()=>{const e=new Error('do not reveal credentials');e.status=429;throw e;});const transport=createOpenAIInferenceTransport({client:fixture.client});const result=await transport.invoke({operation:'text.generate',prompt:'input',signal:new AbortController().signal});assert.equal(result.kind,'unavailable');assert.equal(fixture.calls.length,1);assert.equal(JSON.stringify(result).includes('credentials'),false);});
+test('cancellation after awaited SDK call stays unknown; separate embedding usage is not double counted',async()=>{const controller=new AbortController();const fixture=controlledClient(async()=>{await Promise.resolve();controller.abort();return {status:'completed',output_text:'late'};});const transport=createOpenAIInferenceTransport({client:fixture.client});assert.equal((await transport.invoke({operation:'text.generate',prompt:'input',signal:controller.signal})).kind,'unknown');const embedded=await transport.invoke({operation:'vector.embed',prompt:'input',signal:new AbortController().signal});assert.equal(embedded.vector.length,1536);assert.equal(embedded.usage.input_tokens,7);assert.equal(embedded.usage.output_tokens,0);assert.equal(fixture.calls[1].body.dimensions,1536);assert.equal(fixture.calls[1].body.encoding_format,'float');});
+test('nullable or impossible overlapping usage never becomes inferred zero',async()=>{const fixture=controlledClient(async()=>({status:'completed',output_text:'text',usage:{input_tokens:null,output_tokens:4,input_tokens_details:{cached_tokens:100},output_tokens_details:{reasoning_tokens:9}}}));const result=await createOpenAIInferenceTransport({client:fixture.client}).invoke({operation:'text.generate',prompt:'input',signal:new AbortController().signal});assert.equal(result.usage.input_tokens,null);assert.equal(result.usage.cache_read_tokens,null);assert.equal(result.usage.reasoning_tokens,null);assert.equal(result.usage.output_tokens,4);});

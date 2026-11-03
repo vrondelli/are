@@ -1,0 +1,135 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "8aab964a724789f5512c1c4feb366969b4a23b7eb4f7a050812eef0a797d197e",
+    "manifest_id": "dsh-web-host-owned-finishing379-07-2026-10-14",
+    "material_digest": "bda5cde1cd213f0289a75a9226dc0bf43a92dc33a3afb902aee7db7db4916685"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-evolution-selection385b-qualification-2026-10-15",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 5257,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "test/fixtures/packaged-web-host.mjs",
+        "relative_path": "test/fixtures/packaged-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:test/fixtures/packaged-web-host.mjs",
+        "sha256": "05b7113e700c210c5d66cf6368a5a691f6d19e5c55d6ee7580e21183ffcc592e"
+      },
+      "after": {
+        "selector": "adapter:test/fixtures/packaged-web-host.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/fixtures/packaged-web-host.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/fixtures/packaged-web-host.mjs",
+        "byte_count": 5351,
+        "sha256": "4f6be95bcfc45938aa600f2e834a7674d95f70ef1408e981e512bf83b1be290b"
+      },
+      "reason": "Retain inherited380 fixture changes and connect the existing packaged fixture to reviewed runtime384 through explicit test selector385; no Host launch or default change."
+    },
+    {
+      "before": {
+        "byte_count": 53018,
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/evolution-runtime/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/evolution-runtime/index.mjs",
+        "sha256": "6b39364eb03a33568a59277ce9556414f43fc7b595a335ae577f36bafd677745"
+      },
+      "after": {
+        "selector": "are:packages/evolution-runtime/index.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/evolution-runtime/index.mjs",
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "index.mjs",
+        "byte_count": 53204,
+        "sha256": "1ad4bb71149932ca6651b06afbc75a7cff0efd98ce64aee1170f030c8bf376c5"
+      },
+      "reason": "Approved Evolution source-only selection383: preserve immutable definitions/protocol; explicit owner/root/cycle selection reaches the existing evidence/kernel owners. Exact manually selected source delta, not automatic pin refresh."
+    },
+    {
+      "before": {
+        "byte_count": 65806,
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/evolution-runtime/src/durable-kernel-v1.mjs",
+        "relative_path": "src/durable-kernel-v1.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/evolution-runtime/src/durable-kernel-v1.mjs",
+        "sha256": "9b58dbf6d1825ce986144889562280add871a0957fcd9ac271f4b38523804112"
+      },
+      "after": {
+        "selector": "are:packages/evolution-runtime/src/durable-kernel-v1.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/evolution-runtime/src/durable-kernel-v1.mjs",
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/durable-kernel-v1.mjs",
+        "byte_count": 67615,
+        "sha256": "1d84c3b9a044e16f7ffd15e91c49b3fbc8c48ba677f94dca354dc61b4c60bdd7"
+      },
+      "reason": "Approved Evolution source-only selection383: preserve immutable definitions/protocol; explicit owner/root/cycle selection reaches the existing evidence/kernel owners. Exact manually selected source delta, not automatic pin refresh."
+    },
+    {
+      "before": {
+        "byte_count": 37822,
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/evolution-runtime/src/interaction-coordinator-binding-v1.mjs",
+        "relative_path": "src/interaction-coordinator-binding-v1.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/evolution-runtime/src/interaction-coordinator-binding-v1.mjs",
+        "sha256": "866065bcb152517ca81b8c91182e85a414cd25e8807b69ab0b816dc75c55f8d0"
+      },
+      "after": {
+        "selector": "are:packages/evolution-runtime/src/interaction-coordinator-binding-v1.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/evolution-runtime/src/interaction-coordinator-binding-v1.mjs",
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/interaction-coordinator-binding-v1.mjs",
+        "byte_count": 40126,
+        "sha256": "4fdfb6261bc5f680ddfd98c6570635c9c51fe2224adf6e8645b6124b4aff3622"
+      },
+      "reason": "Approved Evolution source-only selection383: preserve immutable definitions/protocol; explicit owner/root/cycle selection reaches the existing evidence/kernel owners. Exact manually selected source delta, not automatic pin refresh."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/evolution-runtime/src/operational-selection-v1.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/evolution-runtime/src/operational-selection-v1.mjs",
+        "package_name": "@cyberalchemy/evolution-runtime",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/operational-selection-v1.mjs",
+        "byte_count": 6653,
+        "sha256": "33044add1943a4f3a7027dd3e2a0a3ef243f54ee2f04426554cc272b0dcf4a26"
+      },
+      "reason": "Literal dependency of the approved explicit operational-selection owner; include its exact source/profile bytes, without enabling the profile or candidates."
+    },
+    {
+      "pin": {
+        "selector": "adapter:test/fixtures/source-successor-selection.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/fixtures/source-successor-selection.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/fixtures/source-successor-selection.mjs",
+        "byte_count": 3281,
+        "sha256": "cb8f616578cb6fa5b3e8ed4557616420784372300f81b19412fe3b8e5eb232d5"
+      },
+      "reason": "Qualification-only test input owner for graph/offline/packaged fixtures; named immutable parent/review inputs, no environment discovery or runtime start."
+    }
+  ],
+  "review_ref": "development/agent-reasoning-engine/planning/ARE-DSH-ACCEPTANCE-CONSUMERS-2026-10-15.md",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-DSH-ACCEPTANCE-CONSUMERS-2026-10-15.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

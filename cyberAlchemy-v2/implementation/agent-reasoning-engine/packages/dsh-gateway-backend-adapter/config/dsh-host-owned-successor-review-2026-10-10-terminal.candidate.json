@@ -1,0 +1,262 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "2c0062d7ae31a8e0bd94f8ea9dcff2050dc590ad5a5205ad102e705d3603c895",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-06-owned-recovery110",
+    "material_digest": "060fcc7757456656566a1b1622a2d51fac85d5297ca0e6f772f3748dafb7f14f"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-terminal196",
+  "replacements": [
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/diagnostics.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/diagnostics.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/diagnostics.mjs",
+        "byte_count": 1254,
+        "sha256": "fd975bc2fec1914039f66f118d113282194dd1ffc0b62e8f506177db0a732af2"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/diagnostics.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/diagnostics.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/diagnostics.mjs",
+        "byte_count": 1358,
+        "sha256": "406f9105197714a91ffdcb7cba713f2d8195353cfff96400b1103ef64bdf523c"
+      },
+      "reason": "Shared content-free hosted read failure classification; imports the explicitly added pure read-diagnostic source. No model retry or host effect."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/windows-client-host.mjs",
+        "byte_count": 110891,
+        "sha256": "94910b0add79e09b4d4287bd368bc902020a232e298354659781047f988ce0e6"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/windows-client-host.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/windows-client-host.mjs",
+        "byte_count": 113628,
+        "sha256": "19870fb4b91dbf80fe0dae1864ffe85b7abe0d6f13b105fae0093ef8b50943c0"
+      },
+      "reason": "Exact current Host: correlated pending HTTP replies, verified feedback policy, read-only terminal recovery proof and typed read diagnostics; source consumers reviewed, no ID-only fallback or authentication claim. Removes duplicate notification-only question/form retirement; the exact RPC handler AbortSignal is the sole native lifecycle owner. Existing CLI wires all three brokers to it; production RPC/Host wrong-typed-resolution regression reproduced before this repair."
+    },
+    {
+      "before": {
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "byte_count": 25342,
+        "sha256": "05d945fa7c6c9e20c6644209bd805d1cfc052eb347ee42f86be7630babc00df6"
+      },
+      "after": {
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "byte_count": 26071,
+        "sha256": "1fc00dfd4be46c1a8f5d0435bf570354d502ea1cd529ada7559ef6d0d045e337"
+      },
+      "reason": "Explicit receipt-bound packaged launch selector; retains arbitrary-manifest refusal and complete existing native graph/ownership checks. No automatic launch or authority."
+    },
+    {
+      "before": {
+        "selector": "adapter:test/web-host-cli.test.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/web-host-cli.test.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/web-host-cli.test.mjs",
+        "byte_count": 37891,
+        "sha256": "9eb625a4c0e794f3a8950efbddfb50a249313e93d1321e487f25fa69e3de6043"
+      },
+      "after": {
+        "selector": "adapter:test/web-host-cli.test.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/web-host-cli.test.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/web-host-cli.test.mjs",
+        "byte_count": 38480,
+        "sha256": "70260957d4969bbbcabeec42dbd48ab187671bc6523de8269ae6301b0978c703"
+      },
+      "reason": "Current production receipt-bound native lifecycle/restart/Observe35/full-plan or gateway-loss qualification test; no live default or activation change."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/rpc-client.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/rpc-client.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/rpc-client.mjs",
+        "byte_count": 22067,
+        "sha256": "3b719a700bf0265b77c135b52958985fcd1444854bbdcf686644714b036d366d"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/rpc-client.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/rpc-client.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/rpc-client.mjs",
+        "byte_count": 25383,
+        "sha256": "919b14cd7471fd899724325a996084f4d01823c95791db5feccd940ecedd2f43"
+      },
+      "reason": "Native resolved request retirement: exact typed request ID and thread, abort before notification publication, no late response; capacity remains charged until an uncooperative handler settles. Six transport/broker resolution cases pass; no authentication, authority or model-call claim. Terminal queue ingress is fenced after failure/close and asynchronous continuity retirement; owned teardown runs once even after prior failure, preserves cleanup errors and waits for bounded stdio child reaping. Nineteen regressions include one real disposable Node worker, not native Codex/model prompt proof."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/client/read-diagnostic.js",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/client/read-diagnostic.js",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "client/read-diagnostic.js",
+        "byte_count": 3827,
+        "sha256": "108062f10b121f9ac90bd3c0ada984cedf2cc0efa99283db840aaafcf1beaa68"
+      },
+      "reason": "Required static re-export target of diagnostics.mjs; pure closed allowlists and content-free failure labels, no further imports or effects."
+    },
+    {
+      "pin": {
+        "selector": "adapter:src/packaged-graph-selection.mjs",
+        "resolution": "adapter-relative",
+        "reference": "src/packaged-graph-selection.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "src/packaged-graph-selection.mjs",
+        "byte_count": 6647,
+        "sha256": "c4418564def19a5fa2f0b6e3b010e43a1e32c67e809e1d1ea5a26848484e9e52"
+      },
+      "reason": "Bounded regular-file graph and provenance resolver; independently reconstructs the explicit reviewed successor from packaged parent/review bytes. No download or qualification."
+    },
+    {
+      "pin": {
+        "selector": "adapter:scripts/prepare-graph-successor.mjs",
+        "resolution": "adapter-relative",
+        "reference": "scripts/prepare-graph-successor.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "scripts/prepare-graph-successor.mjs",
+        "byte_count": 7848,
+        "sha256": "c7790bb0570b1a533c017ea60e29e5aba2708926633afd1a5ecfa7c780379acd"
+      },
+      "reason": "Required pure derivation import of the packaged resolver; exact prior reviewed constructor source, with strict ancestry and delta contracts."
+    },
+    {
+      "pin": {
+        "selector": "adapter:test/web-host-cli-gateway-loss.test.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/web-host-cli-gateway-loss.test.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/web-host-cli-gateway-loss.test.mjs",
+        "byte_count": 5630,
+        "sha256": "2973e2d65827360bb699637ccf7a5104f607ee183ec5ced4f1b4562b16590572"
+      },
+      "reason": "Required offline extraction and exact graph receipt test fixture; test-local cache/cleanup and bounded owner process stop, not a live runtime manager."
+    },
+    {
+      "pin": {
+        "selector": "adapter:test/fixtures/packaged-web-host.mjs",
+        "resolution": "adapter-relative",
+        "reference": "test/fixtures/packaged-web-host.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "test/fixtures/packaged-web-host.mjs",
+        "byte_count": 5248,
+        "sha256": "4bd2f4cce3c64f7b1736102c5817e42407e0578046a2d615ff20755aff3d051c"
+      },
+      "reason": "Current test-only fixture explicitly selects terminal196 review; copied production lifecycle and all original finishing choices retained. Ancestor and prior194 review unchanged; no automatic runtime/default selection."
+    },
+    {
+      "pin": {
+        "selector": "are:apps/desktop-companion/scripts/package-dsh-runtime.mjs",
+        "resolution": "are-relative",
+        "reference": "apps/desktop-companion/scripts/package-dsh-runtime.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "apps/desktop-companion/scripts/package-dsh-runtime.mjs",
+        "byte_count": 10226,
+        "sha256": "5597a286ab7fb7e37960690fb07277898c32eb8c8a77fd02848b8a34f1350981"
+      },
+      "reason": "Required static import of the exact disposable package fixture; current independent source closure/materialization/finishing supplement or strict copied dependency verification. No installer, GUI, download or live effect."
+    },
+    {
+      "pin": {
+        "selector": "are:apps/desktop-companion/scripts/package-finishing-evidence.mjs",
+        "resolution": "are-relative",
+        "reference": "apps/desktop-companion/scripts/package-finishing-evidence.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "apps/desktop-companion/scripts/package-finishing-evidence.mjs",
+        "byte_count": 5917,
+        "sha256": "aa2a9a04b293fb3f766d5d570388a17136f2e4b44a839be4eb0fbe2aa921df88"
+      },
+      "reason": "Required static import of the exact disposable package fixture; current independent source closure/materialization/finishing supplement or strict copied dependency verification. No installer, GUI, download or live effect."
+    },
+    {
+      "pin": {
+        "selector": "are:src/distribution.mjs",
+        "resolution": "are-relative",
+        "reference": "src/distribution.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/distribution.mjs",
+        "byte_count": 2742,
+        "sha256": "16c6ccb4ee540fdc67f92fc20b1c6428840cf6984827656fc44cb96c861dda55"
+      },
+      "reason": "Required static import of the exact disposable package fixture; current independent source closure/materialization/finishing supplement or strict copied dependency verification. No installer, GUI, download or live effect."
+    },
+    {
+      "pin": {
+        "selector": "are:src/product.mjs",
+        "resolution": "are-relative",
+        "reference": "src/product.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/product.mjs",
+        "byte_count": 31623,
+        "sha256": "eaa0da10957d79d30c10582ccae60c9ebc93343f25dfe6b5e3135c3a5577bae4"
+      },
+      "reason": "Required static import of the exact disposable package fixture; current independent source closure/materialization/finishing supplement or strict copied dependency verification. No installer, GUI, download or live effect."
+    },
+    {
+      "pin": {
+        "selector": "are:src/finishing-baseline.mjs",
+        "resolution": "are-relative",
+        "reference": "src/finishing-baseline.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "src/finishing-baseline.mjs",
+        "byte_count": 32001,
+        "sha256": "670427f889c1c75061c4e8c7d262625dd250d21092a0d2d4853e4521299f1429"
+      },
+      "reason": "Required exact import of finishing supplemental evidence; bounded 40-source/35-obligation/11-decision inspection remains candidate-only, with unchanged canonical frozen plan/choices."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/evidence/TERMINAL-RPC-RECOVERY-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/evidence/TERMINAL-RPC-RECOVERY-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

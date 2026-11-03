@@ -1,0 +1,180 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "c1eb1698970cf91a6d07a9d984bd79d183a62b043ed5a35c91f58715c5fe9239",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-provider-durability251",
+    "material_digest": "a70dd854262a2e4f760c43a5a0b499a802f361ade15ad73831bd66b7747ee75c"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-managed-provider252",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 31147,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "2c6278ca3ab707684b309e8c4ada3160b6db2bb5c43bd881ea7a34eebf527a92"
+      },
+      "after": {
+        "byte_count": 31365,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "e46300b9e265aed84185716c84e3ab1ad022bc2bfa333b46a79bca3ada3dd1d3"
+      },
+      "reason": "Explicit managed provider lifetime252 uses owner-supplied scoped handlers, durable startup before children, unavailable event supervision, guarded readiness, consumer-first nested cleanup and private unqualified observation; no interpreter loader or live activation."
+    },
+    {
+      "before": {
+        "byte_count": 8786,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "5cc44aee25b9bf5ad00bedaf3fb4b6deffad63f477053d0cd30b4c51a7ee7ee3"
+      },
+      "after": {
+        "byte_count": 8903,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "7ed31d2d2e9498a848afd093ac88785bca9d301816495570b4293bd7778c3c7b"
+      },
+      "reason": "Explicit managed provider lifetime252 uses owner-supplied scoped handlers, durable startup before children, unavailable event supervision, guarded readiness, consumer-first nested cleanup and private unqualified observation; no interpreter loader or live activation."
+    }
+  ],
+  "additions": [
+  {
+    "pin": {
+      "byte_count": 2989,
+      "package_name": "@cyberalchemy/agent-reasoning-engine",
+      "package_version": "0.10.0-rc.1",
+      "reference": "src/hook-callback-bridge.mjs",
+      "relative_path": "src/hook-callback-bridge.mjs",
+      "resolution": "are-relative",
+      "selector": "are:src/hook-callback-bridge.mjs",
+      "sha256": "5f9e29085241bcb94b075e6e2f5a706d1b34e4b8f97fbe77cb07d5a5436ee988"
+    },
+    "reason": "Explicit transitive hook dependency of the newly selected managed-session launcher; preserve inspected existing bytes, no source modification or live hook activation."
+  },
+  {
+    "pin": {
+      "byte_count": 9233,
+      "package_name": "@cyberalchemy/agent-reasoning-engine",
+      "package_version": "0.10.0-rc.1",
+      "reference": "src/hook-event-session.mjs",
+      "relative_path": "src/hook-event-session.mjs",
+      "resolution": "are-relative",
+      "selector": "are:src/hook-event-session.mjs",
+      "sha256": "5af4d7a92568f8e8e0d0d73dfaa0882dd51cc5efda90d13e1dee006d527139d3"
+    },
+    "reason": "Explicit transitive hook dependency of the newly selected managed-session launcher; preserve inspected existing bytes, no source modification or live hook activation."
+  },
+  {
+    "pin": {
+      "byte_count": 4879,
+      "package_name": "@cyberalchemy/agent-reasoning-engine",
+      "package_version": "0.10.0-rc.1",
+      "reference": "src/prompt-hook.mjs",
+      "relative_path": "src/prompt-hook.mjs",
+      "resolution": "are-relative",
+      "selector": "are:src/prompt-hook.mjs",
+      "sha256": "bc7e7d903fb59e6c15fb34f646c8a778a24834709b9efcb5c599e85b7258715b"
+    },
+    "reason": "Explicit transitive hook dependency of the newly selected managed-session launcher; preserve inspected existing bytes, no source modification or live hook activation."
+  },
+  {
+    "pin": {
+      "byte_count": 2473,
+      "package_name": "@cyberalchemy/codex-app-server-wrapper",
+      "package_version": "0.1.0-candidate",
+      "reference": "packages/codex-app-server-wrapper/src/managed-learning-selection.mjs",
+      "relative_path": "src/managed-learning-selection.mjs",
+      "resolution": "are-relative",
+      "selector": "are:packages/codex-app-server-wrapper/src/managed-learning-selection.mjs",
+      "sha256": "588329097f54d75bef1746259df6e254c09f4401bd6794463b99065edecdb61a"
+    },
+    "reason": "Explicit inherited static dependency of the newly selected managed-session launcher; retain exact existing source bytes and identities, no source modification or implicit dependency discovery."
+  },
+  {
+    "pin": {
+      "byte_count": 5959,
+      "package_name": "@cyberalchemy/codex-app-server-wrapper",
+      "package_version": "0.1.0-candidate",
+      "reference": "packages/codex-app-server-wrapper/src/managed-plan-context.mjs",
+      "relative_path": "src/managed-plan-context.mjs",
+      "resolution": "are-relative",
+      "selector": "are:packages/codex-app-server-wrapper/src/managed-plan-context.mjs",
+      "sha256": "633513c4db965acbe812738f9c5f52deee067c7cd4de6ecff964e7035f2a0f72"
+    },
+    "reason": "Explicit inherited static dependency of the newly selected managed-session launcher; retain exact existing source bytes and identities, no source modification or implicit dependency discovery."
+  },
+  {
+    "pin": {
+      "byte_count": 12697,
+      "package_name": "@cyberalchemy/codex-app-server-wrapper",
+      "package_version": "0.1.0-candidate",
+      "reference": "packages/codex-app-server-wrapper/src/model-wire-guard.mjs",
+      "relative_path": "src/model-wire-guard.mjs",
+      "resolution": "are-relative",
+      "selector": "are:packages/codex-app-server-wrapper/src/model-wire-guard.mjs",
+      "sha256": "083cf77af29545fd5e77d7aa880d522c0c4a18252eeed173080a301f249044ab"
+    },
+    "reason": "Explicit inherited static dependency of the newly selected managed-session launcher; retain exact existing source bytes and identities, no source modification or implicit dependency discovery."
+  },
+  {
+    "pin": {
+      "byte_count": 7519,
+      "package_name": "@cyberalchemy/agent-reasoning-engine",
+      "package_version": "0.10.0-rc.1",
+      "reference": "src/hosted-hook-control.mjs",
+      "relative_path": "src/hosted-hook-control.mjs",
+      "resolution": "are-relative",
+      "selector": "are:src/hosted-hook-control.mjs",
+      "sha256": "10401fa6aa2af3c8624f632a632cbf5a37ce212f0fc9f9cdc20acbeeac6c54af"
+    },
+    "reason": "Explicit inherited static dependency of the newly selected managed-session launcher; retain exact existing source bytes and identities, no source modification or implicit dependency discovery."
+  },
+    {
+      "pin": {
+        "byte_count": 52821,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "b164193361b189b2c5fb17d988fc0fefb8614c3b902229a2880b277fdd9773c8"
+      },
+      "reason": "Pin the previously unselected managed-session launcher as an explicit source addition; parent251 has no launcher pin. It owns explicit provider startup, guarded child readiness, unavailability supervision and consumer-first cleanup."
+    },
+    {
+      "pin": {
+        "byte_count": 6220,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "relative_path": "src/managed-provider-lifetime.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "sha256": "5eedd38e10b1b449379eaca7e532dd08b0bc7078dc4c40e096687684f7fd56ce"
+      },
+      "reason": "Explicit managed Host lifetime owner uses same provider service with fixed private journal/socket within selected state and a caller-supplied binding identity; no automatic takeover, polling, module/model loading or semantic readiness claim."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/MANAGED-PROVIDER-LIFETIME-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/MANAGED-PROVIDER-LIFETIME-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

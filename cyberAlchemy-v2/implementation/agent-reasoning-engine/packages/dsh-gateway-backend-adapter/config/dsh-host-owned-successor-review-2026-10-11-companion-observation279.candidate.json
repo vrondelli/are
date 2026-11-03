@@ -1,0 +1,214 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "b50a9b73226763518dd67b3e7e9f0632bf1af8628d3286659daf963c53e11808",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-companion-lifecycle278",
+    "material_digest": "2facf9f9a23790fd052b1b06dbd9d3460ef1f283b2b7d2def5b141c7406d8892"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-companion-observation279",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 5852,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "relative_path": "src/managed-companion-lifecycle.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "sha256": "3b755111199295eb0500d4b3b392a987cdfa941bf3b6040c2bc0bf523f0d476a"
+      },
+      "after": {
+        "byte_count": 6935,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "relative_path": "src/managed-companion-lifecycle.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-companion-lifecycle.mjs",
+        "sha256": "4e2c26a0c8887c37b2ebd28e5708c148b0b4be849e40235d243be8e7e9696114"
+      },
+      "reason": "Read-only closed managed Companion lifecycle facts through existing owning-host IPC/observer and adapter projection; backend-bound, no new endpoint/writer/probe/activation/native acceptance claim."
+    },
+    {
+      "before": {
+        "byte_count": 8928,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-lifetime-observation.mjs",
+        "relative_path": "src/provider-lifetime-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-lifetime-observation.mjs",
+        "sha256": "90a1a11c3da459d1485756bdc4eb912ef8a2bce1b58ae2f7d6da7cd88b537ed2"
+      },
+      "after": {
+        "byte_count": 10615,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-lifetime-observation.mjs",
+        "relative_path": "src/provider-lifetime-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-lifetime-observation.mjs",
+        "sha256": "8bcf9385fd2ac8ce71ebe61a4cd1fbd78555ec81e8f39210aa9bee0e6c495161"
+      },
+      "reason": "Read-only closed managed Companion lifecycle facts through existing owning-host IPC/observer and adapter projection; backend-bound, no new endpoint/writer/probe/activation/native acceptance claim."
+    },
+    {
+      "before": {
+        "byte_count": 215123,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "relative_path": "src/gateway.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "sha256": "7ac2d2308d25ee9cc40a25fc3dc538ebc7224be8229048870e2e6dfe7a38a2eb"
+      },
+      "after": {
+        "byte_count": 216147,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "relative_path": "src/gateway.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "sha256": "63b6953861aa386179f26951ba205804bda7f1979bcadd9494cda0b9ea52c24e"
+      },
+      "reason": "Read-only closed managed Companion lifecycle facts through existing owning-host IPC/observer and adapter projection; backend-bound, no new endpoint/writer/probe/activation/native acceptance claim."
+    },
+    {
+      "before": {
+        "byte_count": 13443,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/adapter-observation.mjs",
+        "relative_path": "src/adapter-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/adapter-observation.mjs",
+        "sha256": "94960403fb1cffeec98cb72351759d0cc5673e62fede2796f097e787d6c8d7f5"
+      },
+      "after": {
+        "byte_count": 14045,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/adapter-observation.mjs",
+        "relative_path": "src/adapter-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/adapter-observation.mjs",
+        "sha256": "4120d291cc247d3e62477a4ec33e4958a07083f8589e3b6eb598e1bf84026250"
+      },
+      "reason": "Read-only closed managed Companion lifecycle facts through existing owning-host IPC/observer and adapter projection; backend-bound, no new endpoint/writer/probe/activation/native acceptance claim."
+    },
+    {
+      "before": {
+        "byte_count": 57364,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "bc648b7bd466be75752f1e9f942175727971c2737050cbf31dca56841658f346"
+      },
+      "after": {
+        "byte_count": 57579,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "2d86016073f8ab768c567afd686823812ce8b391b9a7ddb584446913b940f767"
+      },
+      "reason": "Read-only closed managed Companion lifecycle facts through existing owning-host IPC/observer and adapter projection; backend-bound, no new endpoint/writer/probe/activation/native acceptance claim."
+    },
+    {
+      "before": {
+        "byte_count": 32788,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "relative_path": "bin/are-codex-gateway.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "sha256": "afa54bbd28f22c0b93a8b4d4bd6f4aabdacbb6d2808f5245ba583343df45e137"
+      },
+      "after": {
+        "byte_count": 32835,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "relative_path": "bin/are-codex-gateway.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "sha256": "badc86d004af184c11e59a0dd41c922b983c5e966848655b04cd4fc995e552cd"
+      },
+      "reason": "Read-only closed managed Companion lifecycle facts through existing owning-host IPC/observer and adapter projection; backend-bound, no new endpoint/writer/probe/activation/native acceptance claim."
+    },
+    {
+      "before": {
+        "byte_count": 18918,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-adapter-observation.mjs",
+        "relative_path": "src/web-adapter-observation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-adapter-observation.mjs",
+        "sha256": "938b5cf3d2ee26ca3ce4f2e52d93b3c6ee5bdd4ab5413b14e9d294957f4d0252"
+      },
+      "after": {
+        "byte_count": 19385,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-adapter-observation.mjs",
+        "relative_path": "src/web-adapter-observation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-adapter-observation.mjs",
+        "sha256": "b8a9e08fcb43e23857fcab5eb5d264c56c5cd4d6cbb3106fc9e38f60c5809ad8"
+      },
+      "reason": "Read-only closed managed Companion lifecycle facts through existing owning-host IPC/observer and adapter projection; backend-bound, no new endpoint/writer/probe/activation/native acceptance claim."
+    },
+    {
+      "before": {
+        "byte_count": 33564,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "aee38a933fb88481c228f8b40073df2ac466d4e0b2203a19d629bef03922a52e"
+      },
+      "after": {
+        "byte_count": 33823,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "d5488a87f17141dcf81fd036f6f7dec278564da7097ff5d557b002c9ffd617b8"
+      },
+      "reason": "Read-only closed managed Companion lifecycle facts through existing owning-host IPC/observer and adapter projection; backend-bound, no new endpoint/writer/probe/activation/native acceptance claim."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 5496,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-companion-observation.mjs",
+        "relative_path": "src/managed-companion-observation.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-companion-observation.mjs",
+        "sha256": "e863b8f329d1d059d8e6fa30ca305ec8aeda299aa552b7fefe0e4a7a8c9c107d"
+      },
+      "reason": "Read-only closed managed Companion lifecycle facts through existing owning-host IPC/observer and adapter projection; backend-bound, no new endpoint/writer/probe/activation/native acceptance claim."
+    }
+  ],
+  "review_ref": "../../apps/desktop-companion/docs/MANAGED-COMPANION-OBSERVATION-2026-10-11.md",
+  "open_questions_ref": "repo:development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

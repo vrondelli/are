@@ -1,0 +1,4473 @@
+{
+  "schema_version": "minted-graph/v1",
+  "authority": "generated-semantic-read-model",
+  "project_id": "agent-reasoning-engine",
+  "language": {
+    "profile_digest": "db6dc85ecf7b3a203d4e5cf7c4e546a644b97fe4666e4e91617c0b080ce97f5b",
+    "kinds_digest": "bc800afdca36fa701a13ec611e7ee0ef928a4c8d259d48dfac2880a3cc8cbbc4",
+    "relationships_digest": "19790f73c6d1a401a37a1eeb90f1477fd53d388d2116102c414d9172893cb81f"
+  },
+  "source_set_digest": "5ef0abc61aed5581f14ff6b3f0e8968697d02a5ffe7693c0328fc9bab1434a37",
+  "nodes": [
+    {
+      "node_id": "agent-reasoning-engine.ApplyUpgradeDecision",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Atomically apply an exact controlled-local upgrade decision and restore its predecessor when the required canary fails.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-CONTROLLED-UPGRADE",
+          "CA2-ARE-RULE-CANARY-ROLLBACK",
+          "CA2-ARE-RULE-BENCHMARK-IS-NOT-AUTHORITY"
+        ],
+        "required_conditions": [
+          "decision digest verifies",
+          "current serving version equals predecessor",
+          "controlled-local activation is explicit",
+          "canary exists",
+          "failed canary triggers rollback"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.AuthoritySeparation",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Rule",
+      "intent": "Keep context selection, semantic judgment, validation, consensus, and receipts separate from owner authority and exact-effect permission.",
+      "body": {
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CAV2-D65",
+          "CAV2-D67",
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "required_conditions": [
+          "model output cannot appoint an owner",
+          "validation cannot promote a capability",
+          "semantic recommendation cannot authorize an effect",
+          "effect permission requires a separate exact gate",
+          "claim wording does not exceed evidence"
+        ],
+        "violation_behavior": "block and preserve residue",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.CacheAffinityProjection",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind exact stable request, reusable explicit reasoning-state, and volatile current-turn segments to byte, digest, and observability evidence.",
+      "body": {
+        "fields": [
+          {
+            "name": "projection_digest",
+            "type": "sha256",
+            "identity": true
+          },
+          {
+            "name": "exact_prefix_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "reusable_prefix_bytes",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "volatile_suffix_bytes",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "cache_hit_posture",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "observed_cached_input_tokens",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "observed_time_savings_ms",
+            "type": "number",
+            "identity": false
+          },
+          {
+            "name": "invalidation_reasons",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-CACHE-AFFINITY-PROJECTION"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.CapabilitySelection",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Return the nearest uniquely supported capability, visible ambiguity, no-match, or invalid result with exact profile and provenance digests.",
+      "body": {
+        "fields": [
+          {
+            "name": "selection_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "request_context_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "decision_profile_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "kind",
+            "type": "direct|gate|block",
+            "identity": false
+          },
+          {
+            "name": "capability_ref",
+            "type": "string|null",
+            "identity": false
+          },
+          {
+            "name": "route_id",
+            "type": "string|null",
+            "identity": false
+          },
+          {
+            "name": "reason_codes",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.CheckpointReasoningState",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Verify and flush one selected Reasoning State epoch before a model request, accepted effect, or automatic continuation boundary advances.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-RISK-ALIGNED-CHECKPOINT",
+          "CA2-ARE-RULE-CHECKPOINT-BEFORE-BOUNDARY"
+        ],
+        "required_conditions": [
+          "the epoch and selected event digests verify",
+          "the checkpoint kind is explicit",
+          "the subject digest binds the pending boundary",
+          "the sink append succeeds",
+          "the declared memory or fsync flush succeeds",
+          "the checkpoint grants no effect authority"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ReasoningStateCheckpoint"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.CommitEvolutionCommand",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Commit one validated command, its exact objects, ordered events and deterministic receipt through one immutable visibility marker.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-EVOLUTION-DURABLE-KERNEL",
+          "CA2-ARE-RULE-EVOLUTION-COMMIT-IS-VISIBILITY",
+          "CA2-ARE-RULE-EVOLUTION-SECRETS-REJECTED"
+        ],
+        "required_conditions": [
+          "exclusive writer lock",
+          "exact command and definition binding",
+          "idempotency check",
+          "current expected revision",
+          "recognized secret rejection",
+          "fsynced objects and ledger entries before commit marker",
+          "transactional disposable-index refresh after commit"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.EvolutionKernelCommit"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.CompletionFrontierBoundary",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Rule",
+      "intent": "Block automatic continuation or completion replay when the exact completed-turn frontier and after-completion checkpoint do not verify.",
+      "body": {
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-RULE-COMPLETION-FRONTIER-BEFORE-CONTINUATION"
+        ],
+        "required_conditions": [
+          "changed completion bytes under one frontier key block",
+          "replay performs zero semantic, continuation, effect, or successor calls",
+          "recovery never retries unacknowledged successor delivery",
+          "frontier reuse grants no effect authority"
+        ],
+        "violation_behavior": "block continuation or replay and preserve typed residue",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ConsequenceAssessment",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Classify proposed continuations by admissible cardinality, reversibility, hazards, authority implications, and required owner gates.",
+      "body": {
+        "fields": [
+          {
+            "name": "assessment_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "completion_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "admissible_option_ids",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "rejected_option_ids",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "consequence_reasons",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "owner_gate_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "protected_hazard_present",
+            "type": "boolean",
+            "identity": false
+          },
+          {
+            "name": "receipt_constraint_ids",
+            "type": "string[]",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CAV2-D65",
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContextAssembly",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Select and freeze only context that is relevant to the bounded request and its declared evidence obligations while recording exclusions and gaps.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CAV2-D65",
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "required_conditions": [
+          "request identity is fixed",
+          "selected sources carry provenance and digests",
+          "inclusions have an explicit relevance basis",
+          "exclusions and unresolved gaps remain visible",
+          "context epoch is immutable after freeze"
+        ],
+        "missing_context_behavior": "defer or escalate; never silently complete",
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ContextEnvelope"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContextBasisConstruction",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Construct one deterministic Necessary Context Basis only after routing, definition closure, and ontology selector locking succeed.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-CONTEXT-BASIS-CONSTRUCTION",
+          "CA2-ARE-RULE-BASIS-BEFORE-STRATEGY"
+        ],
+        "required_conditions": [
+          "the raw request and route decision are preserved",
+          "definition closure is complete and current",
+          "ontology selector lock is dependency closed and current",
+          "constraints exclusions authority posture requested-effect posture gaps and residue are explicit",
+          "basis digest is deterministic",
+          "route-owned strategy and work remain blocked until construction succeeds"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.NecessaryContextBasis"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContextBoundSemanticIntegrity",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Rule",
+      "intent": "Block semantic reduction when the Context Envelope binding, Problem Frame, entry gate, authority snapshot, freshness, claim ceiling, or selected Context Item digests do not agree exactly.",
+      "body": {
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-RULE-CONTEXT-BEFORE-JUDGMENT",
+          "CA2-CAP-POLICY-ARE-CONTEXT-BOUND-SEMANTIC-INTEGRITY"
+        ],
+        "required_conditions": [
+          "the context binding record digest verifies",
+          "the binding names the exact bound frame digest",
+          "the frame and binding name the same context epoch and envelope",
+          "the entry gate names the exact frame and context binding",
+          "the authority snapshot digest agrees with the entry gate",
+          "selected Context Item digests, freshness, and claim ceiling agree",
+          "legacy unbound receipt bytes remain unchanged"
+        ],
+        "violation_behavior": "return InvalidInput before semantic reduction",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContextEnvelope",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Freeze the included and excluded context, dependency identities, contradictions, gaps, freshness state, and claim ceiling for one reasoning run.",
+      "body": {
+        "fields": [
+          {
+            "name": "context_epoch_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "request_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "included_item_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "excluded_item_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "contradiction_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "gap_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "freshness_state",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "claim_ceiling",
+            "type": "string",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContextIntegrity",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Rule",
+      "intent": "Prevent context selection or compression from erasing load-bearing provenance, authority limits, contradictions, transformations, exclusions, or gaps.",
+      "body": {
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "required_conditions": [
+          "every included item resolves to its source",
+          "transformations remain explicit",
+          "authority posture is preserved",
+          "contradictions are not smoothed away",
+          "compression retains decision-critical distinctions"
+        ],
+        "failure_behavior": "mark context not evaluable and preserve causal residue",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContextItem",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Preserve one candidate context unit with relevance, provenance, authority, temporal, transformation, and digest metadata.",
+      "body": {
+        "fields": [
+          {
+            "name": "context_item_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "source_ref",
+            "type": "relative-path",
+            "identity": false
+          },
+          {
+            "name": "source_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "authority_posture",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "relevance_basis",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "temporal_scope",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "transform_refs",
+            "type": "string[]",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContextRefresh",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Rule",
+      "intent": "Create a successor context epoch when selected dependencies change and separate historical replay from current-state revalidation.",
+      "body": {
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "required_conditions": [
+          "selected dependency identities are compared",
+          "changed dependencies are named",
+          "historical bytes remain immutable",
+          "current reuse is fail closed",
+          "successor evaluation uses a new run identity"
+        ],
+        "drift_behavior": "invalidate current reuse without rewriting historical results",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContextRevision",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Record why a successor context epoch exists and which selected dependencies changed without rewriting historical context.",
+      "body": {
+        "fields": [
+          {
+            "name": "revision_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "predecessor_epoch_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "successor_epoch_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "changed_dependency_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "revision_reason",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "historical_result_invalidated",
+            "type": "false",
+            "identity": false
+          },
+          {
+            "name": "current_reuse_permitted",
+            "type": "boolean",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContextViewBinding",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Bind one current Necessary Context Basis to a consumer-specific Context Window View without weakening identity, provenance, or residue.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-CONTEXT-VIEW-BINDING",
+          "CA2-ARE-RULE-DUAL-LANE-VIEW-IDENTITY"
+        ],
+        "required_conditions": [
+          "the basis digest and consumer are explicit",
+          "identity lane is exactly plan-bound or interaction-bound",
+          "unchanged plan-bound reuse carries a per-turn reuse receipt",
+          "every interaction-bound human or chat turn creates an immutable successor view",
+          "selected dependency change creates a successor view",
+          "projection exclusions and residue remain digest bound"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ContextWindowView"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContextWindowView",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Expose an immutable consumer-specific projection of one Necessary Context Basis under explicit plan-bound or interaction-bound identity semantics.",
+      "body": {
+        "fields": [
+          {
+            "name": "view_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "basis_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "identity_lane",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "consumer_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "source_epoch_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "predecessor_view_id",
+            "type": "string|null",
+            "identity": false
+          },
+          {
+            "name": "reuse_receipt_ref",
+            "type": "string|null",
+            "identity": false
+          },
+          {
+            "name": "projection_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "exclusion_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "residue_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "view_digest",
+            "type": "sha256",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-CONTEXT-WINDOW-VIEW",
+          "CA2-CAP-CONTRACT-ARE-CONTEXT-WINDOW-VIEW"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ContinuationDecision",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Return complete, direct, gate, or block after every completion and permit continuation only through one non-consequential admissible option.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CAV2-D65",
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "required_conditions": [
+          "zero options completes only when no continuation is required",
+          "zero admissible options block",
+          "one non-consequential admissible option is direct",
+          "multiple admissible options gate",
+          "any consequential or protected option gates",
+          "a direct result is not execution or consent",
+          "a semantic recommendation cannot override structural consequence rules",
+          "step cap blocks cycles"
+        ],
+        "result_posture": "routing evidence only",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.CoordinateReasoningStateTransition",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Automatically assess and execute one configured fail-closed reasoning-state evolution as reuse, successor, branch, or non-destructive reduced successor.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-REASONING-STATE-LIFECYCLE-COORDINATION"
+        ],
+        "required_conditions": [
+          "the current and candidate epochs verify",
+          "selected dependency drift forces succession",
+          "interaction-bound work forces succession",
+          "event-budget overflow uses deterministic non-generative reduction",
+          "mandatory context overflow blocks",
+          "the result remains non-authorizing"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ReasoningStateTransitionPlan"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.CycleDefinitionAdmissionBoundary",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Rule",
+      "intent": "Keep structural validity and registry scope separate from the user's sole authority to admit, enable, replace or remove a cycle definition.",
+      "body": {
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-RULE-EVOLUTION-DEFINITION-USER-ADMISSION"
+        ],
+        "required_conditions": [
+          "validators cannot approve",
+          "candidate registry entries remain disabled",
+          "breaking successors require a new user decision",
+          "registry presence grants no execution permission"
+        ],
+        "violation_behavior": "block admission and preserve candidate evidence",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.DecisionGateProfile",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Configure route signals, consequence classes, protected hazards, owner-gate mappings, provenance bindings, and continuation limits without becoming authority.",
+      "body": {
+        "fields": [
+          {
+            "name": "profile_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "profile_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "provenance_bindings",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "route_rules",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "consequential_effects",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "protected_effects",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "max_direct_steps",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.DefinitionClosure",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Preserve the route-profiled least fixed point of exact definitions needed to interpret one bounded request before ontology selection or strategy.",
+      "body": {
+        "fields": [
+          {
+            "name": "closure_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "request_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "route_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "relation_profile_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "seed_definition_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "selected_definition_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "selected_source_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "unresolved_required_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "fixed_point_iterations",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "closure_digest",
+            "type": "sha256",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-DEFINITION-CLOSURE",
+          "CA2-CAP-POLICY-ARE-DEFINITION-CLOSURE"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.DefinitionClosureResolution",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Resolve exact request-relative definitions to the selected route profile's deterministic least fixed point before ontology selection.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-DEFINITION-CLOSURE",
+          "CA2-ARE-RULE-ROUTE-BEFORE-BASIS"
+        ],
+        "required_conditions": [
+          "request and selected route identities are fixed",
+          "universal and route-profiled definition relation classes are explicit",
+          "every selected definition retains exact source provenance",
+          "resolution terminates at a deterministic least fixed point",
+          "unresolved required semantic references block basis construction"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.DefinitionClosure"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.DiagnoseEvolutionKernel",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Materialize a diagnostic report for corruption, index drift, writer-lock presence and interrupted pre-commit residue without mutating authoritative state.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-EVOLUTION-KERNEL-RECOVERY"
+        ],
+        "required_conditions": [
+          "only a non-authoritative diagnostic record is materialized",
+          "durable bytes are verified independently of SQLite",
+          "orphan objects events and receipts remain visible",
+          "diagnosis grants no repair or execution authority"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.DurableEvolutionKernel",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Workflow",
+      "intent": "Own durable multi-cycle evolution state behind a closed JSON command boundary while leaving cycle admission and external execution disabled.",
+      "body": {
+        "scope": "intra-feature",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-EVOLUTION-DURABLE-KERNEL",
+          "CA2-ARE-WORKFLOW-EVOLUTION-KERNEL-RECOVERY",
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EngineVariant",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Identify one isolated content-addressed candidate implementation built from an exact serving baseline and declared changes.",
+      "body": {
+        "fields": [
+          {
+            "name": "variant_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "baseline_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "source_tree_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "technique_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "changed_paths",
+            "type": "string[]",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-ENGINE-VARIANT",
+          "CA2-ARE-RULE-VARIANT-ISOLATION"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvaluateEngineVariant",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Apply the fixed benchmark fitness function to one exact target, baseline, and isolated candidate variant.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-ENGINE-EVOLUTION",
+          "CA2-ARE-RULE-BENCHMARK-IS-NOT-AUTHORITY",
+          "CA2-ARE-RULE-EVOLUTION-EXACT-BASELINE"
+        ],
+        "required_conditions": [
+          "baseline and candidate identities verify",
+          "protected quality and latency constraints are evaluated",
+          "safety determinism and holdout pass",
+          "comparison remains non-authorizing"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.VariantComparison"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionArtifactIdentity",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Separate immutable byte identity from cycle-specific semantic role, provenance, applicability and claim ceiling.",
+      "body": {
+        "fields": [
+          {
+            "name": "artifact_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "sha256",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "byte_length",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "media_type",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "semantic_binding",
+            "type": "object",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-ARTIFACT-IDENTITY"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionCommand",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind one closed JSON transition proposal to stable command and idempotency identities, expected revision, attributed actor, cycle definition, target and payload digest without a direct state field.",
+      "body": {
+        "fields": [
+          {
+            "name": "command_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "idempotency_key",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "expected_event_revision",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "actor",
+            "type": "object",
+            "identity": false
+          },
+          {
+            "name": "cycle_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "cycle_definition_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "operation",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "payload_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-COMMAND"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionCommandReceipt",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind an accepted or rejected command to exact definition and command bytes, revision outcome, event references and reason codes without granting authority.",
+      "body": {
+        "fields": [
+          {
+            "name": "receipt_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "receipt_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "command_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "cycle_definition_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "disposition",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "previous_event_revision",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "next_event_revision",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "event_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "reason_codes",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-COMMAND-RECEIPT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionCycle",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Workflow",
+      "intent": "Run one serialized measured-improvement cycle from signals through target selection and variant comparison to a non-authorizing upgrade decision.",
+      "body": {
+        "scope": "intra-feature",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-ENGINE-EVOLUTION",
+          "CA2-ARE-WORKFLOW-CONTROLLED-UPGRADE"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionCycleDefinition",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Describe one versioned cycle kind through closed command, event and derived-disposition vocabularies, typed policy extension and exact validator bindings while keeping candidacy separate from user admission.",
+      "body": {
+        "fields": [
+          {
+            "name": "definition_ref",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "definition_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "cycle_kind",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "version",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "predecessor",
+            "type": "object",
+            "identity": false
+          },
+          {
+            "name": "policy_extension",
+            "type": "object",
+            "identity": false
+          },
+          {
+            "name": "validator_bindings",
+            "type": "object[]",
+            "identity": false
+          },
+          {
+            "name": "admission",
+            "type": "object",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-CYCLE-DEFINITION"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionEffectEnvelope",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Freeze user-authorized effect classes, resource limits and expiry for one cycle without allowing a runtime or agent to widen them.",
+      "body": {
+        "fields": [
+          {
+            "name": "envelope_ref",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "cycle_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "cycle_definition_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "authorization_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "allowed_effect_classes",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "resource_limits",
+            "type": "object",
+            "identity": false
+          },
+          {
+            "name": "expires_at",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-EFFECT-ENVELOPE"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionEvent",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Preserve one immutable accepted evolution fact at a monotonic cycle revision, attributable to an exact command and payload digest.",
+      "body": {
+        "fields": [
+          {
+            "name": "event_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "cycle_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "revision",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "command_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "event_type",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "payload_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-EVENT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionHandoff",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind a typed source-cycle offer and receiving-cycle acceptance to exact artifacts and claims without transferring state, budget, credentials or authority.",
+      "body": {
+        "fields": [
+          {
+            "name": "handoff_ref",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "handoff_type",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "source_cycle_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "receiving_cycle_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "artifact_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "claim_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "receipt_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-HANDOFF"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionKernelCommit",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Represent the immutable atomic visibility point for one durable evolution command unit.",
+      "body": {
+        "fields": [
+          {
+            "name": "commit_digest",
+            "type": "sha256",
+            "identity": true
+          },
+          {
+            "name": "sequence",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "previous_commit_digest",
+            "type": "sha256|null",
+            "identity": false
+          },
+          {
+            "name": "command_object",
+            "type": "object-identity",
+            "identity": false
+          },
+          {
+            "name": "event_entries",
+            "type": "array",
+            "identity": false
+          },
+          {
+            "name": "receipt_entry",
+            "type": "receipt-identity",
+            "identity": false
+          },
+          {
+            "name": "previous_event_revision",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "next_event_revision",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-KERNEL-COMMIT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionKernelProjection",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Expose byte-deterministic aggregate-cycle, subordinate-record and executable-work projections at one verified commit head.",
+      "body": {
+        "fields": [
+          {
+            "name": "projection_digest",
+            "type": "sha256",
+            "identity": true
+          },
+          {
+            "name": "head_commit_digest",
+            "type": "sha256|null",
+            "identity": false
+          },
+          {
+            "name": "aggregate_cycles",
+            "type": "array",
+            "identity": false
+          },
+          {
+            "name": "subordinate_records",
+            "type": "array",
+            "identity": false
+          },
+          {
+            "name": "executable_work",
+            "type": "array",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-PROJECTION",
+          "CA2-ARE-RULE-EVOLUTION-STATE-IS-DERIVED"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionObjectStore",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Preserve exact create-only SHA-256 objects used by durable evolution commits and artifact identities.",
+      "body": {
+        "fields": [
+          {
+            "name": "object_digest",
+            "type": "sha256",
+            "identity": true
+          },
+          {
+            "name": "byte_length",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "bytes",
+            "type": "opaque",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-OBJECT-STORE"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionPhaseAdmission",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Record whether one named phase fits its exact revision, bounded envelope and prerequisite receipts while remaining distinct from execution settlement.",
+      "body": {
+        "fields": [
+          {
+            "name": "admission_ref",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "cycle_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "phase",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "expected_event_revision",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "envelope_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "prerequisite_receipt_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "disposition",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "reason_codes",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-PHASE-ADMISSION"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.EvolutionStateDerivedBoundary",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Rule",
+      "intent": "Reject direct cycle or record-state assignment and permit projections only from exact definition bytes plus accepted ordered events.",
+      "body": {
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-RULE-EVOLUTION-STATE-IS-DERIVED"
+        ],
+        "required_conditions": [
+          "commands contain no state field",
+          "accepted events are monotonic",
+          "projection inputs bind one definition digest",
+          "status files are non-authoritative"
+        ],
+        "violation_behavior": "reject command and emit reason-bound receipt",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ExactDispatchPreparation",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Materialize, append, reconstruct, verify, and checkpoint the exact outbound request before it crosses a model, effect, or continuation boundary.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-EXACT-DISPATCH-PREPARATION",
+          "CA2-ARE-RULE-CHECKPOINT-BEFORE-BOUNDARY",
+          "CA2-ARE-RULE-DISPATCH-MUST-RECONSTRUCT"
+        ],
+        "required_conditions": [
+          "the Reasoning State epoch verifies",
+          "canonical request bytes and byte count match",
+          "provider model system tool and configuration header verifies",
+          "the reconstructed request equals the outbound request",
+          "the verified dispatch appends before checkpoint",
+          "required sink flush succeeds before forwarding"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ReasoningDispatch"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.GatewayConnection",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Authorize a declared consumer and lane, attach one isolated app-server transport, and resume only its existing in-memory session when allowed.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "required_conditions": [
+          "consumer and lane are declared together",
+          "one live attachment exists per consumer",
+          "upstream connection and wrapper state are isolated per consumer",
+          "detached output remains within the configured bound",
+          "runtime restart never claims durable recovery"
+        ],
+        "result_posture": "local transport binding only",
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.GatewayConsumerSession"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.GatewayConsumerSession",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind one declared consumer and lane to authenticated reconnect state, durable request intent/outcome facts, an isolated live wrapper and upstream connection, and recoverable per-consumer Reasoning State.",
+      "body": {
+        "fields": [
+          {
+            "name": "consumer_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "lane",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "runtime_epoch_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "reconnect_count",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "buffered_message_count",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "resume_token_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "dispatch_outcome_posture",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ImprovementSignal",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Preserve one provenance-bound observation that may indicate a measurable ARE weakness without asserting a cause or granting change authority.",
+      "body": {
+        "fields": [
+          {
+            "name": "signal_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "source_result_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "observed_value",
+            "type": "json",
+            "identity": false
+          },
+          {
+            "name": "provenance_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-IMPROVEMENT-SIGNAL"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ImprovementTarget",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind one selected weakness to an exact baseline, metric, threshold, protected metrics, mutation allowlist, and invalidation rules.",
+      "body": {
+        "fields": [
+          {
+            "name": "target_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "signal_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "baseline_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "metric",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "threshold",
+            "type": "number",
+            "identity": false
+          },
+          {
+            "name": "mutation_allowlist",
+            "type": "string[]",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-IMPROVEMENT-TARGET"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.IntegratedProductSurface",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Name one versioned, non-authorizing ARE product surface that composes required runtimes, Codex app-server integration, Define integration, benchmark, health inspection, and deterministic source closure.",
+      "body": {
+        "fields": [
+          {
+            "name": "product_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "product_version",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "runtime_version",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "component_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "integration_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "source_closure_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-INTEGRATED-PRODUCT-SURFACE",
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "required_conditions": [
+          "all required components and integrations are present",
+          "the repository profile verifies",
+          "the exact Node runtime matches",
+          "the source closure is deterministic",
+          "semantic evaluation remains opt-in",
+          "the surface grants no effect authority"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.IntentRouteResolution",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Derive advisory route disposition from a prepared typed intent and frozen owner-supplied capability-route catalog without dispatch or execution authority.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "required_conditions": [
+          "request and route catalog are explicit",
+          "exclusions and requirements are evaluated",
+          "only owner-supplied preferences are used",
+          "ambiguity remains visible",
+          "result is advisory"
+        ],
+        "result_posture": "bounded partial realization evidence",
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.CapabilitySelection"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.JournalReplay",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Verify one immutable runtime-journal cut and reconstruct its recorded lifecycle state deterministically with zero external calls.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "required_conditions": [
+          "the cut digest and every event digest verify",
+          "the selected events bind one declared thread and turn when used for completion replay",
+          "replay performs zero provider evaluator effect or successor calls",
+          "historical events remain immutable"
+        ],
+        "result_posture": "historical reconstruction evidence only",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ManageAdvancedReasoningState",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Perform bounded branch, replay, reduction, checkpoint, counterevidence, portability, and provenance operations over verified reasoning state.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-ADVANCED-REASONING-STATE",
+          "CA2-ARE-RULE-RISK-SCALES-DURABILITY"
+        ],
+        "required_conditions": [
+          "the input epoch verifies",
+          "all outputs use canonical bytes",
+          "historical events remain immutable",
+          "portability and counterevidence currentness fail closed",
+          "no result grants authority"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ReasoningStateBranch"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.MaterializeCacheAffinity",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Materialize and compare byte-stable request-series prefixes without treating cache behavior as correctness or authority.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-CACHE-AFFINITY-PROJECTION",
+          "CA2-ARE-RULE-CACHE-AFFINITY-IS-DIAGNOSTIC"
+        ],
+        "required_conditions": [
+          "stable request material precedes reusable reasoning state",
+          "volatile current-turn material is last",
+          "ordering and JSON bytes are canonical",
+          "unobserved provider telemetry remains explicitly unobserved"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.CacheAffinityProjection"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.MultiCycleEvolutionProtocol",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Workflow",
+      "intent": "Provide one versioned JSON boundary for independently defined evolution cycles while keeping structural validation, definition admission, phase admission and effects distinct.",
+      "body": {
+        "scope": "intra-feature",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-EVOLUTION-PROTOCOL",
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.NecessaryContextBasis",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind the minimum explicit request-relative semantic substrate required before a selected route creates strategy or begins work.",
+      "body": {
+        "fields": [
+          {
+            "name": "context_basis_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "request_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "route_decision_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "definition_closure_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "ontology_selector_lock_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "constraint_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "authority_posture",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "requested_effect_posture",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "exclusion_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "gap_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "residue_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "basis_digest",
+            "type": "sha256",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-NECESSARY-CONTEXT-BASIS",
+          "CA2-CAP-CONTRACT-ARE-CONTEXT-BASIS"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.OntologySelectorBinding",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Close and freeze only owner-declared required ontology edges and their recursively required endpoints for the bounded request.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-ONTOLOGY-SELECTOR-LOCK",
+          "CA2-ARE-RULE-DECLARED-EDGES-BIND",
+          "CA2-ARE-RULE-OMISSION-AUDIT-NONAUTHORIZING"
+        ],
+        "required_conditions": [
+          "definition closure is complete and current",
+          "required relation classes are owner declared",
+          "all selected edges retain recursively required endpoints",
+          "source identities and digests are frozen",
+          "exclusions conflicts gaps and omission candidates remain explicit",
+          "the omission audit cannot widen the lock or authorize any result"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.OntologySelectorLock"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.OntologySelectorLock",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Freeze the owner-declared dependency-closed ontology records required for one request while keeping omissions, conflicts, gaps, and authority limits explicit.",
+      "body": {
+        "fields": [
+          {
+            "name": "selector_lock_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "request_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "definition_closure_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "selected_node_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "selected_relation_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "required_endpoint_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "selected_source_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "selection_reasons",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "excluded_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "conflict_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "gap_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "omission_candidate_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "lock_digest",
+            "type": "sha256",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-ONTOLOGY-SELECTOR-LOCK",
+          "CA2-CAP-POLICY-ARE-ONTOLOGY-SELECTOR-LOCK"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.PersistentAppServerGateway",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Represent one long-lived local ARE transport runtime with an exact protocol binding, bounded consumers, a single-writer append-only session index, and no effect authority.",
+      "body": {
+        "fields": [
+          {
+            "name": "runtime_epoch_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "listen_identity",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "backend_mode",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "protocol_binding_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "session_index_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.PortableReasoningEpoch",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Carry a complete verified reasoning epoch across exactly compatible consumers with local import provenance.",
+      "body": {
+        "fields": [
+          {
+            "name": "bundle_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "source_epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "event_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "compatibility_profile_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "import_provenance_digest",
+            "type": "sha256?",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-PORTABLE-REASONING-EPOCH",
+          "CA2-ARE-RULE-PORTABILITY-REQUIRES-COMPATIBILITY"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningAndContextManagement",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Rule",
+      "intent": "Compose fast routing, definition closure, ontology selector locking, Necessary Context Basis construction, dual-lane Context Window Views, semantic reduction, refresh, receipts, and authority-separation obligations as the candidate Agent Reasoning Engine system boundary.",
+      "body": {
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CAV2-D65",
+          "CAV2-D67",
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT",
+          "CA2-ARE-BUSINESS-ONTOLOGY"
+        ],
+        "required_conditions": [
+          "request context routes to the nearest supported capability without a Goal fallback",
+          "the selected route determines the required definition relation profile",
+          "definition closure reaches a deterministic least fixed point or reports typed semantic gaps",
+          "the ontology selector lock contains only owner-declared required edges and recursively required endpoints",
+          "a non-authorizing omission audit cannot widen or authorize the selector lock",
+          "the Necessary Context Basis is complete and current before route-owned strategy or work",
+          "every Context Window View declares plan-bound or interaction-bound identity semantics",
+          "context integrity is evaluated",
+          "one typed semantic result and reasoning receipt are emitted",
+          "every completion receives a consequence assessment",
+          "only a sole non-consequential continuation is direct",
+          "multiple or consequential choices stop at a Decision Gate",
+          "dependency drift creates a successor context epoch",
+          "partial implementations do not imply whole-engine realization",
+          "all outputs remain non-authorizing"
+        ],
+        "implementation_status": "candidate authored system model with bounded partial realizations",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Workflow",
+      "intent": "Orchestrate request routing, necessary-context formation, semantic reduction, and consequence evaluation as one bounded non-authorizing lifecycle.",
+      "body": {
+        "scope": "intra-feature",
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT",
+          "CA2-ARE-BUSINESS-ONTOLOGY"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningCounterevidence",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Preserve explicit claim-scoped counterevidence with exact source currentness bindings.",
+      "body": {
+        "fields": [
+          {
+            "name": "counterevidence_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "claim_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "evidence_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "source_identity",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "source_digest",
+            "type": "sha256",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-COUNTEREVIDENCE",
+          "CA2-ARE-RULE-COUNTEREVIDENCE-REQUIRES-CURRENT-SOURCE"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningDispatch",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind the complete canonical outbound request to its Reasoning State epoch and exact request-series configuration for deterministic reconstruction.",
+      "body": {
+        "fields": [
+          {
+            "name": "dispatch_digest",
+            "type": "sha256",
+            "identity": true
+          },
+          {
+            "name": "epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "message_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "request_header_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "canonical_request_bytes",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EXACT-REASONING-DISPATCH"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningImprovementIteration",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind a benchmark baseline, exact candidate closure, measured safety, comparison, reasoning branch, and replay evidence.",
+      "body": {
+        "fields": [
+          {
+            "name": "iteration_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "iteration_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "candidate_digest",
+            "type": "sha256?",
+            "identity": false
+          },
+          {
+            "name": "benchmark_profile_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-IMPROVEMENT-ITERATION",
+          "CA2-ARE-RULE-STABILITY-BINDS-SAME-CANDIDATE"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningProvenanceComparison",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Explain exactly why two reasoning epochs are or are not eligible for reuse.",
+      "body": {
+        "fields": [
+          {
+            "name": "comparison_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "left_epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "right_epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "reuse_eligible",
+            "type": "boolean",
+            "identity": false
+          },
+          {
+            "name": "difference_reasons",
+            "type": "string[]",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-PROVENANCE-COMPARISON"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningReceipt",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind one context epoch, derivation, support, defeaters, challenge closure, outcome, and residue without granting authority.",
+      "body": {
+        "fields": [
+          {
+            "name": "receipt_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "context_epoch_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "context_envelope_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "context_envelope_binding_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "input_digests",
+            "type": "object",
+            "identity": false
+          },
+          {
+            "name": "derivation_steps",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "support_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "defeater_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "residue_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningReceiptConstraint",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind one explicitly dependent continuation proposal to a verified Reasoning Receipt outcome without granting authority or overriding structural consequence rules.",
+      "body": {
+        "fields": [
+          {
+            "name": "constraint_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "proposal_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "reasoning_receipt_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "disposition",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "reason_codes",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningReplayFixture",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind exact verified reasoning events to a deterministic expected replay digest.",
+      "body": {
+        "fields": [
+          {
+            "name": "fixture_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "event_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "expected_replay_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "external_calls",
+            "type": "integer",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REPLAY-FIXTURE"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningRequest",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Represent one bounded attributable reasoning objective and its protected effect boundary.",
+      "body": {
+        "fields": [
+          {
+            "name": "request_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "intent_ref",
+            "type": "relative-path",
+            "identity": false
+          },
+          {
+            "name": "question",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "conclusion_domain",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "constraint_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "protected_effects",
+            "type": "string[]",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CAV2-D65",
+          "CAV2-D67",
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateBoundary",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Rule",
+      "intent": "Fail closed when append-only state, exact reconstruction, or a required risk-aligned checkpoint cannot be proven before its boundary.",
+      "body": {
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-RULE-REASONING-STATE-APPEND-ONLY",
+          "CA2-ARE-RULE-CHECKPOINT-BEFORE-BOUNDARY",
+          "CA2-ARE-RULE-DISPATCH-MUST-RECONSTRUCT"
+        ],
+        "required_conditions": [
+          "existing reasoning records are immutable",
+          "dispatch equality is verified before forwarding",
+          "checkpoint failure forwards nothing",
+          "checkpoint posture grants no effect authority"
+        ],
+        "violation_behavior": "block the boundary and preserve typed residue",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateBranch",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Represent an immutable content-addressed successor of one verified base reasoning epoch.",
+      "body": {
+        "fields": [
+          {
+            "name": "branch_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "base_epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "successor_epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "additional_event_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-BRANCH"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateCheckpoint",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Record that one verified Reasoning State epoch reached its declared durability posture before a risk-aligned boundary advanced.",
+      "body": {
+        "fields": [
+          {
+            "name": "checkpoint_digest",
+            "type": "sha256",
+            "identity": true
+          },
+          {
+            "name": "checkpoint_kind",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "subject_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "durability",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-CHECKPOINT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateDerivedIndex",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Represent one disposable deterministic index derived only from a verified canonical Reasoning State record stream.",
+      "body": {
+        "fields": [
+          {
+            "name": "index_digest",
+            "type": "sha256",
+            "identity": true
+          },
+          {
+            "name": "ledger_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "record_stream_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "event_digests",
+            "type": "array",
+            "identity": false
+          },
+          {
+            "name": "epoch_digests",
+            "type": "array",
+            "identity": false
+          },
+          {
+            "name": "checkpoint_digests",
+            "type": "array",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-DERIVED-INDEX"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateEpoch",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind an immutable content-addressed selection of reasoning events to exact dependencies, context, consumer, request, and continuation frontier.",
+      "body": {
+        "fields": [
+          {
+            "name": "epoch_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "event_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "selected_dependencies",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "context_envelope_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "consumer_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "request_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-EPOCH"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateFormation",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Append explicit reasoning products and seal one exact reusable Reasoning State epoch without rewriting prior bytes.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-REASONING-STATE-FORMATION",
+          "CA2-ARE-RULE-REASONING-STATE-APPEND-ONLY"
+        ],
+        "required_conditions": [
+          "event content is canonical and provenance bearing",
+          "event idempotency conflicts fail closed",
+          "predecessor digests form one exact append-only chain",
+          "the epoch selects only existing event digests",
+          "reuse preserves authority and claim ceilings"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ReasoningStateEpoch"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateFrontier",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind one completed reasoning boundary to its exact subject, context, semantic result, continuation result, and after-completion checkpoint.",
+      "body": {
+        "fields": [
+          {
+            "name": "frontier_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "frontier_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "frontier_key",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "subject_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "context_envelope_digest",
+            "type": "sha256?",
+            "identity": false
+          },
+          {
+            "name": "prior_reasoning_epoch_digest",
+            "type": "sha256?",
+            "identity": false
+          },
+          {
+            "name": "state",
+            "type": "object",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-FRONTIER"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateLedger",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Preserve the canonical append-only hash-chained sequence of explicit reasoning products without capturing hidden model chain-of-thought or granting authority.",
+      "body": {
+        "fields": [
+          {
+            "name": "ledger_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "event_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "head_event_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "durability",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-LEDGER"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateRecoveryAssessment",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind exact log, derived-index, and final-checkpoint identities to one non-authorizing recovery disposition.",
+      "body": {
+        "fields": [
+          {
+            "name": "recovery_digest",
+            "type": "sha256",
+            "identity": true
+          },
+          {
+            "name": "log_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "derived_index_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "recovered_checkpoint_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "disposition",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "external_calls",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-RECOVERY-ASSESSMENT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateRecoveryBoundary",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Rule",
+      "intent": "Block reasoning-state recovery when exact log verification, derived-index rebuilding, final-checkpoint selection, or source rechecking fails.",
+      "body": {
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-RULE-RECOVERY-REQUIRES-COMPLETE-CHECKPOINT",
+          "CA2-ARE-RULE-DERIVED-INDEX-IS-DISPOSABLE"
+        ],
+        "required_conditions": [
+          "malformed and uncheckpointed residue remains visible",
+          "recovery never truncates, repairs, or skips source bytes",
+          "derived indexes remain disposable",
+          "recovery grants no Session or effect authority"
+        ],
+        "violation_behavior": "block startup and preserve typed residue",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateReduction",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Record a non-destructive retained and omitted event selection as a new reasoning event.",
+      "body": {
+        "fields": [
+          {
+            "name": "reduction_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "source_epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "retained_event_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "omitted_event_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "successor_epoch_digest",
+            "type": "sha256",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-REDUCTION",
+          "CA2-ARE-RULE-REDUCTIONS-APPEND-ONLY"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateTransitionPlan",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind one deterministic reuse, branch, reduction, checkpoint, portable-export, or block selection to exact reasoning state and risk.",
+      "body": {
+        "fields": [
+          {
+            "name": "plan_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "plan_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "current_epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "selected_action",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "checkpoint_policy_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-TRANSITION-PLAN"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateTransitionReceipt",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Prove the exact planned reasoning-state transition result and successor epoch without granting authority.",
+      "body": {
+        "fields": [
+          {
+            "name": "receipt_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "receipt_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "plan_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "result_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "output_epoch_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-TRANSITION-RECEIPT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ReasoningStateWriterLock",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Represent exclusive live-writer ownership for one exact file-backed reasoning-state ledger.",
+      "body": {
+        "fields": [
+          {
+            "name": "lock_digest",
+            "type": "sha256",
+            "identity": true
+          },
+          {
+            "name": "ledger_path",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "owner_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "process_id",
+            "type": "integer",
+            "identity": false
+          },
+          {
+            "name": "released",
+            "type": "boolean",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-REASONING-STATE-WRITER-LOCK"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.RebuildReasoningStateIndex",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Verify canonical Reasoning State records and deterministically rebuild their disposable indexes with zero external calls.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-REASONING-STATE-RECOVERY",
+          "CA2-ARE-RULE-DERIVED-INDEX-IS-DISPOSABLE"
+        ],
+        "required_conditions": [
+          "UTF-8 and every JSONL record are canonical",
+          "ledger, event-chain, epoch, and checkpoint identities verify",
+          "the index is derived only from canonical records",
+          "rebuilding performs zero external calls",
+          "the index grants no provenance or authority"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ReasoningStateDerivedIndex"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.RecordEvolutionEvent",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Materialize one immutable candidate event from an accepted exact command at the next monotonic revision without persisting it or directly assigning projection state.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-EVENT"
+        ],
+        "required_conditions": [
+          "command validation passed",
+          "event type is declared by exact cycle definition",
+          "revision is the immediate successor",
+          "payload bytes are digest-bound"
+        ],
+        "result_posture": "P1 deterministic event materialization only; durable append is P2",
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.EvolutionEvent"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.RecoverEvolutionKernel",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Reconstruct exact evolution state and a disposable SQLite index from the verified durable commit chain.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-EVOLUTION-KERNEL-RECOVERY",
+          "CA2-ARE-RULE-EVOLUTION-INDEX-IS-DISPOSABLE"
+        ],
+        "required_conditions": [
+          "stale lock owner is proven absent before removal",
+          "all commit predecessors and sequences verify",
+          "all referenced objects events and receipts verify",
+          "cycle revisions are contiguous",
+          "all three projection layers derive at one head",
+          "recovery performs no external calls"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.EvolutionKernelProjection"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.RecoverGatewayReasoningState",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Derive a collision-resistant per-consumer log, acquire exclusive ownership, and recover its checkpointed reasoning state before accepting a gateway client.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-DURABLE-GATEWAY-RECOVERY",
+          "CA2-ARE-RULE-SINGLE-REASONING-STATE-WRITER"
+        ],
+        "required_conditions": [
+          "consumer identity determines one collision-resistant log and ledger identity",
+          "exclusive writer lock is acquired before recovery",
+          "complete log verification and final checkpoint selection succeed",
+          "lock contention and stale locks block without takeover"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.RecoverReasoningState",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Hydrate one exact checkpointed Reasoning State ledger after verified index rebuilding and source rechecking.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-REASONING-STATE-RECOVERY",
+          "CA2-ARE-RULE-RECOVERY-REQUIRES-COMPLETE-CHECKPOINT"
+        ],
+        "required_conditions": [
+          "the complete log and derived index verify",
+          "a non-empty log ends at a valid checkpoint",
+          "the log digest remains unchanged after opening the append sink",
+          "hydration preserves exact event, epoch, and checkpoint identities",
+          "recovery performs zero external calls and rewrites no source bytes"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ReasoningStateRecoveryAssessment"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.RequestContext",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Preserve a raw request with explicit or inferred objective, effect, target, constraint, and provenance fields for fast deterministic routing.",
+      "body": {
+        "fields": [
+          {
+            "name": "request_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "raw_request",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "objective_kind",
+            "type": "string|null",
+            "identity": false
+          },
+          {
+            "name": "requested_effects",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "target_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "constraints",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "evidence_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "context_digest",
+            "type": "sha256",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.RuntimeJournal",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Preserve a bounded immutable hash-chained sequence of compact lifecycle events and exact per-turn cuts without durable or effect authority.",
+      "body": {
+        "fields": [
+          {
+            "name": "journal_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "event_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "cut_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "eviction_receipt_digests",
+            "type": "sha256[]",
+            "identity": false
+          },
+          {
+            "name": "authority_effect",
+            "type": "none",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.SealCompletionFrontier",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Append, epoch-seal, and checkpoint one exact completed-turn semantic and continuation frontier before automatic continuation.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-COMPLETION-FRONTIER-SEALING"
+        ],
+        "required_conditions": [
+          "the completion subject digest and stable frontier key are explicit",
+          "semantic and continuation products remain inspectable non-authorizing state",
+          "the frontier event and single-event epoch verify",
+          "an after-turn-completion checkpoint flushes before automatic continuation",
+          "equal duplicates reuse identity and changed content conflicts"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ReasoningStateFrontier"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.SelectImprovementTarget",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Select one priority-ordered measurable target from exact improvement signals and fixed target profiles.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-ENGINE-EVOLUTION",
+          "CA2-ARE-RULE-EVOLUTION-EXACT-BASELINE"
+        ],
+        "required_conditions": [
+          "signals verify",
+          "target profiles are fixed",
+          "selection order is deterministic",
+          "no signal grants mutation authority"
+        ],
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.ImprovementTarget"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.SemanticJudgment",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Represent exactly one typed semantic disposition under a frozen context, catalog, evaluator, and residue set.",
+      "body": {
+        "fields": [
+          {
+            "name": "judgment_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "context_epoch_id",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "outcome",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "evaluator_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "rule_catalog_digest",
+            "type": "sha256",
+            "identity": false
+          },
+          {
+            "name": "residue_refs",
+            "type": "string[]",
+            "identity": false
+          },
+          {
+            "name": "effect_authorized",
+            "type": "false",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.SemanticReduction",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Select one exact opt-in semantic-domain binding and derive exactly one typed outcome from its admitted frozen context and finite provider catalog while abstaining on missing support or unresolved ownership.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-CAP-REASON-AND-MANAGE-CONTEXT",
+          "CA2-ARE-RULE-CONTEXT-BEFORE-JUDGMENT"
+        ],
+        "required_conditions": [
+          "context envelope is frozen",
+          "bound frame, entry gate, authority snapshot, and context binding agree exactly",
+          "catalog and evaluator identities are fixed",
+          "applicability and defeaters are reproducible",
+          "missing support cannot become a positive outcome",
+          "one reasoning receipt preserves context identity, derivation, and residue"
+        ],
+        "result_posture": "semantic recommendation under captured inputs only",
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.SemanticJudgment"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.TechniqueCandidate",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind a research mechanism and exact source identity to a locally testable ARE integration hypothesis.",
+      "body": {
+        "fields": [
+          {
+            "name": "technique_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "target_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "research_result_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "mechanism",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "expected_observations",
+            "type": "string[]",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-TECHNIQUE-CANDIDATE"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.UpgradeDecision",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Bind one retain, recommend, activate, or block disposition to an exact predecessor, candidate, comparison, and rollback target.",
+      "body": {
+        "fields": [
+          {
+            "name": "decision_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "predecessor_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "candidate_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "comparison_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "rollback_target_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "disposition",
+            "type": "string",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-UPGRADE-DECISION",
+          "CA2-ARE-RULE-CANARY-ROLLBACK"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ValidateCycleDefinition",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Verify definition structure, exact digest, policy and validator bindings, version lineage, additive compatibility and candidate-only admission posture without approving a definition.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-EVOLUTION-CYCLE-DEFINITION"
+        ],
+        "required_conditions": [
+          "closed schema",
+          "content-addressed identity",
+          "typed policy binding",
+          "validator currentness",
+          "successor lineage",
+          "candidate definitions disabled"
+        ],
+        "result_posture": "validation produces a non-authorizing assessment; it may reject but cannot admit",
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.ValidateEvolutionCommand",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Fail closed on malformed, stale, conflicting, definition-substituted or undeclared commands and deterministically produce rejection evidence or an acceptance assessment plus a receipt.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-EVOLUTION-PROTOCOL"
+        ],
+        "required_conditions": [
+          "closed schema",
+          "exact definition digest",
+          "expected event revision",
+          "payload digest",
+          "declared operation",
+          "idempotency conflict check",
+          "no direct state assignment"
+        ],
+        "result_posture": "P1 structural validation evidence only; produced records are candidate evidence and not durable runtime state",
+        "authority_effect": "none",
+        "creation_targets": [
+          "agent-reasoning-engine.EvolutionCommandReceipt"
+        ]
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.VariantComparison",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Entity",
+      "intent": "Preserve the deterministic fitness result for one exact baseline, candidate, manifest, environment, and holdout set.",
+      "body": {
+        "fields": [
+          {
+            "name": "comparison_id",
+            "type": "string",
+            "identity": true
+          },
+          {
+            "name": "baseline_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "variant_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "manifest_ref",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "outcome",
+            "type": "string",
+            "identity": false
+          },
+          {
+            "name": "reason_codes",
+            "type": "string[]",
+            "identity": false
+          }
+        ],
+        "semantic_refs": [
+          "CA2-ARE-CONCEPT-VARIANT-COMPARISON",
+          "CA2-ARE-RULE-BENCHMARK-IS-NOT-AUTHORITY"
+        ],
+        "authority_effect": "none"
+      }
+    },
+    {
+      "node_id": "agent-reasoning-engine.VerifyProductStability",
+      "feature_id": "agent-reasoning-engine",
+      "kind": "Operation",
+      "intent": "Verify the integrated ARE product profile, exact runtime, component and integration presence, repository profile, deterministic source closure, and unified test surface.",
+      "body": {
+        "state_change": "yes",
+        "formal_return_type": "boolean",
+        "semantic_refs": [
+          "CA2-ARE-WORKFLOW-PRODUCT-STABILITY",
+          "CA2-ARE-RULE-PRODUCT-STABILITY-EXACT-CLOSURE"
+        ],
+        "required_conditions": [
+          "health inspection is deterministic",
+          "closure entries use canonical stable ordering",
+          "required test targets pass",
+          "evidence is candidate engineering evidence only"
+        ],
+        "authority_effect": "none"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "agent-reasoning-engine.edge.advanced-state-creates-branch",
+      "type": "creates",
+      "from": "agent-reasoning-engine.ManageAdvancedReasoningState",
+      "to": "agent-reasoning-engine.ReasoningStateBranch"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.advanced-state-reads-epoch",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ManageAdvancedReasoningState",
+      "to": "agent-reasoning-engine.ReasoningStateEpoch"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.apply-upgrade-reads-comparison",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ApplyUpgradeDecision",
+      "to": "agent-reasoning-engine.VariantComparison"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.apply-upgrade-reads-decision",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ApplyUpgradeDecision",
+      "to": "agent-reasoning-engine.UpgradeDecision"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.authority-separation-enforces-continuation",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.AuthoritySeparation",
+      "to": "agent-reasoning-engine.ContinuationDecision"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.authority-separation-enforces-reduction",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.AuthoritySeparation",
+      "to": "agent-reasoning-engine.SemanticReduction"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.authority-separation-enforces-route",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.AuthoritySeparation",
+      "to": "agent-reasoning-engine.IntentRouteResolution"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.authority-separation-enforces-view",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.AuthoritySeparation",
+      "to": "agent-reasoning-engine.ContextViewBinding"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.basis-construction-creates-basis",
+      "type": "creates",
+      "from": "agent-reasoning-engine.ContextBasisConstruction",
+      "to": "agent-reasoning-engine.NecessaryContextBasis"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.basis-construction-reads-capability-selection",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ContextBasisConstruction",
+      "to": "agent-reasoning-engine.CapabilitySelection"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.basis-construction-reads-definition-closure",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ContextBasisConstruction",
+      "to": "agent-reasoning-engine.DefinitionClosure"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.basis-construction-reads-request-context",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ContextBasisConstruction",
+      "to": "agent-reasoning-engine.RequestContext"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.basis-construction-reads-selector-lock",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ContextBasisConstruction",
+      "to": "agent-reasoning-engine.OntologySelectorLock"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.checkpoint-state-creates-checkpoint",
+      "type": "creates",
+      "from": "agent-reasoning-engine.CheckpointReasoningState",
+      "to": "agent-reasoning-engine.ReasoningStateCheckpoint"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.checkpoint-state-reads-epoch",
+      "type": "reads",
+      "from": "agent-reasoning-engine.CheckpointReasoningState",
+      "to": "agent-reasoning-engine.ReasoningStateEpoch"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.commit-evolution-command-creates-commit",
+      "type": "creates",
+      "from": "agent-reasoning-engine.CommitEvolutionCommand",
+      "to": "agent-reasoning-engine.EvolutionKernelCommit"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.commit-evolution-command-reads-command",
+      "type": "reads",
+      "from": "agent-reasoning-engine.CommitEvolutionCommand",
+      "to": "agent-reasoning-engine.EvolutionCommand"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.completion-frontier-boundary-enforces-sealing",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.CompletionFrontierBoundary",
+      "to": "agent-reasoning-engine.SealCompletionFrontier"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.context-assembly-creates-envelope",
+      "type": "creates",
+      "from": "agent-reasoning-engine.ContextAssembly",
+      "to": "agent-reasoning-engine.ContextEnvelope"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.context-assembly-reads-context-item",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ContextAssembly",
+      "to": "agent-reasoning-engine.ContextItem"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.context-assembly-reads-view",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ContextAssembly",
+      "to": "agent-reasoning-engine.ContextWindowView"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.context-bound-semantic-integrity-enforces-reduction",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ContextBoundSemanticIntegrity",
+      "to": "agent-reasoning-engine.SemanticReduction"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.context-integrity-enforces-assembly",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ContextIntegrity",
+      "to": "agent-reasoning-engine.ContextAssembly"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.context-integrity-enforces-basis",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ContextIntegrity",
+      "to": "agent-reasoning-engine.ContextBasisConstruction"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.context-integrity-enforces-view",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ContextIntegrity",
+      "to": "agent-reasoning-engine.ContextViewBinding"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.context-refresh-enforces-view-binding",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ContextRefresh",
+      "to": "agent-reasoning-engine.ContextViewBinding"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.continuation-reads-judgment",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ContinuationDecision",
+      "to": "agent-reasoning-engine.SemanticJudgment"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.continuation-reads-receipt",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ContinuationDecision",
+      "to": "agent-reasoning-engine.ReasoningReceipt"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.continuation-reads-receipt-constraint",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ContinuationDecision",
+      "to": "agent-reasoning-engine.ReasoningReceiptConstraint"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.coordinate-transition-creates-plan",
+      "type": "creates",
+      "from": "agent-reasoning-engine.CoordinateReasoningStateTransition",
+      "to": "agent-reasoning-engine.ReasoningStateTransitionPlan"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.coordinate-transition-reads-epoch",
+      "type": "reads",
+      "from": "agent-reasoning-engine.CoordinateReasoningStateTransition",
+      "to": "agent-reasoning-engine.ReasoningStateEpoch"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.cycle-definition-admission-boundary-enforces-definition-validation",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.CycleDefinitionAdmissionBoundary",
+      "to": "agent-reasoning-engine.ValidateCycleDefinition"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.definition-closure-creates-definition-closure",
+      "type": "creates",
+      "from": "agent-reasoning-engine.DefinitionClosureResolution",
+      "to": "agent-reasoning-engine.DefinitionClosure"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.definition-closure-reads-capability-selection",
+      "type": "reads",
+      "from": "agent-reasoning-engine.DefinitionClosureResolution",
+      "to": "agent-reasoning-engine.CapabilitySelection"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.definition-closure-reads-request-context",
+      "type": "reads",
+      "from": "agent-reasoning-engine.DefinitionClosureResolution",
+      "to": "agent-reasoning-engine.RequestContext"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.diagnose-evolution-kernel-reads-commit",
+      "type": "reads",
+      "from": "agent-reasoning-engine.DiagnoseEvolutionKernel",
+      "to": "agent-reasoning-engine.EvolutionKernelCommit"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.diagnose-evolution-kernel-reads-objects",
+      "type": "reads",
+      "from": "agent-reasoning-engine.DiagnoseEvolutionKernel",
+      "to": "agent-reasoning-engine.EvolutionObjectStore"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.dispatch-preparation-creates-dispatch",
+      "type": "creates",
+      "from": "agent-reasoning-engine.ExactDispatchPreparation",
+      "to": "agent-reasoning-engine.ReasoningDispatch"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.dispatch-preparation-reads-epoch",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ExactDispatchPreparation",
+      "to": "agent-reasoning-engine.ReasoningStateEpoch"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.durable-evolution-kernel-orchestrates-commit",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.DurableEvolutionKernel",
+      "to": "agent-reasoning-engine.CommitEvolutionCommand"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.durable-evolution-kernel-orchestrates-diagnosis",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.DurableEvolutionKernel",
+      "to": "agent-reasoning-engine.DiagnoseEvolutionKernel"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.durable-evolution-kernel-orchestrates-recovery",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.DurableEvolutionKernel",
+      "to": "agent-reasoning-engine.RecoverEvolutionKernel"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.evaluate-variant-creates-comparison",
+      "type": "creates",
+      "from": "agent-reasoning-engine.EvaluateEngineVariant",
+      "to": "agent-reasoning-engine.VariantComparison"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.evaluate-variant-reads-target",
+      "type": "reads",
+      "from": "agent-reasoning-engine.EvaluateEngineVariant",
+      "to": "agent-reasoning-engine.ImprovementTarget"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.evaluate-variant-reads-variant",
+      "type": "reads",
+      "from": "agent-reasoning-engine.EvaluateEngineVariant",
+      "to": "agent-reasoning-engine.EngineVariant"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.evolution-orchestrates-comparison",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.EvolutionCycle",
+      "to": "agent-reasoning-engine.EvaluateEngineVariant"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.evolution-orchestrates-selection",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.EvolutionCycle",
+      "to": "agent-reasoning-engine.SelectImprovementTarget"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.evolution-orchestrates-upgrade",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.EvolutionCycle",
+      "to": "agent-reasoning-engine.ApplyUpgradeDecision"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.evolution-state-derived-boundary-enforces-command-validation",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.EvolutionStateDerivedBoundary",
+      "to": "agent-reasoning-engine.ValidateEvolutionCommand"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.evolution-state-derived-boundary-enforces-event-recording",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.EvolutionStateDerivedBoundary",
+      "to": "agent-reasoning-engine.RecordEvolutionEvent"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.frontier-sealing-creates-frontier",
+      "type": "creates",
+      "from": "agent-reasoning-engine.SealCompletionFrontier",
+      "to": "agent-reasoning-engine.ReasoningStateFrontier"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.frontier-sealing-reads-consequence-assessment",
+      "type": "reads",
+      "from": "agent-reasoning-engine.SealCompletionFrontier",
+      "to": "agent-reasoning-engine.ConsequenceAssessment"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.frontier-sealing-reads-ledger",
+      "type": "reads",
+      "from": "agent-reasoning-engine.SealCompletionFrontier",
+      "to": "agent-reasoning-engine.ReasoningStateLedger"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.frontier-sealing-reads-semantic-judgment",
+      "type": "reads",
+      "from": "agent-reasoning-engine.SealCompletionFrontier",
+      "to": "agent-reasoning-engine.SemanticJudgment"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.gateway-connection-creates-consumer-session",
+      "type": "creates",
+      "from": "agent-reasoning-engine.GatewayConnection",
+      "to": "agent-reasoning-engine.GatewayConsumerSession"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.gateway-connection-reads-gateway",
+      "type": "reads",
+      "from": "agent-reasoning-engine.GatewayConnection",
+      "to": "agent-reasoning-engine.PersistentAppServerGateway"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.gateway-recovery-reads-gateway",
+      "type": "reads",
+      "from": "agent-reasoning-engine.RecoverGatewayReasoningState",
+      "to": "agent-reasoning-engine.PersistentAppServerGateway"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.gateway-recovery-reads-writer-lock",
+      "type": "reads",
+      "from": "agent-reasoning-engine.RecoverGatewayReasoningState",
+      "to": "agent-reasoning-engine.ReasoningStateWriterLock"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.intent-route-creates-capability-selection",
+      "type": "creates",
+      "from": "agent-reasoning-engine.IntentRouteResolution",
+      "to": "agent-reasoning-engine.CapabilitySelection"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.intent-route-reads-request-context",
+      "type": "reads",
+      "from": "agent-reasoning-engine.IntentRouteResolution",
+      "to": "agent-reasoning-engine.RequestContext"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.journal-replay-reads-runtime-journal",
+      "type": "reads",
+      "from": "agent-reasoning-engine.JournalReplay",
+      "to": "agent-reasoning-engine.RuntimeJournal"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-basis-construction",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.ContextBasisConstruction"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-completion-frontier",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.SealCompletionFrontier"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-context-assembly",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.ContextAssembly"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-continuation",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.ContinuationDecision"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-definition-closure",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.DefinitionClosureResolution"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-dispatch-preparation",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.ExactDispatchPreparation"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-gateway-connection",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.GatewayConnection"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-intent-route",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.IntentRouteResolution"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-journal-replay",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.JournalReplay"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-reasoning-checkpoint",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.CheckpointReasoningState"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-reasoning-index-rebuild",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.RebuildReasoningStateIndex"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-reasoning-recovery",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.RecoverReasoningState"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-reasoning-state",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.ReasoningStateFormation"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-selector-binding",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.OntologySelectorBinding"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-semantic-reduction",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.SemanticReduction"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.lifecycle-orchestrates-view-binding",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.ReasoningContextLifecycle",
+      "to": "agent-reasoning-engine.ContextViewBinding"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.materialize-cache-creates-projection",
+      "type": "creates",
+      "from": "agent-reasoning-engine.MaterializeCacheAffinity",
+      "to": "agent-reasoning-engine.CacheAffinityProjection"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.materialize-cache-reads-epoch",
+      "type": "reads",
+      "from": "agent-reasoning-engine.MaterializeCacheAffinity",
+      "to": "agent-reasoning-engine.ReasoningStateEpoch"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.multi-cycle-protocol-orchestrates-command-validation",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.MultiCycleEvolutionProtocol",
+      "to": "agent-reasoning-engine.ValidateEvolutionCommand"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.multi-cycle-protocol-orchestrates-definition-validation",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.MultiCycleEvolutionProtocol",
+      "to": "agent-reasoning-engine.ValidateCycleDefinition"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.multi-cycle-protocol-orchestrates-event-recording",
+      "type": "orchestrates",
+      "from": "agent-reasoning-engine.MultiCycleEvolutionProtocol",
+      "to": "agent-reasoning-engine.RecordEvolutionEvent"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.reasoning-state-boundary-enforces-checkpoint",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningStateBoundary",
+      "to": "agent-reasoning-engine.CheckpointReasoningState"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.reasoning-state-boundary-enforces-dispatch",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningStateBoundary",
+      "to": "agent-reasoning-engine.ExactDispatchPreparation"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.reasoning-state-boundary-enforces-formation",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningStateBoundary",
+      "to": "agent-reasoning-engine.ReasoningStateFormation"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.reasoning-state-formation-creates-epoch",
+      "type": "creates",
+      "from": "agent-reasoning-engine.ReasoningStateFormation",
+      "to": "agent-reasoning-engine.ReasoningStateEpoch"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.reasoning-state-formation-reads-envelope",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ReasoningStateFormation",
+      "to": "agent-reasoning-engine.ContextEnvelope"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.reasoning-state-formation-reads-ledger",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ReasoningStateFormation",
+      "to": "agent-reasoning-engine.ReasoningStateLedger"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.rebuild-reasoning-index-creates-index",
+      "type": "creates",
+      "from": "agent-reasoning-engine.RebuildReasoningStateIndex",
+      "to": "agent-reasoning-engine.ReasoningStateDerivedIndex"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.rebuild-reasoning-index-reads-ledger",
+      "type": "reads",
+      "from": "agent-reasoning-engine.RebuildReasoningStateIndex",
+      "to": "agent-reasoning-engine.ReasoningStateLedger"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.record-evolution-event-creates-event",
+      "type": "creates",
+      "from": "agent-reasoning-engine.RecordEvolutionEvent",
+      "to": "agent-reasoning-engine.EvolutionEvent"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.record-evolution-event-reads-command",
+      "type": "reads",
+      "from": "agent-reasoning-engine.RecordEvolutionEvent",
+      "to": "agent-reasoning-engine.EvolutionCommand"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.recover-evolution-kernel-creates-projection",
+      "type": "creates",
+      "from": "agent-reasoning-engine.RecoverEvolutionKernel",
+      "to": "agent-reasoning-engine.EvolutionKernelProjection"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.recover-evolution-kernel-reads-commit",
+      "type": "reads",
+      "from": "agent-reasoning-engine.RecoverEvolutionKernel",
+      "to": "agent-reasoning-engine.EvolutionKernelCommit"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.recover-evolution-kernel-reads-objects",
+      "type": "reads",
+      "from": "agent-reasoning-engine.RecoverEvolutionKernel",
+      "to": "agent-reasoning-engine.EvolutionObjectStore"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.recover-reasoning-state-creates-assessment",
+      "type": "creates",
+      "from": "agent-reasoning-engine.RecoverReasoningState",
+      "to": "agent-reasoning-engine.ReasoningStateRecoveryAssessment"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.recover-reasoning-state-reads-checkpoint",
+      "type": "reads",
+      "from": "agent-reasoning-engine.RecoverReasoningState",
+      "to": "agent-reasoning-engine.ReasoningStateCheckpoint"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.recover-reasoning-state-reads-index",
+      "type": "reads",
+      "from": "agent-reasoning-engine.RecoverReasoningState",
+      "to": "agent-reasoning-engine.ReasoningStateDerivedIndex"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.recover-reasoning-state-reads-ledger",
+      "type": "reads",
+      "from": "agent-reasoning-engine.RecoverReasoningState",
+      "to": "agent-reasoning-engine.ReasoningStateLedger"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.recovery-boundary-enforces-index-rebuild",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningStateRecoveryBoundary",
+      "to": "agent-reasoning-engine.RebuildReasoningStateIndex"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.recovery-boundary-enforces-recovery",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningStateRecoveryBoundary",
+      "to": "agent-reasoning-engine.RecoverReasoningState"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.select-target-creates-target",
+      "type": "creates",
+      "from": "agent-reasoning-engine.SelectImprovementTarget",
+      "to": "agent-reasoning-engine.ImprovementTarget"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.select-target-reads-signal",
+      "type": "reads",
+      "from": "agent-reasoning-engine.SelectImprovementTarget",
+      "to": "agent-reasoning-engine.ImprovementSignal"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.selector-binding-creates-selector-lock",
+      "type": "creates",
+      "from": "agent-reasoning-engine.OntologySelectorBinding",
+      "to": "agent-reasoning-engine.OntologySelectorLock"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.selector-binding-reads-definition-closure",
+      "type": "reads",
+      "from": "agent-reasoning-engine.OntologySelectorBinding",
+      "to": "agent-reasoning-engine.DefinitionClosure"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.semantic-reduction-creates-judgment",
+      "type": "creates",
+      "from": "agent-reasoning-engine.SemanticReduction",
+      "to": "agent-reasoning-engine.SemanticJudgment"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.semantic-reduction-reads-envelope",
+      "type": "reads",
+      "from": "agent-reasoning-engine.SemanticReduction",
+      "to": "agent-reasoning-engine.ContextEnvelope"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.semantic-reduction-reads-runtime-journal",
+      "type": "reads",
+      "from": "agent-reasoning-engine.SemanticReduction",
+      "to": "agent-reasoning-engine.RuntimeJournal"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.system-rule-enforces-assembly",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningAndContextManagement",
+      "to": "agent-reasoning-engine.ContextAssembly"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.system-rule-enforces-basis",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningAndContextManagement",
+      "to": "agent-reasoning-engine.ContextBasisConstruction"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.system-rule-enforces-continuation",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningAndContextManagement",
+      "to": "agent-reasoning-engine.ContinuationDecision"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.system-rule-enforces-definition-closure",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningAndContextManagement",
+      "to": "agent-reasoning-engine.DefinitionClosureResolution"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.system-rule-enforces-reduction",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningAndContextManagement",
+      "to": "agent-reasoning-engine.SemanticReduction"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.system-rule-enforces-route",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningAndContextManagement",
+      "to": "agent-reasoning-engine.IntentRouteResolution"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.system-rule-enforces-selector-binding",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningAndContextManagement",
+      "to": "agent-reasoning-engine.OntologySelectorBinding"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.system-rule-enforces-view",
+      "type": "enforces",
+      "from": "agent-reasoning-engine.ReasoningAndContextManagement",
+      "to": "agent-reasoning-engine.ContextViewBinding"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.validate-cycle-definition-reads-definition",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ValidateCycleDefinition",
+      "to": "agent-reasoning-engine.EvolutionCycleDefinition"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.validate-evolution-command-creates-receipt",
+      "type": "creates",
+      "from": "agent-reasoning-engine.ValidateEvolutionCommand",
+      "to": "agent-reasoning-engine.EvolutionCommandReceipt"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.validate-evolution-command-reads-command",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ValidateEvolutionCommand",
+      "to": "agent-reasoning-engine.EvolutionCommand"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.validate-evolution-command-reads-definition",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ValidateEvolutionCommand",
+      "to": "agent-reasoning-engine.EvolutionCycleDefinition"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.verify-product-stability-reads-surface",
+      "type": "reads",
+      "from": "agent-reasoning-engine.VerifyProductStability",
+      "to": "agent-reasoning-engine.IntegratedProductSurface"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.view-binding-creates-view",
+      "type": "creates",
+      "from": "agent-reasoning-engine.ContextViewBinding",
+      "to": "agent-reasoning-engine.ContextWindowView"
+    },
+    {
+      "edge_id": "agent-reasoning-engine.edge.view-binding-reads-basis",
+      "type": "reads",
+      "from": "agent-reasoning-engine.ContextViewBinding",
+      "to": "agent-reasoning-engine.NecessaryContextBasis"
+    }
+  ]
+}

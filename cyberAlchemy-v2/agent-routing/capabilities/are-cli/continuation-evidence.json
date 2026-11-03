@@ -1,0 +1,189 @@
+{
+  "schema_version": "are.cli-continuation-prototype-evidence/v1",
+  "date": "2026-10-09",
+  "status": "focused-tests-pass",
+  "authority_effect": "none",
+  "route_receipt": {
+    "schema_version": "are.cli-route-receipt/v1",
+    "session_id": "are-archive-retention-20261007",
+    "request_id": "cli-continuation-integration-20261009-01",
+    "request_digest": "61b5a6f8ad0457f927e58d13fcf7de9d12bfd4d215aaff9f9101cb1a57c6d47a",
+    "decision_profile_digest": "7f4cc3ae6540383434a37182112cd3077cb9faf9d3483a6f511e66938325b7d3",
+    "route_decision_digest": "4c75dd8e5401ebd8eb5e95aee904d20093c0d7b8507d25d18d0ae62656f4008d",
+    "authority_effect": "none",
+    "receipt_digest": "bd500604f49a87360e2ba3baa818cf4cd8f3cdfdea5113061b2d03a416ceeb4c"
+  },
+  "context_kind": "direct",
+  "effect_kind": "gate",
+  "owner_authorization": "Current user request: plan review the plan and implement; bounded CLI continuation integration only",
+  "completion_result": {
+    "schema_version": "are.cli-result/v1",
+    "ok": true,
+    "operation": "continue",
+    "kind": "complete",
+    "session_id": "are-archive-retention-20261007",
+    "request_id": "cli-continuation-integration-20261009-01",
+    "input_digest": "6bd01ba4eed0b893bb902237f61ba4932d993179f0a656a98a8ac3fcdd20fb9f",
+    "receipt": {
+      "schema_version": "are.cli-route-receipt/v1",
+      "session_id": "are-archive-retention-20261007",
+      "request_id": "cli-continuation-integration-20261009-01",
+      "request_digest": "61b5a6f8ad0457f927e58d13fcf7de9d12bfd4d215aaff9f9101cb1a57c6d47a",
+      "decision_profile_digest": "7f4cc3ae6540383434a37182112cd3077cb9faf9d3483a6f511e66938325b7d3",
+      "route_decision_digest": "4c75dd8e5401ebd8eb5e95aee904d20093c0d7b8507d25d18d0ae62656f4008d",
+      "authority_effect": "none",
+      "receipt_digest": "bd500604f49a87360e2ba3baa818cf4cd8f3cdfdea5113061b2d03a416ceeb4c"
+    },
+    "result": {
+      "authority_effect": "none",
+      "completion_digest": "317ac1d2447d0f26ea5df28acb7ef309a9638310869738384d8c0eb8f145936b",
+      "decision_digest": "1a28b3cdb4c6377cb02c29c7b0358046a34c8d862aac032e842211cbc5ebb8dd",
+      "decision_profile_digest": "7f4cc3ae6540383434a37182112cd3077cb9faf9d3483a6f511e66938325b7d3",
+      "kind": "complete",
+      "options": [],
+      "owner_gate_refs": [],
+      "provenance": [
+        {
+          "id": "goal-profile",
+          "path": "cyberAlchemy-v2/goals/profile.json",
+          "sha256": "30d1c5b55d846e9d042bf253ba6a03dedda4caa54ec757bbe8cca8a9a623f31e"
+        },
+        {
+          "id": "authority-model",
+          "path": "cyberAlchemy-v2/authority/AUTHORITY-MODEL.md",
+          "sha256": "0732bbffec42f39edd45a26af6fd93a7dbca1abfc9b7f0cd44448bef3d11fd6f"
+        },
+        {
+          "id": "governance-invariants",
+          "path": "cyberAlchemy-v2/ontology/governance/invariants.json",
+          "sha256": "6d0bbd0cb3f9c8fb8333be34231657039a68147b59194cd0251be1a07998bb59"
+        },
+        {
+          "id": "governance-rules",
+          "path": "cyberAlchemy-v2/ontology/governance/rules.json",
+          "sha256": "895bfdd068433382f6334ebed12807ca63b236e671c62bd11ab9ccfdd2bf561a"
+        },
+        {
+          "id": "define-profile",
+          "path": "cyberAlchemy-v2/define/profile.json",
+          "sha256": "3e644ec845792ed68598cccd2d9d8302b57ac3136072b68b904276e44b1a2bad"
+        },
+        {
+          "id": "route-registry",
+          "path": "cyberAlchemy-v2/agent-routing/routes.json",
+          "sha256": "5b5230c1c88bde89bf86cc0a5027cefe97d78960fac93544f1570160c3875873"
+        }
+      ],
+      "reason_codes": [
+        "continuation.none-required"
+      ],
+      "schema_version": "are.continuation-decision/v1",
+      "selected_option_id": null
+    },
+    "route_contract": {
+      "authority_root": "cyberAlchemy-v2/ontology/governance",
+      "blockers": [
+        "no admitted CyberAlchemy-v2 bounded-execution runtime; only exact owner-directed native mutation may proceed"
+      ],
+      "capability_ref": "CA2-CAP-ROUTE-REPOSITORY-WORK",
+      "enforcement": {
+        "blockers": [
+          {
+            "detail": "no admitted CyberAlchemy-v2 bounded-execution runtime; only exact owner-directed native mutation may proceed",
+            "kind": "registry-blocker"
+          }
+        ],
+        "owner_evidence_required": true,
+        "owner_gate_ref": "Owner of the exact implementation scope",
+        "permitted_effect_classes": [
+          "implementation",
+          "persistent-mutation"
+        ],
+        "prerequisites": [
+          "cyberAlchemy-v2/goals/profile.json",
+          "cyberAlchemy-v2/ontology/governance/profile.json",
+          "cyberAlchemy-v2/agent-routing/ROUTER.md"
+        ],
+        "write_ceiling": "exact user-authorized files and effects under a D65 construction boundary"
+      },
+      "execution_mode": "native-bounded-mutation",
+      "fallback_route": null,
+      "lifecycle_state": "candidate",
+      "match": [
+        "implement",
+        "change code",
+        "change configuration",
+        "repair"
+      ],
+      "objective": "perform an explicitly authorized bounded repository implementation",
+      "read_first": [
+        "cyberAlchemy-v2/goals/profile.json",
+        "cyberAlchemy-v2/ontology/governance/profile.json",
+        "cyberAlchemy-v2/agent-routing/ROUTER.md"
+      ],
+      "requires_user_authorization": true,
+      "route_id": "CA2-ROUTE-IMPLEMENT",
+      "write_ceiling": "exact user-authorized files and effects under a D65 construction boundary"
+    },
+    "policy_bundle_digest": "9502ead8ac33147616e84592506e03a7b1b4398fcffe11c4dcc23644528d4888",
+    "policy_source": {
+      "mode": "compiled-bundle",
+      "source_epoch_digest": "9502ead8ac33147616e84592506e03a7b1b4398fcffe11c4dcc23644528d4888"
+    },
+    "authority_effect": "none",
+    "result_digest": "696429c967d9a3ff3fc43c455cf73e66af9a0873d026bd7bfc9899d26f4d9081"
+  },
+  "verification": {
+    "tests": 158,
+    "pass": 158,
+    "fail": 0,
+    "new_continuation_tests": 15,
+    "fresh_cli_processes": true,
+    "schema_mirrors_equal": true,
+    "diff_check_passed": true,
+    "full_product_suite": "not-run",
+    "semantic_language_accuracy": "not-measured; tests supply assessments",
+    "provider_calls": 0,
+    "archive_deletions": 0,
+    "host_activation": false
+  },
+  "source_files": [
+    {
+      "path": "implementation/agent-reasoning-engine/packages/request-decision-router/src/continuation-context.mjs",
+      "sha256": "e067d1bafbe38a3bcabf3592d768de6c66a0ebca60fd5ae5c08515de87d630ec"
+    },
+    {
+      "path": "implementation/agent-reasoning-engine/src/decision-cli.mjs",
+      "sha256": "2cb42b02282fb0561697a64c63fabb867df6b607ebd3e06b4fee7f9c1675735b"
+    },
+    {
+      "path": "implementation/agent-reasoning-engine/packages/request-decision-router/src/router.mjs",
+      "sha256": "5cb5aac4f62ac69f038b46a45e04e59d1c17e5f21155106ee216a7c2155da114"
+    },
+    {
+      "path": "implementation/agent-reasoning-engine/packages/request-decision-router/src/context.mjs",
+      "sha256": "a0dd9c9e7f4dca4f048646fae3f41cf40fc31545fc4d405f88ad1d96f2281a6d"
+    },
+    {
+      "path": "implementation/agent-reasoning-engine/packages/request-decision-router/index.mjs",
+      "sha256": "99da8384ba76faad25856727448063cd722d1ae50c69ef6df4412aeb5bd64e52"
+    },
+    {
+      "path": "implementation/agent-reasoning-engine/packages/codex-app-server-wrapper/src/request-context.mjs",
+      "sha256": "924aa4c0716c42b4c69859448224822a73166a7d7af244de203aced566336844"
+    },
+    {
+      "path": "implementation/agent-reasoning-engine/schemas/cli-request.schema.json",
+      "sha256": "cd9a88ab4b451a57a2d5ca02bcd8ab22afa289f09927a523b9775cfd8bb504a4"
+    },
+    {
+      "path": "agent-routing/capabilities/are-cli/request.schema.json",
+      "sha256": "cd9a88ab4b451a57a2d5ca02bcd8ab22afa289f09927a523b9775cfd8bb504a4"
+    },
+    {
+      "path": "implementation/agent-reasoning-engine/test/continuation-context-cli.test.mjs",
+      "sha256": "f2460c0c4dfcef64fb4c482fa6016b7918153da35f93b06cdb3f0ef614c1eda9"
+    }
+  ],
+  "open_questions_ref": "agent-routing/capabilities/are-cli/CONTINUATION-PLAN.md#open-questions"
+}

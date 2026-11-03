@@ -1,0 +1,30 @@
+{
+  "name": "@cyberalchemy/codex-app-server-wrapper",
+  "version": "0.1.0-candidate",
+  "private": true,
+  "type": "module",
+  "description": "Candidate Codex app-server wrapper for ARE reasoning-state dispatch, context preflight, opt-in semantic completion, receipt-constrained consequence assessment, effects, evidence, and dual-lane continuation.",
+  "bin": {
+    "are-codex-app-server": "bin/are-codex-app-server.mjs",
+    "are-codex-gateway": "bin/are-codex-gateway.mjs",
+    "are-managed-session": "bin/are-managed-session.mjs",
+    "are-codex-client-proxy": "bin/are-codex-client-proxy.mjs",
+    "are-codex-desktop-shim": "bin/are-codex-desktop-shim.mjs",
+    "are-codex-desktop-gateway-client": "bin/are-codex-desktop-gateway-client.mjs",
+    "are-desktop-gateway-inspect": "bin/are-desktop-gateway-inspect.mjs",
+    "are-codex-windows-client": "bin/are-codex-windows-client.mjs"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=4 test/*.test.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "canary": "node scripts/canary.mjs",
+    "canary:semantic": "node scripts/semantic-continuation-canary.mjs",
+    "canary:gateway": "node scripts/persistent-gateway-canary.mjs",
+    "canary:windows-client": "node scripts/windows-client-canary.mjs",
+    "canary:native-mcp-elicitation": "node scripts/native-mcp-elicitation-canary.mjs",
+    "verify:host-method-catalog": "node scripts/verify-host-method-catalog.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

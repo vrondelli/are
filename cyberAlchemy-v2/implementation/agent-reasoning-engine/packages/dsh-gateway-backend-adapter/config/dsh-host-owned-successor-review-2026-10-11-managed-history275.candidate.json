@@ -1,0 +1,62 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "af8e63238753ec7e8af29ad397d813fe4fc3b671c58035c7778a658adfb4a43d",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-history-source272",
+    "material_digest": "fb8567a1e479001f119edd4d7d16a3dc39d89515ec2052fc80728f888c9abb3d"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-managed-history275",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 9096,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "relative_path": "src/managed-provider-lifetime.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "sha256": "a1a8eeef6ce49aea7cd67ecf7067091b83bc99895227325d4a58854ea6aa91b0"
+      },
+      "after": {
+        "byte_count": 9406,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "relative_path": "src/managed-provider-lifetime.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "sha256": "d772766e1dcfd5cda8fc709612da9f393ed89ac3f2708a797a892977ae4be199"
+      },
+      "reason": "Managed lifetime exposes original service history issuance only when ready and captured parent unchanged; external/disabled/prepared/closed owners cannot issue; no default writes or provider calls."
+    },
+    {
+      "before": {
+        "byte_count": 53161,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "369e83ad0cc89efb76eef327de7edc38c1462d6e8e2148ea63c39609f832c635"
+      },
+      "after": {
+        "byte_count": 56633,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "3a13c60d50e537e3cbeba0c2464a7dc86701de2de361f2695fac1ec6c87ab109"
+      },
+      "reason": "Actual existing managed Companion launch explicitly accepts a trusted Host history provisioner, strips it from provider options, checks ready managed owner and closed six-value selection before guard/native children, and overrides only Companion environment; no new writer or default activation."
+    }
+  ],
+  "additions": [],
+  "review_ref": "../../apps/desktop-companion/docs/MANAGED-COMPANION-HISTORY-2026-10-11.md",
+  "open_questions_ref": "repo:development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

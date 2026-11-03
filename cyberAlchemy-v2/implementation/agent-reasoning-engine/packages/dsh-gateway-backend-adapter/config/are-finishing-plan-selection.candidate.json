@@ -1,0 +1,279 @@
+{
+  "schema_version": "are.dsh-host-plan-selection/v1",
+  "parent_plan_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-ROADMAP-2026-10-07.md",
+  "parent_plan_digest": "b9fc976abb5509a9457d9378bda37324e18ec9d91cd271dd8b2fa942b0425579",
+  "active_slice_id": "FINISH-M1",
+  "source_refs": [
+    {
+      "source_ref": "development/agent-reasoning-engine/planning/automatic-thread-integration-v1/REVISED-CODEX-DSH-INTEGRATION-DAG-2026-10-04.md",
+      "source_digest": "00496fc00ea51486a37d4ad229f36aa8dd6e8768c25d247bc9c6539c38e635cc"
+    },
+    {
+      "source_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/WHOLE-UI-IMPLEMENTATION-PLAN.md",
+      "source_digest": "83abfdaf7ec18371c23af9c1bd5f9dcaf516056a2791be67c23c6c1887c3646d"
+    },
+    {
+      "source_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/ux/README.md",
+      "source_digest": "98cdd78f676f4ea7c551aabf1564d62c16dff088df282769a461735dec50e961"
+    },
+    {
+      "source_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/ux/OVERVIEW.md",
+      "source_digest": "f17c9617571375bbfefdbbd25580b7f780c814a9fdf2e86a13eb06a2a0788393"
+    },
+    {
+      "source_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/ux/ADAPTERS.md",
+      "source_digest": "b894251a1fa463e86051f9c4bf5ce193a49baf9f51e007380bb495760abd83d6"
+    },
+    {
+      "source_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/ux/THREADS.md",
+      "source_digest": "beb8c4e9f44ae3ddff075393abc62b2f588b02e7586527dfd365d32df69c18c5"
+    },
+    {
+      "source_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/ux/DECISIONS.md",
+      "source_digest": "842f0d91c43bc97ab7fa1868304c60143fd054b95a59efb49fb32d23433bcd6a"
+    },
+    {
+      "source_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/ux/EVOLUTION.md",
+      "source_digest": "5a265b820e531c0f6c17b4f5724f9a7d15abeaa52e4f1e3fd75fae508821828f"
+    },
+    {
+      "source_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/ux/EVIDENCE-AND-DIAGNOSTICS.md",
+      "source_digest": "81719ba94bbd383c30f0ce2e75c8a523e1cd5905238e424b82f74d454dcb47cb"
+    },
+    {
+      "source_ref": "implementation/agent-reasoning-engine/apps/desktop-companion/docs/ux/APPEARANCE.md",
+      "source_digest": "c8d5714b8f4dfad35431b87cfc0cede7e1c7f28241167c5a73102169c440d573"
+    },
+    {
+      "source_ref": "development/agent-reasoning-engine/planning/automatic-thread-integration-v1/SESSION-CONTROL-CONTRACT.md",
+      "source_digest": "243f921e0f57aaa7c50e0ab0b6c12f00672b693e7465ffa8ec0c20ca8da1d8d0"
+    },
+    {
+      "source_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-ROADMAP-2026-10-07.md",
+      "source_digest": "b9fc976abb5509a9457d9378bda37324e18ec9d91cd271dd8b2fa942b0425579"
+    }
+  ],
+  "feature_obligations": [
+    {
+      "obligation_id": "P0",
+      "summary": "Freeze exact installed versions, source digests and current evidence.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "P1",
+      "summary": "Depends P0: authenticated conversation identity and exclusive writer; retain P1a-P1h creation, rejection, expiry, release and recovery work.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "P1e",
+      "summary": "Depends P1a-P1d,P0: prove supported Codex Host assertion and exclusive-writer source, or label the stock version unsupported.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "P1g",
+      "summary": "Depends P1a-P1b,P1f,D0a,D0b.4: bind the single local DSH Host, native creation, graph, workspace and writer before publication.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "P2",
+      "summary": "Depends P0: per-harness method, event, approval, cancel, queue, streaming, terminal and recovery conformance matrix.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "C0",
+      "summary": "Depends P0: real authenticated Codex desktop New Chat launch and ARE gateway response proof; direct shim tests are insufficient.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "C0a",
+      "summary": "Depends P0: retain the separate task-API ingress result; it is not desktop New Chat or ARE mediation proof.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "D0a",
+      "summary": "Depends P0: pinned DSH Web controller seam and active alternate Agent-ingress inventory.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "D0b",
+      "summary": "Depends D0a: private pinned pre-inbox admission patch, closed plugin profile and native writer-lock proof; retain D0b.4a-D0b.4d.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "P3",
+      "summary": "Depends P1,P2: owned objective, route, full parent plan, requirement continuity and writer checkpoint before first dispatch; advancement and honest read projection.",
+      "status": "active"
+    },
+    {
+      "obligation_id": "C1",
+      "summary": "Depends P1,P2,P3,C0: an ARE-owned Codex desktop first turn rendered by the same app; no alternate writer or unverified approval claim.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "D1",
+      "summary": "Depends P1,P1g,P2,P3,D0a,D0b: real DSH Web admit/dispatch/terminal chain, with all reachable Agent bypasses mediated or disabled.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "A1",
+      "summary": "Alternative; depends P1,P2,P3: separately named DSH/ACP client and reviewed version/license, never a substitute Web-control claim.",
+      "status": "deferred"
+    },
+    {
+      "obligation_id": "C2",
+      "summary": "Depends P3,C1: Codex delivery, bidirectional approval/input, interrupt, restart and uncertain-outcome reconciliation.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "D2",
+      "summary": "Depends P3,D1: same native DSH journal, cursor, generation and request keys through queue/edit/steer/cancel, crash and exclusive-writer handover.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "A2",
+      "summary": "Alternative; depends P3,A1: ACP load/resume/close and event/permission recovery with one native writer.",
+      "status": "deferred"
+    },
+    {
+      "obligation_id": "F1",
+      "summary": "Depends P3 and an owned client proof: trusted correction attribution, completed answered episodes, Reasoning State and candidate Evolution projection.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "R1",
+      "summary": "Depends a recovered owned client and F1: qualify each named client/backend/OS independently; empty, active, interrupted, restart and unavailable states.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "E0",
+      "summary": "Optional; after read-only product work: verify exact tool/effect mediation and rollback per backend and OS; retain security for the end.",
+      "status": "deferred"
+    },
+    {
+      "obligation_id": "E1",
+      "summary": "Optional; depends R1,E0: effect-enabled qualification only after complete tool, sandbox and release boundaries are proved.",
+      "status": "deferred"
+    },
+    {
+      "obligation_id": "O1",
+      "summary": "Operational; depends R1 and owner decision: explicit packaging/configuration, installed acceptance, limits and rollback; never automatic default-on.",
+      "status": "deferred"
+    },
+    {
+      "obligation_id": "H1",
+      "summary": "Optional; depends C2 and separate host release proof: one exact existing Codex chat handover with watermark, no overlapping writer and safe reverse transfer.",
+      "status": "deferred"
+    },
+    {
+      "obligation_id": "W1",
+      "summary": "Optional; depends O1 and website scope/owner decision: bounded authenticated website entry/status and end-to-end integration.",
+      "status": "deferred"
+    },
+    {
+      "obligation_id": "UI-Overview",
+      "summary": "Read-only Linux/Windows Overview: quiet movable orb opens a useful lazy dashboard; source, freshness, unavailable and recovery states stay distinct.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "UI-Adapters",
+      "summary": "Read-only Adapters: show connected/running adapters, actual selected path, observation scope and unsupported control claims separately.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "UI-Threads",
+      "summary": "Read-only Threads: active task/frontier, parent scope, preparations, actual model/terminal state and rejected interpretations; no hidden reasoning text.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "UI-Decisions",
+      "summary": "Read-only Decisions: explain linked bounded decision evidence and source limits, without granting authority or exposing private content.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "UI-Evolution",
+      "summary": "Read-only Evolution: show engine/cycles, candidate feedback and evidence with correct owned-thread/episode attribution; no automatic activation.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "UI-Evidence",
+      "summary": "Read-only Evidence/Diagnostics: bounded linked evidence, source loss, failures and recovery guidance; diagnostics never imply completion.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "UI-Appearance",
+      "summary": "Appearance: movable reskinnable Companion, keyboard/non-drag recovery, local preferences only; qualify beauty, accessibility and low resources on both OSes.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "FINISH-M1",
+      "summary": "B/D/C: compose exact Core/Companion/adapters/Evolution artifacts and select the whole finishing parent; qualify each advertised DSH/Codex client, input, answer and exclusive writer. Retain all integration/UI requirements and owned decisions.",
+      "status": "active"
+    },
+    {
+      "obligation_id": "FINISH-M2",
+      "summary": "P/F/E: preserve full objectives and requirements through side questions, edits and restart; attribute, review, reuse and retract lessons; qualify semantic interpretation and harness parity; validate selected operational Evolution signals, cycles, budgets, stop rules and settlements.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "FINISH-M3",
+      "summary": "U: complete all seven real-data journeys, per-thread Reasoning State and Evolution, movable/skinnable floating icon and blank-window recovery; qualify normal/empty/stale/failed states, native accessibility and minimal read-only navigation without exposing hidden reasoning.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "FINISH-M4",
+      "summary": "R/O: qualify current installed Linux/Windows composition, crash/uncertain-tail recovery without blind replay, bounded polling/state/queues, numeric whole-product resource limits, install/start/reconnect/backup/restore/rollback/uninstall and retention; preserve private state and no orphan processes.",
+      "status": "open"
+    },
+    {
+      "obligation_id": "FINISH-M5",
+      "summary": "S/Q then separately approved A: finish security/privacy for the exact composition, reconcile docs/support/licensing, run full Core/app/extension and joined tests, freeze a new immutable successor for product review preserving Candidate020; no implicit delivery, startup activation, tools or chat takeover.",
+      "status": "open"
+    }
+  ],
+  "unresolved_decisions": [
+    {
+      "decision_id": "plan-advancement",
+      "question": "How does a trusted Host advance or replace a retained plan with a checked predecessor and without treating declared status as completion?"
+    },
+    {
+      "decision_id": "stock-codex",
+      "question": "Which supported installed Codex desktop assertion and writer boundary can qualify stock New Chat, versus a separately named ARE-owned client?"
+    },
+    {
+      "decision_id": "semantic-provider",
+      "question": "Which explicitly configured bounded provider resolves unlabeled transitions and accounted requirement changes without implicit model calls?"
+    },
+    {
+      "decision_id": "rejected-interpretation",
+      "question": "How should the Companion distinguish retained plan/interpretation/preflight from rejected admission and actual model entry?"
+    },
+    {
+      "decision_id": "feedback-trust",
+      "question": "What native owned-input and completed-answer boundary permits trusted Host-local corrections to feed candidate Evolution?"
+    },
+    {
+      "decision_id": "ui-product-acceptance",
+      "question": "What exact Windows/Linux installed lifecycle, resource/freshness budgets, accessibility and visual acceptance define the first product?"
+    },
+    {
+      "decision_id": "deferred-operations",
+      "question": "Who selects and authorizes optional effects, deployment, existing-chat handover and website scope after read-only product qualification?"
+    },
+    {
+      "decision_id": "finishing-composition",
+      "question": "Product/runtime/package: which exact joined Core/Companion/adapter/Evolution artifacts and version coupling form B and O? Select only supported clients and profiles; do not treat source presence as installed qualification."
+    },
+    {
+      "decision_id": "finishing-learning",
+      "question": "Product/learning: which startup mode off/observe/apply-scoped and configured semantic interpreter/profile qualify F and O? No automatic enablement or fixture-only language-accuracy claim."
+    },
+    {
+      "decision_id": "finishing-evolution",
+      "question": "Product/Evolution: which operational cycle kinds, real domain validators, triggers, compute/provider budgets and stopping rules qualify E? Retained exemplars do not authorize new live experiments or upgrades."
+    },
+    {
+      "decision_id": "finishing-release",
+      "question": "Runtime/security/release: which retention, backup/rollback, successor version, signing and distribution policy qualify R/O/S/Q and separately approved A? Keep Candidate020 immutable and existing chat handover/website/tools optional."
+    }
+  ]
+}

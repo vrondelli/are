@@ -1,0 +1,85 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "c4b8cad222d417419804c64b2a52c4cfd866055e981184ee915a8741ec7f5a96",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-provider-ui255",
+    "material_digest": "19a73659c4eb8fa17ab8d87e30620f29082e52ddaa5f8189028af944f126fc59"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-provider-recovery256",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 8903,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "7ed31d2d2e9498a848afd093ac88785bca9d301816495570b4293bd7778c3c7b"
+      },
+      "after": {
+        "byte_count": 8943,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "d6ca03657561f4c6aabb08c1334e92fae23fedf75dfb3e5877b14a72ca77adfe"
+      },
+      "reason": "Explicit owner-local read-only recovery snapshot uses the same replay decoder, preserves held-lock and unknown evidence and grants no repair or provider redispatch."
+    },
+    {
+      "before": {
+        "byte_count": 11526,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "f16e73c5f2b1bf34da56be9d3aa606d79dc27b3b3a0929dc05bc3fd681539b91"
+      },
+      "after": {
+        "byte_count": 16293,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "relative_path": "src/gateway-provider-journal.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-journal.mjs",
+        "sha256": "3ef0a33742fe3479689580d17851afe019f6dd766eed6735b63de967275fee95"
+      },
+      "reason": "Explicit owner-local read-only recovery snapshot uses the same replay decoder, preserves held-lock and unknown evidence and grants no repair or provider redispatch."
+    },
+    {
+      "before": {
+        "byte_count": 31490,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "4586cf5c248aec681383653ed6fd610525b298f7efc85d7d949d9f0caa4afa1a"
+      },
+      "after": {
+        "byte_count": 32802,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "5158b6ab2d1966cef70f70fefd2f431f6bb5e9c2f6d6a3ca0cc8ba54f94c3ad3"
+      },
+      "reason": "Explicit owner-local read-only recovery snapshot uses the same replay decoder, preserves held-lock and unknown evidence and grants no repair or provider redispatch."
+    }
+  ],
+  "additions": [],
+  "review_ref": "../codex-app-server-wrapper/docs/PROVIDER-RECOVERY-INSPECTION-2026-10-11.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/PROVIDER-RECOVERY-INSPECTION-2026-10-11.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

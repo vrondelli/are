@@ -1,0 +1,125 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "94cb75101488c353b3a0daeb5710b0ddb89ebd2597bd693278b01f08a5cccd62",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-pending-interrupt201",
+    "material_digest": "5522d873155e2048670ee2a2e1271fef76725d9b4a6c976a1e65a55a33617fb8"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-codex-alpha17-217",
+  "replacements": [
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/host-method-policy.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/host-method-policy.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/host-method-policy.mjs",
+        "byte_count": 26323,
+        "sha256": "f38d04b26167dc015cfa3d3815da9982ebeab0f2d3856937374e0ba108fa36c8"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/host-method-policy.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/host-method-policy.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/host-method-policy.mjs",
+        "byte_count": 26832,
+        "sha256": "7fc98bbd4b9ab0af79aac5c9956aeabc5d1f7cb6ca6f26a85a8191eb0b536a37"
+      },
+      "reason": "Explicit alpha17 source policy and fixed executable prelaunch checks; legacy/default admission preserved; no native qualification or activation."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/backend.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/backend.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/backend.mjs",
+        "byte_count": 4002,
+        "sha256": "21254a5fdbb3544ac2489691dfea14685a71e1e0b0d944377049267fd8512bfd"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/backend.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/backend.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/backend.mjs",
+        "byte_count": 4144,
+        "sha256": "fab2aed1dbe0249a4de61cfd1ec046814346b436fced3896bc6a7742627226eb"
+      },
+      "reason": "Explicit alpha17 source policy and fixed executable prelaunch checks; legacy/default admission preserved; no native qualification or activation."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway.mjs",
+        "byte_count": 213080,
+        "sha256": "6a23c0f8f827f846dabcf8dbbddeb1ddcd975842b1d5e1bd887a71325334581f"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway.mjs",
+        "byte_count": 213369,
+        "sha256": "4744e188fbec0f4000f933a062a60204387b181ea8caefa99108f69e0195a2ae"
+      },
+      "reason": "Explicit alpha17 source policy and fixed executable prelaunch checks; legacy/default admission preserved; no native qualification or activation."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/installed-successor-binding.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/installed-successor-binding.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/installed-successor-binding.mjs",
+        "byte_count": 4336,
+        "sha256": "e4856909a0b6a456a0ab12c1a750083088ca634bfe681533f9926af00ece108a"
+      },
+      "reason": "Exact literal dependency of explicit alpha17 policy and executable identity source boundary; candidate evidence only."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/installed-successor-executable.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/installed-successor-executable.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/installed-successor-executable.mjs",
+        "byte_count": 3125,
+        "sha256": "9c92299e8f328de4ef8e45939a0b42f4765f0b44133906ca307cab5940e800bc"
+      },
+      "reason": "Exact literal dependency of explicit alpha17 policy and executable identity source boundary; candidate evidence only."
+    },
+    {
+      "pin": {
+        "selector": "are:packages/codex-app-server-wrapper/src/host-client-method-catalog.codex-0162-alpha17.candidate.json",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/host-client-method-catalog.codex-0162-alpha17.candidate.json",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/host-client-method-catalog.codex-0162-alpha17.candidate.json",
+        "byte_count": 14060,
+        "sha256": "db21d2cad07dec5e7e8f4638654d36fafd79c8ed35b319c00ee14b4753a33646"
+      },
+      "reason": "Exact literal dependency of explicit alpha17 policy and executable identity source boundary; candidate evidence only."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/SUCCESSOR-RUNTIME-INTEGRATION-2026-10-10.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/SUCCESSOR-RUNTIME-INTEGRATION-2026-10-10.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

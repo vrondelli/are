@@ -1,0 +1,141 @@
+{
+  "schema_ref": "../../capability/schemas/capability.schema.json#/$defs/productCapability",
+  "schema_version": "cav2-product-capability/v1",
+  "capability_id": "CA2-CAP-MANAGE-INTERACTION-CONTEXT",
+  "definition_ref": "CAV2-D67",
+  "product_ref": "CA2-PRODUCT-AGENT-REASONING-ENGINE",
+  "business_ontology_ref": "CA2-ARE-INTERACTION-BUSINESS-SCAFFOLD",
+  "outcome": "Learn scoped lessons from attributable corrections and measure their later application through bounded existing evolution mechanisms.",
+  "outcome_refs": [
+    "CA2-ARE-OUTCOME-SCOPED-LESSON-APPLICATION"
+  ],
+  "scope": "One participant, one product, explicitly controlled interaction retention; request interpretation, projection, result assessment, correction, scoped application, progress and recommend-only experiments.",
+  "exclusions": [
+    "general-purpose truth discovery or proof of real-world truth",
+    "repository objective routing owned by CA2-ROUTE-ENTRY",
+    "automatic source, definition, rule, or authority creation",
+    "treating definition retrieval, fixed-point termination, declared ontology edges, an omission audit, a Context Window View, or a reuse receipt as proof that the selected context is semantically sufficient",
+    "allowing an omission audit or the suspended Python ontology runtime to widen a selector lock, select or block a route, authorize continuation, or grant an effect",
+    "silently defaulting an ambiguous Context Window View to plan-bound or interaction-bound identity semantics",
+    "treating context compression as permission to omit material contradictions or owner limits",
+    "claiming to preserve or expose hidden model chain-of-thought",
+    "treating identical prompt bytes or provider cache affinity as proof of identical reasoning provenance, freshness, or authority",
+    "silently truncating, repairing, or skipping malformed or uncheckpointed reasoning-state log bytes during recovery",
+    "silently retrying an automatic successor when recovery cannot prove whether post-checkpoint delivery occurred",
+    "treating model confidence, agent agreement, token use, schema validation, or receipt existence as authority",
+    "authorizing implementation, publication, deployment, or any real effect",
+    "claiming the two bounded local libraries constitute the complete engine",
+    "treating benchmark fitness or a research result as acceptance, deployment permission, or effect authority",
+    "mutating the serving source tree while constructing an experimental variant"
+  ],
+  "participant_refs": [
+    "CA2-ARE-ACTOR-INTENT-OWNER",
+    "CA2-ARE-ACTOR-CONTEXT-STEWARD"
+  ],
+  "consumer_refs": [
+    "CA2-ARE-ACTOR-REASONING-CONSUMER",
+    "CA2-ARE-ACTOR-INTENT-OWNER"
+  ],
+  "input_contract_refs": [
+    "CA2-CAP-CONTRACT-ARE-INTERACTION-INPUT"
+  ],
+  "output_contract_refs": [
+    "CA2-CAP-CONTRACT-ARE-INTERACTION-LEARNING-RESULT"
+  ],
+  "context_policy_refs": [
+    "CA2-CAP-POLICY-ARE-INTERACTION-SCOPE"
+  ],
+  "owner_routes": [
+    {
+      "responsibility": "product-meaning",
+      "owner": "CyberAlchemy v2 product owner",
+      "source_refs": [
+        "CAP-SEL-ARE-INTERACTION-DEFINITIONS"
+      ]
+    },
+    {
+      "responsibility": "definition-pack-shape",
+      "owner": "CyberAlchemy v2 definitions-governance owner",
+      "source_refs": [
+        "CAP-SEL-ARE-INTERACTION-DEFINITIONS"
+      ]
+    },
+    {
+      "responsibility": "runtime-contract",
+      "owner": "Agent Reasoning Engine runtime owner",
+      "source_refs": [
+        "CAP-SEL-ARE-INTERACTION-DEFINITIONS"
+      ]
+    },
+    {
+      "responsibility": "runtime-realization",
+      "owner": "Agent Reasoning Engine implementation owner",
+      "source_refs": [
+        "CAP-SEL-ARE-INTERACTION-DEFINITIONS"
+      ]
+    },
+    {
+      "responsibility": "next-use-suitability",
+      "owner": "Owner of the bounded reasoning objective",
+      "source_refs": [
+        "CAP-SEL-ARE-INTERACTION-DEFINITIONS"
+      ]
+    }
+  ],
+  "lifecycle_posture": {
+    "kind": {
+      "value": "product-capability",
+      "vocabulary_ref": "CAV2-D67",
+      "posture": "known"
+    },
+    "status": {
+      "value": "candidate",
+      "vocabulary_ref": "cyberAlchemy-v2/agent-reasoning-engine/product-capability-support.json#instance_status",
+      "posture": "known"
+    },
+    "evidence": {
+      "value": "prototype-definition-and-local-test-candidate",
+      "vocabulary_ref": "cyberAlchemy-v2/development/agent-reasoning-engine/planning/interaction-context/full-loop/DEFINITION-PACK.v1-candidate.json",
+      "posture": "known"
+    },
+    "commitment": {
+      "value": "prototype-only-default-off",
+      "vocabulary_ref": "cyberAlchemy-v2/development/agent-reasoning-engine/planning/interaction-context/full-loop/PLAN.md",
+      "posture": "known"
+    },
+    "provenance": {
+      "value": "user-request-full-learning-loop",
+      "vocabulary_ref": "cyberAlchemy-v2/development/agent-reasoning-engine/planning/interaction-context/full-loop/PLAN.md",
+      "posture": "known"
+    },
+    "owner": {
+      "value": "CyberAlchemy v2 product owner plus Agent Reasoning Engine owners",
+      "vocabulary_ref": "CAV2-D67#owner_routes",
+      "posture": "known"
+    },
+    "residue_refs": [
+      "CAP-RES-ARE-INTERACTION-LIVE-EVIDENCE",
+      "CAP-RES-ARE-INTERACTION-PRODUCT-REVIEW"
+    ]
+  },
+  "realization_binding_refs": [
+    "CA2-CAP-BIND-ARE-INTERACTION-LEARNING"
+  ],
+  "obligation_registry_ref": "CA2-CAP-OBLIGATIONS-ARE-INTERACTION-LEARNING",
+  "evidence_refs": [
+    "CAP-SEL-ARE-INTERACTION-DEFINITIONS",
+    "CAP-SEL-ARE-INTERACTION-MODEL",
+    "CAP-SEL-ARE-INTERACTION-TEST"
+  ],
+  "revision_history": [
+    {
+      "revision": 1,
+      "date": "2026-09-05",
+      "change": "Created scoped interaction-learning prototype under the existing ARE Product. No product approval or runtime activation.",
+      "owner_route": "Agent Reasoning Engine Product owner"
+    }
+  ],
+  "challenge_route": "Challenge product meaning through CA2-ROUTE-DEFINE or CA2-ROUTE-DEFINITIONS, system and bridge evidence through CA2-ROUTE-VALIDATE, and any adoption, conformance, or effect claim through CA2-ROUTE-GOVERNANCE.",
+  "authority_effect": "none",
+  "claim_limit": "Local construction prototype; source attribution and literal outcome checks are not general semantic accuracy, product approval, serving activation, or authority."
+}

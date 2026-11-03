@@ -1,0 +1,174 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "49453b4b97228f0f232c46e6bbd17f8cbdea04af80a4d6406a80dffe7036e999",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-managed-history275",
+    "material_digest": "e2e59b63366cd9459636123603a4b6f1cf809bed97176a1d73dccf3ac8edccce"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-packaged-history276",
+  "replacements": [
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-history-source.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/provider-history-source.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/provider-history-source.mjs",
+        "byte_count": 6864,
+        "sha256": "388481d96b0db43af575e56f3474f91a209a6a3864f75e6c020bb3675196455a"
+      },
+      "after": {
+        "byte_count": 9693,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-history-source.mjs",
+        "relative_path": "src/provider-history-source.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-history-source.mjs",
+        "sha256": "ed00d7b6b4244cf924db4e3b357e166fc1e2a307423d4cb54b4f16ba27baea52"
+      },
+      "reason": "Read-only retained configuration verification against actual captured owner and credential; reconstruct canonical expected bytes without reissuance, overwrite, reconciliation or dispatch."
+    },
+    {
+      "before": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "byte_count": 38779,
+        "sha256": "f5b272a39304b7bc0450f8b9aa8fe1500e326cf1d47f3303ab7b5bbc102a1326"
+      },
+      "after": {
+        "byte_count": 39050,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "521764c6bacf06eb8cbf102903f32c40f3fa67e1d7e47fcb05c379df25c289e9"
+      },
+      "reason": "Original provider service exposes captured current-owner verification only while listening with clean durable retention and unchanged selected source."
+    },
+    {
+      "before": {
+        "byte_count": 9406,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "relative_path": "src/managed-provider-lifetime.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "sha256": "d772766e1dcfd5cda8fc709612da9f393ed89ac3f2708a797a892977ae4be199"
+      },
+      "after": {
+        "byte_count": 9652,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "relative_path": "src/managed-provider-lifetime.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "sha256": "1d31c575b81f3fe13fb3ed79957bd2b3d3abe321cb098e0c267f501cc00c5350"
+      },
+      "reason": "Managed lifetime delegates retained verification to its actual ready service and refuses external, disabled, prepared, closed or uncertain owners."
+    },
+    {
+      "before": {
+        "byte_count": 56633,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "3a13c60d50e537e3cbeba0c2464a7dc86701de2de361f2695fac1ec6c87ab109"
+      },
+      "after": {
+        "byte_count": 59551,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "375852d7c09fbcd9dd5ce837c8992e1fd12ebcac9d9f8d36f42804e2f9d78864"
+      },
+      "reason": "Existing launcher adds explicit independently pinned Linux owning-host bootstrap/history profile flags; package-owned loader before native children, no automatic selection or additional writer."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 11409,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-history-package.mjs",
+        "relative_path": "src/provider-history-package.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-history-package.mjs",
+        "sha256": "830f65fe95a35b5b395b97aa908c3d1aad7cc562b937024c78dfce7f78d04e9c"
+      },
+      "reason": "Move reusable history preparation/read/selection/profile implementation into shipped Core source ownership; explicit pins and modes only, unqualified and non-authorizing."
+    },
+    {
+      "pin": {
+        "byte_count": 8507,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-history-reader.mjs",
+        "relative_path": "src/provider-history-reader.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-history-reader.mjs",
+        "sha256": "876dd77bc6aa94045c8169b712f1e579ecb465f64c317087021f8e411536b583"
+      },
+      "reason": "Move reusable history preparation/read/selection/profile implementation into shipped Core source ownership; explicit pins and modes only, unqualified and non-authorizing."
+    },
+    {
+      "pin": {
+        "byte_count": 5536,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/provider-history-launch.mjs",
+        "relative_path": "src/provider-history-launch.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/provider-history-launch.mjs",
+        "sha256": "f24272c2326b04048268038a352ea8e1e553497cf5bd26e8979bcc8fda23d059"
+      },
+      "reason": "Move reusable history preparation/read/selection/profile implementation into shipped Core source ownership; explicit pins and modes only, unqualified and non-authorizing."
+    },
+    {
+      "pin": {
+        "byte_count": 7270,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-companion-history.mjs",
+        "relative_path": "src/managed-companion-history.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-companion-history.mjs",
+        "sha256": "4834b8df6bf0e2a3c6fa487839811f1413ac20ecc14641496d467e9ae0390492"
+      },
+      "reason": "Move reusable history preparation/read/selection/profile implementation into shipped Core source ownership; explicit pins and modes only, unqualified and non-authorizing."
+    },
+    {
+      "pin": {
+        "byte_count": 2101,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-companion-history-profile.mjs",
+        "relative_path": "src/managed-companion-history-profile.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-companion-history-profile.mjs",
+        "sha256": "2d769f269cf48afb3c9fdb1df88dc90fc4768d46905d089cd13955486c85d725"
+      },
+      "reason": "Move reusable history preparation/read/selection/profile implementation into shipped Core source ownership; explicit pins and modes only, unqualified and non-authorizing."
+    }
+  ],
+  "review_ref": "../../apps/desktop-companion/docs/PACKAGED-MANAGED-HISTORY-2026-10-11.md",
+  "open_questions_ref": "repo:development/agent-reasoning-engine/planning/ARE-FINISHING-COMPLETION-LEDGER-2026-10-07.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

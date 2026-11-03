@@ -1,0 +1,76 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "01f897a6dba6fc8979db4ed3b3f6341b3bd699ca64f9bfccd75796aea0d7c975",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-dsh-lifetime253",
+    "material_digest": "74e5e89e6ad63bf56637882dc9f098be9b27814b4c4b6a13169c327816925f63"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-provider-bootstrap254",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 7633,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "relative_path": "src/managed-provider-lifetime.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "sha256": "6634ab080784fe44412f4a9f359cca2ad75d4ebb98309bac42bffcd90883cd04"
+      },
+      "after": {
+        "byte_count": 9096,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "relative_path": "src/managed-provider-lifetime.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "sha256": "a1a8eeef6ce49aea7cd67ecf7067091b83bc99895227325d4a58854ea6aa91b0"
+      },
+      "reason": "Explicit opt-in pinned bootstrap shared by Codex and DSH; actual endpoint owner proof, exact source/configuration durable identity, inactive preparation, startup cancellation and parent recheck; no interpreter default or native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 31365,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "e46300b9e265aed84185716c84e3ab1ad022bc2bfa333b46a79bca3ada3dd1d3"
+      },
+      "after": {
+        "byte_count": 31490,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "relative_path": "src/gateway-provider-endpoint.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-endpoint.mjs",
+        "sha256": "4586cf5c248aec681383653ed6fd610525b298f7efc85d7d949d9f0caa4afa1a"
+      },
+      "reason": "Explicit opt-in pinned bootstrap shared by Codex and DSH; actual endpoint owner proof, exact source/configuration durable identity, inactive preparation, startup cancellation and parent recheck; no interpreter default or native qualification."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 7431,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-provider-bootstrap.mjs",
+        "relative_path": "src/gateway-provider-bootstrap.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-provider-bootstrap.mjs",
+        "sha256": "453c7ea36434fab4e50cb4a871398ead73ec6f37002e8cb35151e7f6fd70997d"
+      },
+      "reason": "Bounded private exact-byte trusted module factory; fresh namespace, immutable configuration, no automatic discovery, provider invocation or sandbox/semantic qualification claim."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/PROVIDER-BOOTSTRAP-2026-10-11.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/PROVIDER-BOOTSTRAP-2026-10-11.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

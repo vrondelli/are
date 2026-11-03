@@ -1,0 +1,384 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "5342b60b9551c0401d40ed1975fc6add7c75bd33e4815a9ea0e3434560930e4e",
+    "manifest_id": "dsh-web-host-owned-child-cleanup281-2026-10-11",
+    "material_digest": "33feb6c4066908d9ad42d86d05bcaa6a82dd073bd0360fc77ed4b407388ab279"
+  },
+  "successor_manifest_id": "dsh-web-host-owned-finishing379-01-2026-10-14",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 35061,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "8046b8246d28c7dbd16c985b1b467719a24cc1978f1553681bcc476f4c9e2536"
+      },
+      "after": {
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "byte_count": 35396,
+        "sha256": "71424189f30cd9a963c85f7fb46cbdcc8c5b785e3dcbdb0105ad83ef29a6b408"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 41150,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "scripts/apply-private-dsh-session-patch.mjs",
+        "relative_path": "scripts/apply-private-dsh-session-patch.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:scripts/apply-private-dsh-session-patch.mjs",
+        "sha256": "a05d4637d03b1b88c1d04114589a37591c7afaaccbb6ad58fd716eddab1d55f3"
+      },
+      "after": {
+        "selector": "adapter:scripts/apply-private-dsh-session-patch.mjs",
+        "resolution": "adapter-relative",
+        "reference": "scripts/apply-private-dsh-session-patch.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "scripts/apply-private-dsh-session-patch.mjs",
+        "byte_count": 42508,
+        "sha256": "4f8c91612a5324d94726beb94ab3192369a5e829c51c68a0a6038b0e033fde6b"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 17266,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-gateway-journal-worker.mjs",
+        "relative_path": "src/web-gateway-journal-worker.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-gateway-journal-worker.mjs",
+        "sha256": "746eeadeb430d33c6dbd97bd7e2fab6b215c05c9744447278711c461cb2086ce"
+      },
+      "after": {
+        "selector": "adapter:src/web-gateway-journal-worker.mjs",
+        "resolution": "adapter-relative",
+        "reference": "src/web-gateway-journal-worker.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "src/web-gateway-journal-worker.mjs",
+        "byte_count": 22789,
+        "sha256": "0059be79dc74ae0bbf957e636f25a8f427f946018ba7ef7691b2c6edfdbc9e4f"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 24492,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-owned-preparation.mjs",
+        "relative_path": "src/web-owned-preparation.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-owned-preparation.mjs",
+        "sha256": "57affd22970b289e8fb49196251200636cafa0c25c163aa2235fbc331c95ad85"
+      },
+      "after": {
+        "selector": "adapter:src/web-owned-preparation.mjs",
+        "resolution": "adapter-relative",
+        "reference": "src/web-owned-preparation.mjs",
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "relative_path": "src/web-owned-preparation.mjs",
+        "byte_count": 24555,
+        "sha256": "165730db0231262b483f3208f16dc1a742a1b6c0810086e8f48bb262284f0fd2"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 5917,
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "reference": "apps/desktop-companion/scripts/package-finishing-evidence.mjs",
+        "relative_path": "apps/desktop-companion/scripts/package-finishing-evidence.mjs",
+        "resolution": "are-relative",
+        "selector": "are:apps/desktop-companion/scripts/package-finishing-evidence.mjs",
+        "sha256": "aa2a9a04b293fb3f766d5d570388a17136f2e4b44a839be4eb0fbe2aa921df88"
+      },
+      "after": {
+        "selector": "are:apps/desktop-companion/scripts/package-finishing-evidence.mjs",
+        "resolution": "are-relative",
+        "reference": "apps/desktop-companion/scripts/package-finishing-evidence.mjs",
+        "package_name": "@cyberalchemy/agent-reasoning-engine",
+        "package_version": "0.10.0-rc.1",
+        "relative_path": "apps/desktop-companion/scripts/package-finishing-evidence.mjs",
+        "byte_count": 6849,
+        "sha256": "a8fb8e57077434b314f785c7b7c16af4795ad7245cc4af3d888d76b6f2ce5651"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 32835,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "relative_path": "bin/are-codex-gateway.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "sha256": "badc86d004af184c11e59a0dd41c922b983c5e966848655b04cd4fc995e552cd"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/bin/are-codex-gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "bin/are-codex-gateway.mjs",
+        "byte_count": 38361,
+        "sha256": "1038e7b45713e2baea65f568e6ffc72ff7bda9c62006d15d3056f3e164e68cfd"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 58845,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "relative_path": "bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "sha256": "3ae353a5a6c9614ffe785ce70b06c719e26848b5ec7ff99e15372c916f61ac6d"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/bin/are-managed-session.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "bin/are-managed-session.mjs",
+        "byte_count": 69253,
+        "sha256": "a1259fcd978f6943c0c196f017f0e2205fdbfcaafdd0030a1c5bc72017cc6ec2"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 9399,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "relative_path": "index.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "sha256": "d84c0a1e6b4152f3c9c36ddcb6474f425bf2e424afb5431d4317d1d2ab3b1886"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/index.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/index.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "index.mjs",
+        "byte_count": 10999,
+        "sha256": "5a710c5cde565406cc0442f85203d30b5e8631366ba15d4ca5f7ea02f304f61d"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 794,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/backend-environment.mjs",
+        "relative_path": "src/backend-environment.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/backend-environment.mjs",
+        "sha256": "b2e6d040d2f95de7bac37ccdcd386ea0071c8d906b664f3bd2d19b76ad1b7016"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/backend-environment.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/backend-environment.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/backend-environment.mjs",
+        "byte_count": 872,
+        "sha256": "c491d496bad933beacfc724cccd08d878125ede54df1f3c0c8cbedbc6c0c2d8a"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 1091,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/canonical.mjs",
+        "relative_path": "src/canonical.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/canonical.mjs",
+        "sha256": "bfe4d04bd6bd2bd82025903372bf8c4fe9e71adea3e3ce94bbe656a7ec03be0c"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/canonical.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/canonical.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/canonical.mjs",
+        "byte_count": 6146,
+        "sha256": "bce58fb66d525c9061c5643ad38f56d5aefdf953796b4bd10cc139edf7e07031"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 12857,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-client.mjs",
+        "relative_path": "src/gateway-client.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-client.mjs",
+        "sha256": "80daf3ebd7f33fc30275274134f625ebd61b0154cec5ce84eac606c220311200"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-client.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-client.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway-client.mjs",
+        "byte_count": 13044,
+        "sha256": "574e40e75802e8ba0e30ffb0dfc6dc06ad3d92407f729f29aaed428e3103e5d0"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 81845,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-session-store.mjs",
+        "relative_path": "src/gateway-session-store.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-session-store.mjs",
+        "sha256": "7b84904d62a4f3e49650b6314406dd4d30e204e6ed0dad3fdfabfdb359082e0a"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-session-store.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-session-store.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway-session-store.mjs",
+        "byte_count": 119468,
+        "sha256": "d296d368c4b624d14cd1300726ca26bbd6061822572a62a613b059e22b920723"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 7719,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "relative_path": "src/gateway-wrapper-factory.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "sha256": "69eb6bc657160c2d37aa171ac93a13ce59ab040c2cec6d0ff180bbe2fd5bc754"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway-wrapper-factory.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway-wrapper-factory.mjs",
+        "byte_count": 8953,
+        "sha256": "cca7604493109e8bccf6d58613cbbe7e54303762e40d28aa46f436f65e436250"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 216147,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "relative_path": "src/gateway.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "sha256": "63b6953861aa386179f26951ba205804bda7f1979bcadd9494cda0b9ea52c24e"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/gateway.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/gateway.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/gateway.mjs",
+        "byte_count": 404877,
+        "sha256": "9d328969ec736b0da459a6732901feeaf48b058f683c9660be7d757b8e6ef6a6"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 1866,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/host-backend-identity.mjs",
+        "relative_path": "src/host-backend-identity.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/host-backend-identity.mjs",
+        "sha256": "2b98fd4b64966d0c3b16204648de69d438f1cfc7ef6ee39503b89a51ed1911d4"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/host-backend-identity.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/host-backend-identity.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/host-backend-identity.mjs",
+        "byte_count": 2276,
+        "sha256": "73d13904d377327f826adc48de8b2a4054e03a14f59903089c83a5f7ff00e5cb"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    },
+    {
+      "before": {
+        "byte_count": 7633,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/host-catalog-verification.mjs",
+        "relative_path": "src/host-catalog-verification.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/host-catalog-verification.mjs",
+        "sha256": "80d3be17d290c2e42a7cd5b6e0ba56020d6dbd4458b4dcbd376019a8b3e6f314"
+      },
+      "after": {
+        "selector": "are:packages/codex-app-server-wrapper/src/host-catalog-verification.mjs",
+        "resolution": "are-relative",
+        "reference": "packages/codex-app-server-wrapper/src/host-catalog-verification.mjs",
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "relative_path": "src/host-catalog-verification.mjs",
+        "byte_count": 7840,
+        "sha256": "0d3f9874b827aa94520e8ad911116d8504b33cab73bd5a3d855869da5cc40a14"
+      },
+      "reason": "Measured local source-only finishing integration through Snapshot378; preserve selector, package, version and path. Candidate integrity binding only, not native qualification."
+    }
+  ],
+  "additions": [],
+  "review_ref": "implementation/agent-reasoning-engine/packages/codex-app-server-wrapper/evidence/hooks-cli-dsh-source-successor-379.report.md",
+  "open_questions_ref": "development/agent-reasoning-engine/planning/ARE-FINISHING-REVIEWED-DAG-2026-10-11.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

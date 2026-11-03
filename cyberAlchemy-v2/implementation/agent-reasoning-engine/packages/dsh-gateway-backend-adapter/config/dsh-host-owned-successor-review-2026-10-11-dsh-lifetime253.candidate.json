@@ -1,0 +1,76 @@
+{
+  "schema_version": "are.dsh-reviewed-source-successor/v1",
+  "parent": {
+    "file_sha256": "c3257a0c122aa6fb163c9eaa2fc0a6639b64cd6c6e5f80216ecfe45024edf669",
+    "manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-10-managed-provider252",
+    "material_digest": "7846cb863fe2ea8b98f746dc09001b71339f879b8300cf618e9ff0e75dc84855"
+  },
+  "successor_manifest_id": "dsh-web-are-host-owned-linux-x64-node26-2026-10-11-dsh-lifetime253",
+  "replacements": [
+    {
+      "before": {
+        "byte_count": 6220,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "relative_path": "src/managed-provider-lifetime.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "sha256": "5eedd38e10b1b449379eaca7e532dd08b0bc7078dc4c40e096687684f7fd56ce"
+      },
+      "after": {
+        "byte_count": 7633,
+        "package_name": "@cyberalchemy/codex-app-server-wrapper",
+        "package_version": "0.1.0-candidate",
+        "reference": "packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "relative_path": "src/managed-provider-lifetime.mjs",
+        "resolution": "are-relative",
+        "selector": "are:packages/codex-app-server-wrapper/src/managed-provider-lifetime.mjs",
+        "sha256": "6634ab080784fe44412f4a9f359cca2ad75d4ebb98309bac42bffcd90883cd04"
+      },
+      "reason": "DSH source253 binds exact Host identity and declared graph to shared lifecycle core; verified graph before service/native imports, readiness guards, failure supervision and consumer-first cleanup; no default selection, native activation or interpreter loader."
+    },
+    {
+      "before": {
+        "byte_count": 29200,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "5b4fbd1163468faaec966144665f0742218369044f89bef946a96d570a962155"
+      },
+      "after": {
+        "byte_count": 30646,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "bin/are-dsh-web-host.mjs",
+        "relative_path": "bin/are-dsh-web-host.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:bin/are-dsh-web-host.mjs",
+        "sha256": "1c6a909dfaa434036756c13534c95ba15f1087965c1f28da1f2bffcdaad5eb59"
+      },
+      "reason": "DSH source253 binds exact Host identity and declared graph to shared lifecycle core; verified graph before service/native imports, readiness guards, failure supervision and consumer-first cleanup; no default selection, native activation or interpreter loader."
+    }
+  ],
+  "additions": [
+    {
+      "pin": {
+        "byte_count": 1343,
+        "package_name": "@cyberalchemy/are-dsh-gateway-backend-adapter",
+        "package_version": "0.1.0",
+        "reference": "src/web-provider-lifetime.mjs",
+        "relative_path": "src/web-provider-lifetime.mjs",
+        "resolution": "adapter-relative",
+        "selector": "adapter:src/web-provider-lifetime.mjs",
+        "sha256": "769d49391c68abedc1b922ab6d5969ee378c0c1c0d7df8f8563855b340da9627"
+      },
+      "reason": "Explicit DSH owner adapter to the existing provider service lifetime, real owner-loaded selection and declared graph identity; no forged Codex capsule or new transport."
+    }
+  ],
+  "review_ref": "../codex-app-server-wrapper/docs/DSH-PROVIDER-LIFETIME-2026-10-11.md",
+  "open_questions_ref": "../codex-app-server-wrapper/docs/DSH-PROVIDER-LIFETIME-2026-10-11.md#open-questions",
+  "qualification": "unqualified",
+  "authority_effect": "none"
+}

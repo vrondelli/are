@@ -1,0 +1,500 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "are.cli-request/v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "are.cli-request/v1"
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "request_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "request": {
+      "type": "object",
+      "properties": {
+        "raw_request": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 65536
+        },
+        "objective_kind": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "requested_effects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 65536
+          },
+          "maxItems": 128
+        },
+        "target_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 65536
+          },
+          "maxItems": 128
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 65536
+          },
+          "maxItems": 128
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 65536
+          },
+          "maxItems": 128
+        },
+        "field_postures": {
+          "type": "object",
+          "properties": {
+            "request_id": {
+              "enum": [
+                "explicit",
+                "inferred",
+                "unknown",
+                "absent"
+              ]
+            },
+            "raw_request": {
+              "enum": [
+                "explicit",
+                "inferred",
+                "unknown",
+                "absent"
+              ]
+            },
+            "objective_kind": {
+              "enum": [
+                "explicit",
+                "inferred",
+                "unknown",
+                "absent"
+              ]
+            },
+            "requested_effects": {
+              "enum": [
+                "explicit",
+                "inferred",
+                "unknown",
+                "absent"
+              ]
+            },
+            "target_refs": {
+              "enum": [
+                "explicit",
+                "inferred",
+                "unknown",
+                "absent"
+              ]
+            },
+            "constraints": {
+              "enum": [
+                "explicit",
+                "inferred",
+                "unknown",
+                "absent"
+              ]
+            },
+            "evidence_refs": {
+              "enum": [
+                "explicit",
+                "inferred",
+                "unknown",
+                "absent"
+              ]
+            }
+          },
+          "required": [
+            "request_id",
+            "raw_request",
+            "objective_kind",
+            "requested_effects",
+            "target_refs",
+            "constraints",
+            "evidence_refs"
+          ],
+          "additionalProperties": false
+        },
+        "continuation_context": {
+          "type": "object",
+          "description": "Closed handoff, host-state and semantic-assessment contract validated by continuation-context.mjs; caller evidence, not authorization.",
+          "properties": {
+            "handoff": {"type": "object"},
+            "host_state": {"type": "object"},
+            "semantic_assessment": {"type": "object"}
+          },
+          "required": ["handoff", "host_state", "semantic_assessment"],
+          "additionalProperties": false
+        },
+        "approval_context": {
+          "type": "object",
+          "description": "Closed pending proposal, host-state and semantic-assessment contract additionally validated by ARE semantic-approval.mjs; caller evidence, not authentication.",
+          "properties": {
+            "pending_proposal": {
+              "type": "object"
+            },
+            "host_state": {
+              "type": "object"
+            },
+            "semantic_assessment": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "pending_proposal",
+            "host_state",
+            "semantic_assessment"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "raw_request"
+      ],
+      "additionalProperties": false
+    },
+    "context_delivery": {
+      "type": "object",
+      "description": "Explicit context-only CLI reader opt-in; forbidden on route, propose, effect and continue. Literal defaults remain unchanged.",
+      "properties": {
+        "schema_version": {"const": "are.cli-context-delivery-request/v1"},
+        "representation": {"const": "owner-lossless/v1"},
+        "consumer": {"const": "are-cli-context/v1"}
+      },
+      "required": ["schema_version", "representation", "consumer"],
+      "additionalProperties": false
+    },
+    "previous_receipt": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "are.cli-route-receipt/v1"
+        },
+        "session_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "request_digest": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "decision_profile_digest": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "route_decision_digest": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "authority_effect": {
+          "const": "none"
+        },
+        "receipt_digest": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      },
+      "required": [
+        "schema_version",
+        "session_id",
+        "request_id",
+        "request_digest",
+        "decision_profile_digest",
+        "route_decision_digest",
+        "authority_effect",
+        "receipt_digest"
+      ],
+      "additionalProperties": false
+    },
+    "effect": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "enum": [
+            "item/commandExecution/requestApproval",
+            "item/fileChange/requestApproval",
+            "item/permissions/requestApproval"
+          ]
+        },
+        "item_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "proposal": {
+          "type": "object"
+        },
+        "metadata": {
+          "type": "object",
+          "properties": {
+            "effect_classes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 65536
+              },
+              "maxItems": 128,
+              "minItems": 1
+            },
+            "reversible": {
+              "type": "boolean"
+            },
+            "owner_gate_ref": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1,
+              "maxLength": 256
+            },
+            "structurally_admissible": {
+              "type": "boolean"
+            },
+            "rejection_reasons": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 65536
+              },
+              "maxItems": 128
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "method",
+        "item_id",
+        "proposal"
+      ],
+      "additionalProperties": false
+    },
+    "continuation": {
+      "type": "object",
+      "properties": {
+        "next_action": {
+          "type": "object",
+          "properties": {
+            "objective_id": {"type": "string", "minLength": 1, "maxLength": 256},
+            "action_id": {"type": "string", "minLength": 1, "maxLength": 256},
+            "description": {"type": "string", "minLength": 1, "maxLength": 65536},
+            "authorization_ref": {"type": "string", "minLength": 1, "maxLength": 65536},
+            "scope": {"type": "object"}
+          },
+          "required": ["objective_id", "action_id", "description", "authorization_ref", "scope"],
+          "additionalProperties": false
+        },
+        "completion": {
+          "type": "object",
+          "properties": {
+            "completion_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            },
+            "status": {
+              "enum": [
+                "completed",
+                "failed",
+                "cancelled",
+                "pending"
+              ]
+            },
+            "continuation_required": {
+              "type": "boolean"
+            },
+            "evidence_refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 65536
+              },
+              "maxItems": 128
+            }
+          },
+          "required": [
+            "completion_id",
+            "status",
+            "continuation_required",
+            "evidence_refs"
+          ],
+          "additionalProperties": false
+        },
+        "options": {
+          "type": "array",
+          "maxItems": 128,
+          "items": {
+            "type": "object",
+            "properties": {
+              "option_id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256
+              },
+              "route_id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256
+              },
+              "effect_classes": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 65536
+                },
+                "maxItems": 128,
+                "minItems": 1
+              },
+              "reversible": {
+                "type": "boolean"
+              },
+              "owner_gate_ref": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1,
+                "maxLength": 256
+              },
+              "structurally_admissible": {
+                "type": "boolean"
+              },
+              "rejection_reasons": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 65536
+                },
+                "maxItems": 128
+              }
+            },
+            "required": [
+              "option_id",
+              "route_id",
+              "effect_classes",
+              "reversible"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "completion",
+        "options"
+      ],
+      "additionalProperties": false
+    },
+    "proposal": {
+      "type": "object",
+      "properties": {
+        "proposal_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 65536
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 65536
+        },
+        "scope": {
+          "type": "object",
+          "properties": {
+            "objective_kind": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 65536
+            },
+            "requested_effects": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 65536
+              },
+              "maxItems": 128
+            },
+            "target_refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 65536
+              },
+              "maxItems": 128
+            },
+            "constraints": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 65536
+              },
+              "maxItems": 128
+            }
+          },
+          "required": [
+            "objective_kind",
+            "requested_effects",
+            "target_refs",
+            "constraints"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "proposal_id",
+        "question",
+        "scope"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "session_id",
+    "request_id",
+    "request"
+  ],
+  "additionalProperties": false
+}
